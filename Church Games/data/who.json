@@ -1,0 +1,525 @@
+[
+  {
+    "id": "who-1",
+    "week": 48,
+    "block": "Amos; Obadiah; Jonah",
+    "scripture": "Old Testament",
+    "answer": "Jonah",
+    "aliases": ["jonah", "the prophet jonah"],
+    "clues": [
+      "I was told to go to a great city, but I boarded a ship heading the opposite way.",
+      "A terrible storm struck, and the sailors cast lots to find out who was to blame. The lot fell on me.",
+      "I told the sailors to throw me into the sea, and the storm immediately became calm.",
+      "I spent three days and three nights inside a great fish.",
+      "I finally preached to the people of Nineveh, and then I was upset when God forgave them."
+    ],
+    "funFact": "Jesus referred to 'the sign of the prophet Jonas' as a symbol of His own three days in the tomb (Matthew 12:39–40)."
+  },
+  {
+    "id": "who-2",
+    "week": 48,
+    "block": "Amos; Obadiah; Jonah",
+    "scripture": "Old Testament",
+    "answer": "Amos",
+    "aliases": ["amos", "the prophet amos"],
+    "clues": [
+      "I prophesied in the days of King Uzziah of Judah and King Jeroboam of Israel.",
+      "I came from a town called Tekoa, and I made my living looking after sheep and gathering sycomore fruit.",
+      "I said I was not a prophet, nor a prophet's son, but the Lord took me and sent me to speak to Israel.",
+      "I warned of a famine, not of bread or water, but of hearing the words of the Lord.",
+      "I taught that the Lord will do nothing without revealing His secrets to His servants the prophets."
+    ],
+    "funFact": "Amos 3:7 is one of the most quoted verses about why we have living prophets today."
+  },
+  {
+    "id": "who-3",
+    "week": 49,
+    "block": "Micah; Nahum; Habakkuk; Zephaniah",
+    "scripture": "Old Testament",
+    "answer": "Micah",
+    "aliases": ["micah", "the prophet micah"],
+    "clues": [
+      "I came from a town called Moresheth, and I prophesied in the days of Jotham, Ahaz and Hezekiah.",
+      "I lived at the same time as Isaiah, and I warned both Samaria and Jerusalem.",
+      "I said nations would beat their swords into plowshares and their spears into pruninghooks.",
+      "I taught that the Lord asks us to do justly, love mercy and walk humbly with our God.",
+      "I prophesied that a ruler of Israel would come out of Bethlehem."
+    ],
+    "funFact": "When King Herod asked where the Christ would be born, the chief priests and scribes answered with Micah 5:2 (Matthew 2:4–6)."
+  },
+  {
+    "id": "who-4",
+    "week": 49,
+    "block": "Micah; Nahum; Habakkuk; Zephaniah",
+    "scripture": "Old Testament",
+    "answer": "Habakkuk",
+    "aliases": ["habakkuk", "the prophet habakkuk"],
+    "clues": [
+      "Unlike most prophets, I began by asking God questions instead of delivering a message.",
+      "I asked God why He let violence and wickedness go on in Judah without punishing it.",
+      "God answered that He was raising up the Chaldeans, the Babylonians, to bring judgment.",
+      "God told me to write the vision plainly on tablets so that anyone running past could read it.",
+      "I ended my book by saying that even if the fig tree does not blossom, I will rejoice in the Lord."
+    ],
+    "funFact": "Habakkuk 2:4, 'the just shall live by his faith', is quoted by Paul in Romans 1:17."
+  },
+  {
+    "id": "who-5",
+    "week": 50,
+    "block": "Haggai 1–2; Zechariah 1–4; 7–14",
+    "scripture": "Old Testament",
+    "answer": "Haggai",
+    "aliases": ["haggai", "the prophet haggai"],
+    "clues": [
+      "I prophesied in the second year of King Darius of Persia.",
+      "My messages were given to Zerubbabel the governor and Joshua the high priest.",
+      "I asked the people why they lived in fine houses while God's house lay in ruins.",
+      "I told the people, 'Consider your ways.'",
+      "I encouraged the Jews who had returned from Babylon to rebuild the temple."
+    ],
+    "funFact": "Haggai gave an exact date for each of his messages, which makes his short book one of the most precisely dated in the Old Testament."
+  },
+  {
+    "id": "who-6",
+    "week": 50,
+    "block": "Haggai 1–2; Zechariah 1–4; 7–14",
+    "scripture": "Old Testament",
+    "answer": "Zechariah",
+    "aliases": ["zechariah", "zachariah", "the prophet zechariah"],
+    "clues": [
+      "I was a priest as well as a prophet, and I began prophesying in the same year as Haggai.",
+      "I saw visions of horsemen, a golden candlestick and two olive trees.",
+      "I was told, 'Not by might, nor by power, but by my spirit.'",
+      "I prophesied that a king would come to Jerusalem lowly, riding on a donkey.",
+      "I foretold that the Shepherd would be valued at thirty pieces of silver."
+    ],
+    "funFact": "Zechariah's prophecy about the donkey was fulfilled when Jesus entered Jerusalem (Matthew 21:4–5), and the thirty pieces of silver were paid to Judas (Matthew 26:15)."
+  },
+  {
+    "id": "who-7",
+    "week": 51,
+    "block": "Malachi",
+    "scripture": "Old Testament",
+    "answer": "Malachi",
+    "aliases": ["malachi", "the prophet malachi"],
+    "clues": [
+      "My name means 'my messenger'.",
+      "My book is the last one in the Old Testament.",
+      "I rebuked the people for offering blind and lame animals as sacrifices.",
+      "I asked, 'Will a man rob God?'",
+      "I promised that if people paid their tithes, the Lord would open the windows of heaven."
+    ],
+    "funFact": "Moroni quoted from Malachi when he visited Joseph Smith in 1823 (Joseph Smith—History 1:36–39), and Jesus quoted him to the Nephites in 3 Nephi 24–25."
+  },
+  {
+    "id": "who-8",
+    "week": 51,
+    "block": "Malachi",
+    "scripture": "Old Testament",
+    "answer": "Elijah",
+    "aliases": ["elijah", "elias", "the prophet elijah"],
+    "clues": [
+      "I was fed by ravens by the brook Cherith during a famine.",
+      "I challenged the priests of Baal to a contest on Mount Carmel.",
+      "I did not die, but was taken up to heaven in a whirlwind.",
+      "I appeared with Moses on the Mount of Transfiguration.",
+      "Malachi said I would be sent before the great and dreadful day of the Lord."
+    ],
+    "funFact": "Latter-day Saints believe Elijah appeared in the Kirtland Temple on 3 April 1836 and restored the sealing keys (Doctrine and Covenants 110:13–16)."
+  },
+  {
+    "id": "who-9",
+    "week": 52,
+    "block": "Christmas",
+    "scripture": "New Testament",
+    "answer": "Mary",
+    "aliases": ["mary", "mary the mother of jesus", "the virgin mary"],
+    "clues": [
+      "I lived in Nazareth and was engaged to a carpenter.",
+      "An angel named Gabriel visited me and said I was highly favoured.",
+      "I was told I would conceive by the power of the Holy Ghost.",
+      "My cousin Elisabeth greeted me, and I answered with a song of praise.",
+      "I gave birth to Jesus in Bethlehem and laid Him in a manger."
+    ],
+    "funFact": "Mary's song of praise in Luke 1:46–55 begins 'My soul doth magnify the Lord' and is often called the Magnificat."
+  },
+  {
+    "id": "who-10",
+    "week": 52,
+    "block": "Christmas",
+    "scripture": "New Testament",
+    "answer": "Joseph",
+    "aliases": ["joseph", "joseph of nazareth", "joseph the carpenter", "mary's husband"],
+    "clues": [
+      "I was a descendant of King David.",
+      "I worked as a carpenter in Nazareth.",
+      "An angel appeared to me in a dream and told me not to fear taking Mary as my wife.",
+      "I travelled to Bethlehem with my family because of a decree from Caesar Augustus.",
+      "An angel warned me in a dream to take Mary and Jesus to Egypt to escape Herod."
+    ],
+    "funFact": "The Gospels do not record a single word spoken by Joseph, but they describe his actions each time he receives a message from an angel."
+  },
+  {
+    "id": "who-11",
+    "week": 53,
+    "block": "Matthew 1; Luke 1",
+    "scripture": "New Testament",
+    "answer": "Gabriel",
+    "aliases": [
+      "gabriel",
+      "the angel gabriel"
+    ],
+    "clues": [
+      "I told a priest that I stand in the presence of God.",
+      "I appeared to a man burning incense in the temple and told him he would have a son.",
+      "I told that man he would be unable to speak until the baby was born, because he did not believe me.",
+      "Six months later I visited a young woman in Nazareth called Mary.",
+      "I told Mary she would have a son and should call Him Jesus."
+    ],
+    "funFact": "Gabriel also appeared to the prophet Daniel (Daniel 8:16; 9:21)."
+  },
+  {
+    "id": "who-12",
+    "week": 53,
+    "block": "Matthew 1; Luke 1",
+    "scripture": "New Testament",
+    "answer": "Zacharias",
+    "aliases": [
+      "zacharias",
+      "zechariah",
+      "zachariah",
+      "father of john the baptist"
+    ],
+    "clues": [
+      "I was a priest, and my wife Elisabeth also came from the family of Aaron.",
+      "I was chosen by lot to burn incense in the temple.",
+      "An angel told me that my prayer had been heard, even though my wife and I were old.",
+      "I asked how I could know it was true, so I could not speak until the promise came true.",
+      "When my son was born, I wrote, 'His name is John,' and I could speak again."
+    ],
+    "funFact": "Zacharias's song of praise in Luke 1:68–79 is often called the Benedictus."
+  },
+  {
+    "id": "who-13",
+    "week": 1,
+    "block": "Matthew 2; Luke 2",
+    "scripture": "New Testament",
+    "answer": "Herod",
+    "aliases": [
+      "herod",
+      "king herod",
+      "herod the great"
+    ],
+    "clues": [
+      "I was a king of Judea, and I rebuilt the temple on a grand scale.",
+      "Wise men came to Jerusalem and asked me where the King of the Jews was born.",
+      "I gathered the chief priests and scribes to find out where Christ would be born.",
+      "I told the wise men to come back and tell me where the child was, saying I wanted to worship Him.",
+      "I ordered that all the boys in Bethlehem who were two years old and under be killed."
+    ],
+    "funFact": "Herod's rebuilding of the temple was so grand that the temple Jesus visited is often called Herod's Temple."
+  },
+  {
+    "id": "who-14",
+    "week": 1,
+    "block": "Matthew 2; Luke 2",
+    "scripture": "New Testament",
+    "answer": "Simeon",
+    "aliases": [
+      "simeon",
+      "old simeon"
+    ],
+    "clues": [
+      "I was a just and devout man living in Jerusalem, waiting for the consolation of Israel.",
+      "The Holy Ghost promised me that I would not die before I had seen the Lord's Christ.",
+      "The Spirit led me into the temple at the moment Mary and Joseph brought Jesus in.",
+      "I took the baby in my arms and blessed God.",
+      "I said, 'Lord, now lettest thou thy servant depart in peace.'"
+    ],
+    "funFact": "Simeon's words in Luke 2:29–32 are sometimes called the Nunc Dimittis, from the first words in Latin."
+  },
+  {
+    "id": "who-15",
+    "week": 2,
+    "block": "John 1",
+    "scripture": "New Testament",
+    "answer": "Andrew",
+    "aliases": [
+      "andrew",
+      "andrew the apostle",
+      "simon peter's brother"
+    ],
+    "clues": [
+      "I came from Bethsaida, and I started out as a disciple of John the Baptist.",
+      "I heard John say, 'Behold the Lamb of God,' and I followed Jesus.",
+      "I spent the rest of the day with Jesus where He was staying.",
+      "I went to find my brother and told him, 'We have found the Messias.'",
+      "I brought my brother Simon Peter to Jesus."
+    ],
+    "funFact": "Andrew also brought the boy with five loaves and two fish to Jesus (John 6:8–9)."
+  },
+  {
+    "id": "who-16",
+    "week": 2,
+    "block": "John 1",
+    "scripture": "New Testament",
+    "answer": "Nathanael",
+    "aliases": [
+      "nathanael",
+      "nathaniel",
+      "bartholomew"
+    ],
+    "clues": [
+      "I came from Cana of Galilee.",
+      "My friend Philip told me they had found the one that Moses and the prophets wrote about.",
+      "I asked, 'Can there any good thing come out of Nazareth?'",
+      "Jesus told me He had seen me under a fig tree before Philip called me.",
+      "Jesus called me 'an Israelite indeed, in whom is no guile'."
+    ],
+    "funFact": "Many people think Nathanael is the apostle Bartholomew, though the scriptures never say so directly."
+  },
+  {
+    "id": "who-17",
+    "week": 3,
+    "block": "Matthew 3; Mark 1; Luke 3",
+    "scripture": "New Testament",
+    "answer": "John the Baptist",
+    "aliases": [
+      "john the baptist",
+      "john the baptizer",
+      "john"
+    ],
+    "clues": [
+      "My father was a priest named Zacharias, and my mother was Elisabeth.",
+      "I lived in the wilderness of Judea.",
+      "I wore clothes made of camel's hair with a leather belt.",
+      "I ate locusts and wild honey.",
+      "I baptized Jesus in the Jordan River."
+    ],
+    "funFact": "John appeared as a resurrected being to Joseph Smith and Oliver Cowdery on 15 May 1829 and restored the Aaronic Priesthood (Doctrine and Covenants 13)."
+  },
+  {
+    "id": "who-18",
+    "week": 3,
+    "block": "Matthew 3; Mark 1; Luke 3",
+    "scripture": "New Testament",
+    "answer": "Isaiah",
+    "aliases": [
+      "isaiah",
+      "esaias",
+      "the prophet isaiah"
+    ],
+    "clues": [
+      "I lived in Jerusalem in the days of King Hezekiah.",
+      "My book has 66 chapters, which makes it one of the longest in the Old Testament.",
+      "I prophesied that a virgin would conceive and bear a son.",
+      "Jesus read from my book in the synagogue at Nazareth.",
+      "I wrote, 'The voice of one crying in the wilderness, Prepare ye the way of the Lord.'"
+    ],
+    "funFact": "Both Nephi (2 Nephi 25) and Jesus (3 Nephi 23:1) urged people to study Isaiah's words."
+  },
+  {
+    "id": "who-19",
+    "week": 4,
+    "block": "Matthew 4; Luke 4–5",
+    "scripture": "New Testament",
+    "answer": "Satan",
+    "aliases": [
+      "satan",
+      "the devil",
+      "the tempter",
+      "lucifer"
+    ],
+    "clues": [
+      "I tempted Jesus after He had fasted for forty days in the wilderness.",
+      "I took Him to the highest point of the temple and told Him to throw Himself down.",
+      "I quoted scripture to try to get Him to do what I wanted.",
+      "I offered Him all the kingdoms of the world if He would worship me.",
+      "Jesus told me, 'Get thee hence, Satan.'"
+    ],
+    "funFact": "Jesus answered each temptation by quoting from the book of Deuteronomy (Matthew 4:4, 7, 10)."
+  },
+  {
+    "id": "who-20",
+    "week": 4,
+    "block": "Matthew 4; Luke 4–5",
+    "scripture": "New Testament",
+    "answer": "Peter",
+    "aliases": [
+      "peter",
+      "simon",
+      "simon peter",
+      "cephas"
+    ],
+    "clues": [
+      "Jesus healed my wife's mother of a fever in Capernaum.",
+      "My brother Andrew was a fisherman with me on the Sea of Galilee.",
+      "Jesus borrowed my boat so He could teach the crowd on the shore.",
+      "I said I had worked all night and caught nothing, but I let down my net because Jesus asked.",
+      "Jesus said to me, 'From henceforth thou shalt catch men.'"
+    ],
+    "funFact": "Jesus gave Simon the name Cephas, which means 'a stone' (John 1:42)."
+  },
+  {
+    "id": "who-21",
+    "week": 5,
+    "block": "John 2–4",
+    "scripture": "New Testament",
+    "answer": "Nicodemus",
+    "aliases": [
+      "nicodemus"
+    ],
+    "clues": [
+      "After Jesus died, I helped prepare His body by bringing myrrh and aloes.",
+      "I was a Pharisee and a ruler of the Jews.",
+      "I came to Jesus at night.",
+      "I said, 'We know that thou art a teacher come from God.'",
+      "Jesus told me, 'Ye must be born again.'"
+    ],
+    "funFact": "John 3:16, 'For God so loved the world', was spoken to Nicodemus."
+  },
+  {
+    "id": "who-22",
+    "week": 5,
+    "block": "John 2–4",
+    "scripture": "New Testament",
+    "answer": "The woman at the well",
+    "aliases": [
+      "woman at the well",
+      "the samaritan woman",
+      "samaritan woman",
+      "the woman of samaria"
+    ],
+    "clues": [
+      "I went to draw water at the sixth hour, around noon.",
+      "I was surprised that a Jewish man asked me, a Samaritan, for a drink.",
+      "Jesus told me He could give me living water.",
+      "Jesus told me He knew I had had five husbands.",
+      "I left my waterpot and ran to tell the people of my city about Him."
+    ],
+    "funFact": "This is one of the longest recorded conversations Jesus had with one person in the Gospels."
+  },
+  {
+    "id": "who-23",
+    "week": 6,
+    "block": "Matthew 5; Luke 6",
+    "scripture": "New Testament",
+    "answer": "Matthew",
+    "aliases": [
+      "matthew",
+      "levi",
+      "matthew the apostle"
+    ],
+    "clues": [
+      "I worked as a publican, which means a tax collector, in Capernaum.",
+      "Jesus said to me, 'Follow me,' and I left everything behind.",
+      "I held a great feast for Jesus in my house.",
+      "The Pharisees complained that Jesus ate with publicans and sinners.",
+      "I wrote the first Gospel in the New Testament, including the Sermon on the Mount."
+    ],
+    "funFact": "In Mark and Luke, Matthew is called Levi."
+  },
+  {
+    "id": "who-24",
+    "week": 6,
+    "block": "Matthew 5; Luke 6",
+    "scripture": "New Testament",
+    "answer": "Judas Iscariot",
+    "aliases": [
+      "judas iscariot",
+      "judas",
+      "judas the betrayer"
+    ],
+    "clues": [
+      "I was the apostle who kept the money bag.",
+      "I complained that expensive ointment could have been sold for three hundred pence and given to the poor.",
+      "Jesus chose me as one of the Twelve after praying all night on a mountain.",
+      "I was paid thirty pieces of silver.",
+      "I betrayed Jesus with a kiss."
+    ],
+    "funFact": "Luke 6:16 lists Judas last among the apostles and says he was 'the traitor'."
+  },
+  {
+    "id": "who-25",
+    "week": 7,
+    "block": "Matthew 6–7",
+    "scripture": "New Testament",
+    "answer": "Solomon",
+    "aliases": [
+      "solomon",
+      "king solomon"
+    ],
+    "clues": [
+      "I was the son of King David and Bathsheba.",
+      "I asked God for an understanding heart instead of riches.",
+      "I built the first temple in Jerusalem.",
+      "The Queen of Sheba travelled a long way to see my wisdom and wealth.",
+      "Jesus said that even I, in all my glory, was not dressed as beautifully as the lilies of the field."
+    ],
+    "funFact": "In Matthew 6:28–29 Jesus uses Solomon as an example to teach that God cares for us."
+  },
+  {
+    "id": "who-26",
+    "week": 7,
+    "block": "Matthew 6–7",
+    "scripture": "New Testament",
+    "answer": "Heavenly Father",
+    "aliases": [
+      "heavenly father",
+      "god the father",
+      "our father",
+      "god",
+      "our heavenly father"
+    ],
+    "clues": [
+      "Jesus taught His disciples to pray to me.",
+      "I know what you need before you ask.",
+      "I feed the birds of the air.",
+      "I give good gifts to those who ask me.",
+      "Jesus taught us to begin a prayer, 'Our ___ which art in heaven.'"
+    ],
+    "funFact": "Joseph Smith saw both the Father and the Son in the Sacred Grove, and the Father introduced the Son (Joseph Smith—History 1:17)."
+  },
+  {
+    "id": "who-27",
+    "week": 8,
+    "block": "Matthew 8; Mark 2–4; Luke 7",
+    "scripture": "New Testament",
+    "answer": "The centurion",
+    "aliases": [
+      "centurion",
+      "the centurion",
+      "the roman centurion",
+      "a centurion"
+    ],
+    "clues": [
+      "I was a Roman officer in charge of about a hundred soldiers.",
+      "I loved the Jewish people and built a synagogue for them.",
+      "My servant was sick and ready to die.",
+      "I said, 'I am not worthy that thou shouldest come under my roof.'",
+      "Jesus said He had not found such great faith, no, not in Israel."
+    ],
+    "funFact": "The centurion understood authority, so he believed Jesus only needed to say the word for his servant to be healed."
+  },
+  {
+    "id": "who-28",
+    "week": 8,
+    "block": "Matthew 8; Mark 2–4; Luke 7",
+    "scripture": "New Testament",
+    "answer": "The widow of Nain",
+    "aliases": [
+      "widow of nain",
+      "the widow of nain",
+      "the widow at nain",
+      "widow of nain's son"
+    ],
+    "clues": [
+      "I lived in a city called Nain.",
+      "My husband had died.",
+      "Then my only son died too.",
+      "Jesus had compassion on me and said, 'Weep not.'",
+      "Jesus touched my son's coffin and said, 'Young man, I say unto thee, Arise.'"
+    ],
+    "funFact": "Luke is the only Gospel that records this miracle."
+  }
+]

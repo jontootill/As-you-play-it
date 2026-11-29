@@ -1,0 +1,367 @@
+{
+  "categories": [
+    {
+      "id": "prophets",
+      "label": "Prophets (Ancient & Modern)",
+      "matchMode": "name-image"
+    },
+    {
+      "id": "apostles",
+      "label": "The Twelve Apostles",
+      "matchMode": "name-image"
+    },
+    {
+      "id": "temples",
+      "label": "Temples",
+      "matchMode": "name-image"
+    },
+    {
+      "id": "objects",
+      "label": "Sacred & Church Objects",
+      "matchMode": "image-image"
+    },
+    {
+      "id": "scenes",
+      "label": "Sacred Scenes",
+      "matchMode": "image-image"
+    }
+  ],
+  "items": [
+    {
+      "id": "dallin-h-oaks",
+      "category": "prophets",
+      "name": "Dallin H. Oaks",
+      "image": "./images/prophets/Dallin-H-Oaks.png",
+      "subtitle": "Modern prophet"
+    },
+    {
+      "id": "henry-b-eyring",
+      "category": "apostles",
+      "name": "Henry B. Eyring",
+      "image": "./images/apostles/Henry-B-Eyring.jpeg",
+      "subtitle": "Apostle"
+    },
+        {
+      "id": "d-todd-christopher",
+      "category": "apostles",
+      "name": "D. Todd Christofferson",
+      "image": "./images/apostles/D-Todd-Christofferson.png",
+      "subtitle": "Apostle"
+    },
+        {
+      "id": "dieter-f-uchtdorf",
+      "category": "apostles",
+      "name": "Dieter F. Uchtdorf",
+      "image": "./images/apostles/Dieter-F-Uchtdorf.png",
+      "subtitle": "Apostle"
+    },
+        {
+      "id": "david-a-bednar",
+      "category": "apostles",
+      "name": "David A. Bednar",
+      "image": "./images/apostles/David-A-Bednar.png",
+      "subtitle": "Apostle"
+    },
+            {
+      "id": "quentin-l-cook",
+      "category": "apostles",
+      "name": "Quentin L. Cook",
+      "image": "./images/apostles/Quentin-L-Cook.jpeg",
+      "subtitle": "Apostle"
+    },
+        {
+      "id": "neil-l-andersen",
+      "category": "apostles",
+      "name": "Neil L. Andersen",
+      "image": "./images/apostles/Neil-L-Andersen.png",
+      "subtitle": "Apostle"
+    },
+                {
+      "id": "ronald-a-rasband",
+      "category": "apostles",
+      "name": "Ronald A. Rasband",
+      "image": "./images/apostles/Ronald-A-Rasband.jpeg",
+      "subtitle": "Apostle"
+    },
+    {
+      "id": "gary-e-stevenson",
+      "category": "apostles",
+      "name": "Gary E. Stevenson",
+      "image": "./images/apostles/Gary-E-Stevenson.png",
+      "subtitle": "Apostle"
+    },
+    {
+      "id": "dale-g-renlund",
+      "category": "apostles",
+      "name": "Dale G. Renlund",
+      "image": "./images/apostles/Dale-G-Renlund.png",
+      "subtitle": "Apostle"
+    },
+    {
+      "id": "gerrit-w-gong",
+      "category": "apostles",
+      "name": "Gerrit W. Gong",
+      "image": "./images/apostles/Gerrit-W-Gong.png",
+      "subtitle": "Apostle"
+    },
+    {
+      "id": "ulisses-s-soares",
+      "category": "apostles",
+      "name": "Ulisses S. Soares",
+      "image": "./images/apostles/Ulisses-S-Soares.jpeg",
+      "subtitle": "Apostle"
+    },
+    {
+      "id": "patrick-Kearon",
+      "category": "apostles",
+      "name": "Patrick Kearon",
+      "image": "./images/apostles/Patrick-Kearon.png",
+      "subtitle": "Apostle"
+    },
+        {
+      "id": "gerald-causse",
+      "category": "apostles",
+      "name": "Gerald Causse",
+      "image": "./images/apostles/Gerald-Causse.png",
+      "subtitle": "Apostle"
+    },
+    {
+      "id": "clark-g-gilbert",
+      "category": "apostles",
+      "name": "Clark G. Gilbert",
+      "image": "./images/apostles/Clark-Gilbert.png",
+      "subtitle": "Apostle"
+    },
+    {
+    "id": "liahona",
+    "category": "objects",
+    "name": "The Liahona",
+    "image": "./images/objects/liahona.png",
+    "subtitle": "Book of Mormon compass"
+  },
+  {
+    "id": "brass-plates",
+    "category": "objects",
+    "name": "The Brass Plates",
+    "image": "./images/objects/brass-plates.png",
+    "subtitle": "Record Nephi obtained from Laban"
+  },
+  {
+    "id": "gold-plates",
+    "category": "objects",
+    "name": "The Gold Plates",
+    "image": "./images/objects/gold-plates.jpeg",
+    "subtitle": "Record translated as the Book of Mormon"
+  },
+  {
+    "id": "empty-tomb",
+    "category": "scenes",
+    "name": "The Empty Tomb",
+    "image": "./images/scenes/empty-tomb.jpeg",
+    "subtitle": "Easter morning"
+  },
+  {
+    "id": "resurrected-saviour",
+    "category": "scenes",
+    "name": "The Resurrected Saviour",
+    "image": "./images/scenes/resurrected-saviour.png",
+    "subtitle": "Jesus Christ lives again"
+  },
+  {
+    "id": "nativity-baby-jesus",
+    "category": "scenes",
+    "name": "The Nativity",
+    "image": "./images/scenes/nativity-baby-jesus.jpeg",
+    "subtitle": "The birth of Jesus Christ"
+  },
+  {
+    "id": "partaking-tree-of-life",
+    "category": "scenes",
+    "name": "Partaking of the Tree of Life",
+    "image": "./images/scenes/partaking-tree-of-life.jpeg",
+    "subtitle": "Lehi's dream"
+  },
+  {
+    "id": "jesus-come-to-me",
+    "category": "scenes",
+    "name": "Come unto Me",
+    "image": "./images/scenes/jesus-come-to-me.jpeg",
+    "subtitle": "The Saviour's invitation"
+  },
+  {
+    "id": "baptism",
+    "category": "scenes",
+    "name": "Baptism",
+    "image": "./images/scenes/baptism.jpeg",
+    "subtitle": "Covenant of baptism by immersion"
+  },
+  {
+    "id": "jesus-blessings-the-children",
+    "category": "scenes",
+    "name": "Jesus Blesses the Children",
+    "image": "./images/scenes/jesus-blessings-the-children.jpeg",
+    "subtitle": "The Saviour and the little children"
+  },
+    {
+    "id": "bible",
+    "category": "objects",
+    "name": "The Bible",
+    "image": "./images/objects/bible.png",
+    "subtitle": "The word of God"
+  },
+  {
+    "id": "book-of-mormon",
+    "category": "objects",
+    "name": "The Book of Mormon",
+    "image": "./images/objects/book-of-mormon.png",
+    "subtitle": "The restored gospel of Jesus Christ"
+  },
+  {
+    "id": "prayer",
+    "category": "scenes",
+    "name": "The Prayer",
+    "image": "./images/scenes/prayer.jpeg",
+    "subtitle": "The power of sincere prayer"
+  },
+  {
+    "id": "sacrament",
+    "category": "objects",
+    "name": "The Sacrament",
+    "image": "./images/objects/sacrament.jpeg",
+    "subtitle": "The ordinance of the bread and water"
+  },
+  {
+    "id": "sacred-grove",
+    "category": "scenes",
+    "name": "The Sacred Grove",
+    "image": "./images/scenes/sacred-grove.jpeg",
+    "subtitle": "The place where the First Vision occurred"
+  },
+  {
+    "id": "bangkok-thailand",
+    "category": "temples",
+    "name": "Bangkok Thailand Temple",
+    "image": "./images/temples/bangkok-thailand.jpeg",
+    "subtitle": "Dedicated 2023"
+  },
+  {
+    "id": "bern-switzerland",
+    "category": "temples",
+    "name": "Bern Switzerland Temple",
+    "image": "./images/temples/bern-switzerland.jpeg",
+    "subtitle": "Dedicated 1955, the first temple in Europe"
+  },
+  {
+    "id": "copenhagen-denmark",
+    "category": "temples",
+    "name": "Copenhagen Denmark Temple",
+    "image": "./images/temples/copenhagen-denmark.jpeg",
+    "subtitle": "Dedicated 2004"
+  },
+  {
+    "id": "hong-kong-china",
+    "category": "temples",
+    "name": "Hong Kong China Temple",
+    "image": "./images/temples/hong-kong-china.png",
+    "subtitle": "Dedicated 1996"
+  },
+  {
+    "id": "lisbon-portugal",
+    "category": "temples",
+    "name": "Lisbon Portugal Temple",
+    "image": "./images/temples/lisbon-portugal.jpeg",
+    "subtitle": "Dedicated 2019"
+  },
+  {
+    "id": "london-england",
+    "category": "temples",
+    "name": "London England Temple",
+    "image": "./images/temples/london-england.jpeg",
+    "subtitle": "Dedicated 1958"
+  },
+  {
+    "id": "madrid-spain",
+    "category": "temples",
+    "name": "Madrid Spain Temple",
+    "image": "./images/temples/madrid-spain.jpeg",
+    "subtitle": "Dedicated 1999"
+  },
+  {
+    "id": "mount-timpanogos-utah",
+    "category": "temples",
+    "name": "Mount Timpanogos Utah Temple",
+    "image": "./images/temples/mount-timpanogos-utah.jpeg",
+    "subtitle": "Dedicated 1996"
+  },
+  {
+    "id": "oakland-california",
+    "category": "temples",
+    "name": "Oakland California Temple",
+    "image": "./images/temples/oakland-california.jpeg",
+    "subtitle": "Dedicated 1964"
+  },
+  {
+    "id": "paris-france",
+    "category": "temples",
+    "name": "Paris France Temple",
+    "image": "./images/temples/paris-france.jpeg",
+    "subtitle": "Dedicated 2017"
+  },
+  {
+    "id": "preston-england",
+    "category": "temples",
+    "name": "Preston England Temple",
+    "image": "./images/temples/preston-england.jpeg",
+    "subtitle": "Dedicated 1998"
+  },
+  {
+    "id": "rome-italy",
+    "category": "temples",
+    "name": "Rome Italy Temple",
+    "image": "./images/temples/rome-italy.jpeg",
+    "subtitle": "Dedicated 2019"
+  },
+  {
+    "id": "san-diego-california",
+    "category": "temples",
+    "name": "San Diego California Temple",
+    "image": "./images/temples/san-diego-california.jpeg",
+    "subtitle": "Dedicated 1993"
+  },
+  {
+    "id": "hague-netherlands",
+    "category": "temples",
+    "name": "The Hague Netherlands Temple",
+    "image": "./images/temples/hague-netherlands.jpeg",
+    "subtitle": "Dedicated 2002"
+  },
+  {
+    "id": "angel-moroni-spire",
+    "category": "objects",
+    "name": "The Angel Moroni Statue",
+    "image": "./images/objects/angel-moroni-spire.jpeg",
+    "subtitle": "Placed atop the spire of many temples"
+  },
+  {
+    "id": "temple-baptisms",
+    "category": "scenes",
+    "name": "A Temple Baptismal Font",
+    "image": "./images/scenes/temple-baptisms.png",
+    "subtitle": "Baptisms for the dead, resting on twelve oxen"
+  },
+  {
+    "id": "temple-baptisms-2",
+    "category": "scenes",
+    "name": "The Temple Baptismal Font",
+    "image": "./images/scenes/temple-baptisms-2.jpeg",
+    "subtitle": "Baptisms for the dead, resting on twelve oxen"
+  },
+  {
+    "id": "temple-sealings",
+    "category": "scenes",
+    "name": "The Sealing Room",
+    "image": "./images/scenes/temple-sealings.jpeg",
+    "subtitle": "Where families are sealed together"
+  }
+  ]
+}

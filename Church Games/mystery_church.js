@@ -51,8 +51,7 @@
       // ignore storage errors
     }
     return [
-      { name: "Player 1", points: 0, wins: 0 },
-      { name: "Player 2", points: 0, wins: 0 }
+      { name: "Player 1", points: 0, wins: 0 }
     ];
   }
 
@@ -138,7 +137,7 @@
     const results = await Promise.all(
       CATEGORIES.map(async (cat) => {
         try {
-          const res = await fetch(`${basePath}/${cat}.json`);
+          const res = await fetch(`${basePath}/data/${cat}.json`);
           if (!res.ok) return [];
           const items = await res.json();
           return items.map(item => ({ ...item, category: cat }));

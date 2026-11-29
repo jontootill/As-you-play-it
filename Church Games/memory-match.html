@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Match — Church Games</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .mm-setup,
+    .mm-board-wrap {
+      background: var(--card-bg);
+      border: 1px solid var(--gold-border);
+      padding: clamp(1.1rem, 3vw, 2rem);
+      box-shadow: 0 4px 14px rgba(31, 25, 22, 0.08);
+    }
+
+    .mm-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .mm-group-label {
+      display: block;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 0.65rem;
+    }
+
+    .mm-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .mm-grid-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .mm-choice-btn {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.75rem 1rem;
+      border: 1px solid var(--gold-border);
+      background: #fffdf8;
+      color: var(--ink-main);
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .mm-choice-btn.is-selected {
+      background: var(--accent-burgundy);
+      color: #fff9f0;
+      border-color: var(--accent-burgundy);
+    }
+
+    .mm-start-btn,
+    .mm-secondary-btn {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.75rem 1.35rem;
+      border: 1px solid var(--gold-border);
+      cursor: pointer;
+    }
+
+    .mm-start-btn {
+      background: var(--accent-burgundy);
+      color: #fff9f0;
+      border-color: var(--accent-burgundy);
+    }
+
+    .mm-start-btn:hover {
+      background: var(--accent-burgundy-hover);
+    }
+
+    .mm-secondary-btn {
+      background: var(--card-bg);
+      color: var(--ink-main);
+    }
+
+    .mm-hud {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid rgba(184, 148, 70, 0.35);
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+    }
+
+    .mm-players-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .mm-player-pill {
+      padding: 0.45rem 0.85rem;
+      border: 1px solid var(--gold-border);
+      background: #fffdf8;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+    }
+
+    .mm-player-pill.is-active {
+      background: var(--accent-burgundy);
+      color: #fff9f0;
+      border-color: var(--accent-burgundy);
+    }
+
+    .mm-hud-actions {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .mm-grid {
+      display: grid;
+      gap: clamp(0.35rem, 1.2vw, 0.75rem);
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      touch-action: manipulation;
+    }
+
+.mm-card {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  container-type: inline-size;
+  border: 1px solid var(--gold-border);
+  background: var(--card-bg);
+  padding: 0;
+  cursor: pointer;
+  overflow: hidden;
+  user-select: none;
+}
+
+.mm-card-back,
+.mm-card img,
+.mm-card-name {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+    .mm-card-back {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.mm-card img {
+  object-fit: contain;
+  padding: 0.2rem;
+  display: block;
+}
+
+.mm-card-name {
+  padding: 0.35rem;
+  background: var(--card-bg);
+  font-family: "Cinzel", Georgia, serif;
+  font-size: clamp(0.95rem, 17cqw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.12;
+  color: var(--ink-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.mm-card .is-hidden {
+  display: none;
+}
+
+    .mm-card.is-matched {
+      border-color: #2e6f40;
+      box-shadow: inset 0 0 0 2px #2e6f40;
+    }
+
+    .mm-center-emblem {
+      aspect-ratio: 1 / 1;
+      border: 1px dashed var(--gold-border);
+      background: rgba(242, 234, 217, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Cinzel", Georgia, serif;
+      color: var(--gold-border);
+      font-size: 1.2rem;
+    }
+
+    .mm-win-banner {
+      text-align: center;
+      margin-top: 1.5rem;
+      padding: 1.25rem;
+      border: 1px solid var(--gold-border);
+      background: #fffdf8;
+    }
+
+    .is-hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="folio-frame">
+    <div class="top-bar">
+      <a class="back-link" href="./index.html">&larr; Church Games</a>
+    </div>
+
+    <header class="playbill-header">
+      <p class="eyebrow">Card Pairs &bull; Scripture &amp; Church</p>
+      <h1>Memory Match</h1>
+      <div class="ornament" aria-hidden="true">
+        <span></span>
+        <span class="fleuron">&#10086;</span>
+        <span></span>
+      </div>
+      <p class="subtitle">Choose players, a category, and grid size, then flip cards to find every pair</p>
+    </header>
+
+    <main id="memory-app" data-data-url="./data/memory-match.json">
+      <section id="mm-setup" class="mm-setup" aria-label="Game Setup">
+        <div class="mm-group">
+          <span class="mm-group-label">1. Players</span>
+          <div id="mm-player-options" class="mm-grid-options">
+            <button type="button" class="mm-choice-btn is-selected" data-players="1">1 Player</button>
+            <button type="button" class="mm-choice-btn" data-players="2">2 Players</button>
+          </div>
+        </div>
+
+        <div class="mm-group">
+          <span class="mm-group-label">2. Choose Category</span>
+          <div id="mm-category-options" class="mm-options"></div>
+        </div>
+
+        <div class="mm-group">
+          <span class="mm-group-label">3. Choose Grid Size</span>
+          <div id="mm-grid-options" class="mm-grid-options">
+            <button type="button" class="mm-choice-btn" data-grid="3">3&times;3</button>
+            <button type="button" class="mm-choice-btn is-selected" data-grid="4">4&times;4</button>
+            <button type="button" class="mm-choice-btn" data-grid="5">5&times;5</button>
+            <button type="button" class="mm-choice-btn" data-grid="6">6&times;6</button>
+            <button type="button" class="mm-choice-btn" data-grid="7">7&times;7</button>
+          </div>
+        </div>
+
+        <button type="button" id="mm-start-btn" class="mm-start-btn">Start Game &rarr;</button>
+      </section>
+
+      <section id="mm-board-wrap" class="mm-board-wrap is-hidden" aria-label="Memory Board">
+        <div class="mm-hud">
+          <span id="mm-status-category">Category</span>
+          <span>Moves: <strong id="mm-moves">0</strong></span>
+          <span>Pairs: <strong id="mm-pairs">0 / 0</strong></span>
+          <div class="mm-hud-actions">
+            <button type="button" id="mm-restart-btn" class="mm-secondary-btn">Restart</button>
+            <button type="button" id="mm-setup-btn" class="mm-secondary-btn">Change Setup</button>
+          </div>
+        </div>
+
+        <div id="mm-players-bar" class="mm-players-bar is-hidden">
+          <div id="mm-p1-pill" class="mm-player-pill is-active">Player 1: <strong id="mm-p1-score">0</strong></div>
+          <div id="mm-p2-pill" class="mm-player-pill">Player 2: <strong id="mm-p2-score">0</strong></div>
+        </div>
+
+        <div id="mm-grid" class="mm-grid"></div>
+
+        <div id="mm-win-banner" class="mm-win-banner is-hidden">
+          <h2 id="mm-win-heading">All Pairs Matched!</h2>
+          <p id="mm-win-summary"></p>
+          <button type="button" id="mm-play-again-btn" class="mm-start-btn">Play Again</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="playbill-footer">
+      <p>Scripture &amp; Church History Editions</p>
+    </footer>
+  </div>
+
+  <script src="./memory-match.js"></script>
+</body>
+</html>
