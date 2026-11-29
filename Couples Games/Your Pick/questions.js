@@ -128,6 +128,8 @@ const imagePools = {
     { src: "images/medium/outfits/hairy-woman-in-lingerie.jpeg", gender: "female", label: "me wearing lingerie in all my hairy goodness" },
     { src: "images/medium/outfits/man-wearing-lingerie.jpeg", gender: "male", label: "me wearing lingerie" },
     { src: "images/medium/outfits/man-wearing-mankini.jpeg", gender: "male", label: "me wearing a mankini" },
+    { src: "images/medium/outfits/man-wearing-nothing.jpeg", gender: "male", label: "me wearing nothing" },
+    { src: "images/medium/outfits/woman-wearing-nothing.jpeg", gender: "female", label: "me wearing nothing" },
     { src: "images/medium/outfits/man-wearing-yfronts.jpeg", gender: "male", label: "me wearing y-fronts" }
   ],
 

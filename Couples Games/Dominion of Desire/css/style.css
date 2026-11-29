@@ -917,3 +917,28 @@ button:disabled {
   margin-top: 0;
   margin-bottom: 14px;
 }
+
+.rules-panel {
+  margin-top: 14px;
+}
+
+.rules-heading {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.05rem;
+  color: var(--gold-bright);
+  margin: 0 0 10px;
+}
+
+.rules-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 0.98rem;
+  color: var(--text-main);
+}
+
+.rules-list strong {
+  color: var(--gold);
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "who-1",
+    "week": 48,
+    "block": "Amos; Obadiah; Jonah",
+    "scripture": "Old Testament",
+    "answer": "Jonah",
+    "aliases": ["jonah", "the prophet jonah"],
+    "clues": [
+      "I was told to go to a great city, but I boarded a ship heading the opposite way.",
+      "A terrible storm struck, and the sailors cast lots to find out who was to blame. The lot fell on me.",
+      "I told the sailors to throw me into the sea, and the storm immediately became calm.",
+      "I spent three days and three nights inside a great fish.",
+      "I finally preached to the people of Nineveh, and then I was upset when God forgave them."
+    ],
+    "funFact": "Jesus referred to 'the sign of the prophet Jonas' as a symbol of His own three days in the tomb (Matthew 12:39–40)."
+  },
+  {
+    "id": "who-2",
+    "week": 48,
+    "block": "Amos; Obadiah; Jonah",
+    "scripture": "Old Testament",
+    "answer": "Amos",
+    "aliases": ["amos", "the prophet amos"],
+    "clues": [
+      "I prophesied in the days of King Uzziah of Judah and King Jeroboam of Israel.",
+      "I came from a town called Tekoa, and I made my living looking after sheep and gathering sycomore fruit.",
+      "I said I was not a prophet, nor a prophet's son, but the Lord took me and sent me to speak to Israel.",
+      "I warned of a famine, not of bread or water, but of hearing the words of the Lord.",
+      "I taught that the Lord will do nothing without revealing His secrets to His servants the prophets."
+    ],
+    "funFact": "Amos 3:7 is one of the most quoted verses about why we have living prophets today."
+  },
+  {
+    "id": "who-3",
+    "week": 49,
+    "block": "Micah; Nahum; Habakkuk; Zephaniah",
+    "scripture": "Old Testament",
+    "answer": "Micah",
+    "aliases": ["micah", "the prophet micah"],
+    "clues": [
+      "I came from a town called Moresheth, and I prophesied in the days of Jotham, Ahaz and Hezekiah.",
+      "I lived at the same time as Isaiah, and I warned both Samaria and Jerusalem.",
+      "I said nations would beat their swords into plowshares and their spears into pruninghooks.",
+      "I taught that the Lord asks us to do justly, love mercy and walk humbly with our God.",
+      "I prophesied that a ruler of Israel would come out of Bethlehem."
+    ],
+    "funFact": "When King Herod asked where the Christ would be born, the chief priests and scribes answered with Micah 5:2 (Matthew 2:4–6)."
+  },
+  {
+    "id": "who-4",
+    "week": 49,
+    "block": "Micah; Nahum; Habakkuk; Zephaniah",
+    "scripture": "Old Testament",
+    "answer": "Habakkuk",
+    "aliases": ["habakkuk", "the prophet habakkuk"],
+    "clues": [
+      "Unlike most prophets, I began by asking God questions instead of delivering a message.",
+      "I asked God why He let violence and wickedness go on in Judah without punishing it.",
+      "God answered that He was raising up the Chaldeans, the Babylonians, to bring judgment.",
+      "God told me to write the vision plainly on tablets so that anyone running past could read it.",
+      "I ended my book by saying that even if the fig tree does not blossom, I will rejoice in the Lord."
+    ],
+    "funFact": "Habakkuk 2:4, 'the just shall live by his faith', is quoted by Paul in Romans 1:17."
+  },
+  {
+    "id": "who-5",
+    "week": 50,
+    "block": "Haggai 1–2; Zechariah 1–4; 7–14",
+    "scripture": "Old Testament",
+    "answer": "Haggai",
+    "aliases": ["haggai", "the prophet haggai"],
+    "clues": [
+      "I prophesied in the second year of King Darius of Persia.",
+      "My messages were given to Zerubbabel the governor and Joshua the high priest.",
+      "I asked the people why they lived in fine houses while God's house lay in ruins.",
+      "I told the people, 'Consider your ways.'",
+      "I encouraged the Jews who had returned from Babylon to rebuild the temple."
+    ],
+    "funFact": "Haggai gave an exact date for each of his messages, which makes his short book one of the most precisely dated in the Old Testament."
+  },
+  {
+    "id": "who-6",
+    "week": 50,
+    "block": "Haggai 1–2; Zechariah 1–4; 7–14",
+    "scripture": "Old Testament",
+    "answer": "Zechariah",
+    "aliases": ["zechariah", "zachariah", "the prophet zechariah"],
+    "clues": [
+      "I was a priest as well as a prophet, and I began prophesying in the same year as Haggai.",
+      "I saw visions of horsemen, a golden candlestick and two olive trees.",
+      "I was told, 'Not by might, nor by power, but by my spirit.'",
+      "I prophesied that a king would come to Jerusalem lowly, riding on a donkey.",
+      "I foretold that the Shepherd would be valued at thirty pieces of silver."
+    ],
+    "funFact": "Zechariah's prophecy about the donkey was fulfilled when Jesus entered Jerusalem (Matthew 21:4–5), and the thirty pieces of silver were paid to Judas (Matthew 26:15)."
+  },
+  {
+    "id": "who-7",
+    "week": 51,
+    "block": "Malachi",
+    "scripture": "Old Testament",
+    "answer": "Malachi",
+    "aliases": ["malachi", "the prophet malachi"],
+    "clues": [
+      "My name means 'my messenger'.",
+      "My book is the last one in the Old Testament.",
+      "I rebuked the people for offering blind and lame animals as sacrifices.",
+      "I asked, 'Will a man rob God?'",
+      "I promised that if people paid their tithes, the Lord would open the windows of heaven."
+    ],
+    "funFact": "Moroni quoted from Malachi when he visited Joseph Smith in 1823 (Joseph Smith—History 1:36–39), and Jesus quoted him to the Nephites in 3 Nephi 24–25."
+  },
+  {
+    "id": "who-8",
+    "week": 51,
+    "block": "Malachi",
+    "scripture": "Old Testament",
+    "answer": "Elijah",
+    "aliases": ["elijah", "elias", "the prophet elijah"],
+    "clues": [
+      "I was fed by ravens by the brook Cherith during a famine.",
+      "I challenged the priests of Baal to a contest on Mount Carmel.",
+      "I did not die, but was taken up to heaven in a whirlwind.",
+      "I appeared with Moses on the Mount of Transfiguration.",
+      "Malachi said I would be sent before the great and dreadful day of the Lord."
+    ],
+    "funFact": "Latter-day Saints believe Elijah appeared in the Kirtland Temple on 3 April 1836 and restored the sealing keys (Doctrine and Covenants 110:13–16)."
+  },
+  {
+    "id": "who-9",
+    "week": 52,
+    "block": "Christmas",
+    "scripture": "New Testament",
+    "answer": "Mary",
+    "aliases": ["mary", "mary the mother of jesus", "the virgin mary"],
+    "clues": [
+      "I lived in Nazareth and was engaged to a carpenter.",
+      "An angel named Gabriel visited me and said I was highly favoured.",
+      "I was told I would conceive by the power of the Holy Ghost.",
+      "My cousin Elisabeth greeted me, and I answered with a song of praise.",
+      "I gave birth to Jesus in Bethlehem and laid Him in a manger."
+    ],
+    "funFact": "Mary's song of praise in Luke 1:46–55 begins 'My soul doth magnify the Lord' and is often called the Magnificat."
+  },
+  {
+    "id": "who-10",
+    "week": 52,
+    "block": "Christmas",
+    "scripture": "New Testament",
+    "answer": "Joseph",
+    "aliases": ["joseph", "joseph of nazareth", "joseph the carpenter", "mary's husband"],
+    "clues": [
+      "I was a descendant of King David.",
+      "I worked as a carpenter in Nazareth.",
+      "An angel appeared to me in a dream and told me not to fear taking Mary as my wife.",
+      "I travelled to Bethlehem with my family because of a decree from Caesar Augustus.",
+      "An angel warned me in a dream to take Mary and Jesus to Egypt to escape Herod."
+    ],
+    "funFact": "The Gospels do not record a single word spoken by Joseph, but they describe his actions each time he receives a message from an angel."
+  }
+]
