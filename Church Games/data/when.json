@@ -5,7 +5,7 @@
     "block": "Amos; Obadiah; Jonah",
     "scripture": "Old Testament",
     "answer": "When Nineveh repented",
-    "aliases": ["nineveh repented", "after jonah preached", "when the people of nineveh repented"],
+    "aliases": ["nineveh repented", "nineveh's repentance", "after jonah preached", "when the people of nineveh repented"],
     "clues": [
       "This happened after a prophet obeyed God's second call and travelled to a great city.",
       "The message was only a few words long: forty days until destruction.",
@@ -21,7 +21,7 @@
     "block": "Amos; Obadiah; Jonah",
     "scripture": "Old Testament",
     "answer": "When Jerusalem fell",
-    "aliases": ["the fall of jerusalem", "when jerusalem was attacked", "the destruction of jerusalem"],
+    "aliases": ["the fall of jerusalem", "fall of Jerusalem", "when jerusalem was attacked", "the destruction of jerusalem"],
     "clues": [
       "A prophet said this was a day on which people should not have rejoiced.",
       "Foreigners entered the city gates and cast lots over it.",
@@ -62,7 +62,7 @@
     "answer": "When Nineveh fell",
     "aliases": [
       "nineveh fell",
-      "the fall of nineveh",
+      "the fall of nineveh", "fall of nineveh",
       "when nineveh was destroyed",
       "the destruction of nineveh"
     ],
@@ -593,5 +593,325 @@
       "Jesus said to her, 'Thy faith hath saved thee; go in peace.'"
     ],
     "funFact": "Luke 7:50 gives this week of Come, Follow Me its title."
+  },
+  {
+    "id": "when-history-01",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Spring 1820",
+    "aliases": ["1820", "spring 1820", "spring of 1820"],
+    "clues": [
+      "Religious revivals were sweeping through western New York's 'Burned-over District.'",
+      "James Monroe was President of the United States, and King George IV had just taken the British throne.",
+      "A fourteen-year-old farm boy named Joseph Smith Jr. struggled over which church was right.",
+      "After reading James 1:5, he knelt in prayer in a grove of trees near Palmyra, New York.",
+      "God the Father and Jesus Christ appeared to him in the First Vision."
+    ],
+    "funFact": "Joseph Smith later noted that it was 'on the morning of a beautiful, clear day, early in the spring of eighteen hundred and twenty.'"
+  },
+  {
+    "id": "when-history-02",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "September 21–22, 1823",
+    "aliases": ["1823", "september 1823", "september 21 1823", "september 22 1823"],
+    "clues": [
+      "More than three years had passed since Joseph Smith's First Vision in the grove.",
+      "While praying in his upstairs bedroom at night, Joseph saw a light fill the room.",
+      "A messenger named Moroni appeared three times during the night and once more the next morning.",
+      "Moroni told Joseph of an ancient record written on gold plates buried in a nearby hill.",
+      "Joseph visited the Hill Cumorah the next day and saw the plates for the first time, though he could not yet take them."
+    ],
+    "funFact": "During his visits that night, Moroni quoted prophecies from Malachi, Isaiah, Joel, and Acts."
+  },
+  {
+    "id": "when-history-03",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "September 22, 1827",
+    "aliases": ["1827", "september 1827", "september 22 1827"],
+    "clues": [
+      "Earlier this same year, Joseph Smith had married Emma Hale in South Bainbridge, New York.",
+      "For four consecutive autumns, Joseph had met the angel Moroni at the Hill Cumorah for instruction.",
+      "Just after midnight, Joseph and Emma rode a borrowed horse and wagon to the hill.",
+      "Moroni finally placed the golden plates, the Urim and Thummim, and the breastplate into Joseph's hands.",
+      "Joseph was charged to guard the record with his life and translate it by the gift and power of God."
+    ],
+    "funFact": "Joseph Smith hid the golden plates inside a hollowed-out birch log and later in a wooden chest and a barrel of beans to keep treasure-seekers from stealing them."
+  },
+  {
+    "id": "when-history-04",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "May 15, 1829",
+    "aliases": ["1829", "may 1829", "may 15 1829"],
+    "clues": [
+      "Oliver Cowdery had arrived in Harmony, Pennsylvania, just five weeks earlier to act as Joseph Smith's scribe.",
+      "While translating 3 Nephi, Joseph and Oliver read the Savior's teachings about baptism.",
+      "They walked into the woods near the Susquehanna River to ask the Lord about authority to baptize.",
+      "A heavenly messenger—John the Baptist—descended in a cloud of light and laid his hands on their heads.",
+      "The Aaronic Priesthood was restored, and Joseph and Oliver baptized each other in the river."
+    ],
+    "funFact": "This event is recorded in Doctrine and Covenants section 13 as well as Joseph Smith—History 1:68–72."
+  },
+  {
+    "id": "when-history-05",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "March 26, 1830",
+    "aliases": ["march 1830", "march 26 1830"],
+    "clues": [
+      "E. B. Grandin's print shop in Palmyra, New York, had worked for seven months setting type by hand.",
+      "Martin Harris had mortgaged his farm for $3,000 to guarantee payment for the 5,000-copy print run.",
+      "A local newspaper, the Wayne Sentinel, announced that the volume was finally ready for sale.",
+      "Bound in calfskin leather, the first printed copies of the Book of Mormon went on sale to the public.",
+      "This milestone came just eleven days before the formal organization of the Church."
+    ],
+    "funFact": "The 1830 first edition of the Book of Mormon was printed without chapter-and-verse numbers; verses were added later by Orson Pratt in 1879."
+  },
+  {
+    "id": "when-history-06",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "April 6, 1830",
+    "aliases": ["1830", "april 1830", "april 6 1830"],
+    "clues": [
+      "Roughly fifty believers gathered inside Peter Whitmer Sr.'s log home in Fayette, New York.",
+      "Six men served as official incorporators to satisfy New York religious corporation law.",
+      "Those present unanimously sustained Joseph Smith as First Elder and Oliver Cowdery as Second Elder.",
+      "The sacrament was administered, and new converts were confirmed by the laying on of hands.",
+      "The Church of Jesus Christ of Latter-day Saints was formally organized on this Tuesday."
+    ],
+    "funFact": "Doctrine and Covenants section 20 outlines the duties of priesthood offices and the sacrament prayers given in connection with this organization."
+  },
+  {
+    "id": "when-history-07",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "February 27, 1833",
+    "aliases": ["1833", "february 1833", "february 27 1833"],
+    "clues": [
+      "Elders in the School of the Prophets were meeting in the upper room of the Newel K. Whitney Store in Kirtland, Ohio.",
+      "Emma Smith had expressed concern about cleaning up tobacco stains and smoke after their meetings.",
+      "Joseph Smith inquired of the Lord regarding the use of tobacco and strong drinks.",
+      "A revelation was given 'for the benefit of the council of high priests, assembled in Kirtland, and the church.'",
+      "Doctrine and Covenants section 89—the Word of Wisdom—was received on this day."
+    ],
+    "funFact": "In addition to warning against alcohol, tobacco, and hot drinks, the Word of Wisdom encourages wholesome herbs, fruits, and grains."
+  },
+  {
+    "id": "when-history-08",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "March 27, 1836",
+    "aliases": ["1836", "march 1836", "march 27 1836"],
+    "clues": [
+      "Nearly a thousand Saints crowded into the lower court of a newly finished stone house of worship in Kirtland, Ohio.",
+      "The service lasted seven hours and included the first public singing of W. W. Phelps's hymn 'The Spirit of God.'",
+      "Joseph Smith read an inspired dedicatory prayer now recorded as Doctrine and Covenants section 109.",
+      "The congregation stood and gave the sacred Hosanna Shout.",
+      "The Kirtland Temple was dedicated on this Sunday."
+    ],
+    "funFact": "One week later, on Easter Sunday, April 3, 1836, the Savior, Moses, Elias, and Elijah appeared in the Kirtland Temple (D&C 110)."
+  },
+  {
+    "id": "when-history-09",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "July 1837",
+    "aliases": ["1837", "july 1837", "summer 1837"],
+    "clues": [
+      "Apostasy and banking troubles were shaking the Church in Kirtland, Ohio.",
+      "Joseph Smith told Heber C. Kimball that the Spirit whispered, 'Let my servant Heber go to England and proclaim my Gospel.'",
+      "Seven missionaries—including Heber C. Kimball and Orson Hyde—sailed across the Atlantic aboard the ship Garrick.",
+      "On July 23, they preached their first sermons in Preston, Lancashire.",
+      "On July 30, the first British converts were baptized in the River Ribble."
+    ],
+    "funFact": "Within eight months of arriving in July 1837, the missionaries in Britain had baptized roughly 2,000 people."
+  },
+  {
+    "id": "when-history-10",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "October 27, 1838",
+    "aliases": ["1838", "october 1838", "october 27 1838"],
+    "clues": [
+      "Tensions between Latter-day Saint settlers and neighbors in northern Missouri had boiled over into skirmishes.",
+      "Exaggerated reports reached Jefferson City claiming the Saints were in open rebellion.",
+      "Missouri Governor Lilburn W. Boggs issued Executive Order 44.",
+      "The order declared that the Saints 'must be treated as enemies, and must be exterminated or driven from the State.'",
+      "Within days, Far West was surrounded and thousands of Saints were forced to flee Missouri during winter."
+    ],
+    "funFact": "Missouri Governor Christopher 'Kit' Bond formally rescinded Governor Boggs's 1838 Extermination Order in 1976."
+  },
+  {
+    "id": "when-history-11",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "March 17, 1842",
+    "aliases": ["1842", "march 1842", "march 17 1842"],
+    "clues": [
+      "Sarah Granger Kimball and Margaret Cook wanted to organize a sewing society to help workers building the Nauvoo Temple.",
+      "Joseph Smith suggested organizing the women under the pattern of the priesthood instead.",
+      "Twenty women gathered in the upper assembly room of the Red Brick Store in Nauvoo, Illinois.",
+      "Emma Smith was chosen as president, with Sarah M. Cleveland and Elizabeth Ann Whitney as counselors.",
+      "The Female Relief Society of Nauvoo was founded on this Thursday."
+    ],
+    "funFact": "By the end of 1842, membership in the Nauvoo Relief Society had grown from 20 women to more than 1,100."
+  },
+  {
+    "id": "when-history-12",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "June 27, 1844",
+    "aliases": ["1844", "june 1844", "june 27 1844"],
+    "clues": [
+      "Earlier that month, the Nauvoo City Council had ordered the destruction of an anti-Mormon press called the Nauvoo Expositor.",
+      "Joseph and Hyrum Smith had surrendered to stand trial in Carthage, Illinois.",
+      "Around 5:00 p.m., an armed mob with blackened faces stormed Carthage Jail.",
+      "Hyrum Smith was shot first inside the upstairs room, followed by Joseph Smith near the open window.",
+      "The Prophet Joseph Smith and Patriarch Hyrum Smith were martyred on this afternoon."
+    ],
+    "funFact": "Willard Richards escaped Carthage Jail virtually unharmed, having only the tip of his ear grazed by a musket ball."
+  },
+  {
+    "id": "when-history-13",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "February 4, 1846",
+    "aliases": ["1846", "february 1846", "february 4 1846"],
+    "clues": [
+      "Mob pressure in Illinois forced the Saints to begin evacuating Nauvoo earlier than planned.",
+      "Charles Shumway drove the first pioneer wagon down Parley's Street to the Mississippi River ferry.",
+      "Within weeks, the river froze solid, allowing wagons to cross on a bridge of ice.",
+      "Thousands of Latter-day Saints abandoned their homes and temple in Nauvoo to head west across Iowa.",
+      "The great Mormon pioneer exodus began on this frigid winter day."
+    ],
+    "funFact": "Before leaving Nauvoo in February 1846, thousands of Saints worked day and night to receive their temple ordinances in the nearly completed Nauvoo Temple."
+  },
+  {
+    "id": "when-history-14",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "July 24, 1847",
+    "aliases": ["1847", "july 1847", "july 24 1847"],
+    "clues": [
+      "A vanguard company of 143 men, 3 women, and 2 children had traveled more than a thousand miles from Winter Quarters.",
+      "Advance scouts had entered the valley two days earlier and begun plowing and damming City Creek.",
+      "Suffering from mountain fever, Brigham Young rode out of Emigration Canyon in Wilford Woodruff's carriage.",
+      "Looking over the Salt Lake Valley, Brigham Young declared, 'This is the right place.'",
+      "The main pioneer vanguard arrived in the Salt Lake Valley on this Saturday, now celebrated as Pioneer Day."
+    ],
+    "funFact": "Just four days after arriving on July 24, 1847, Brigham Young designated the exact site for the Salt Lake Temple."
+  },
+  {
+    "id": "when-history-15",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Summer 1848",
+    "aliases": ["1848", "summer 1848", "spring 1848", "may 1848", "june 1848"],
+    "clues": [
+      "Pioneers in the Salt Lake Valley had planted their very first spring crops to survive the coming winter.",
+      "Swarms of black crickets descended from the foothills and began devouring the young green shoots.",
+      "Families beat the insects with brooms, burned brush, and dug water trenches, but the crickets kept coming.",
+      "Flocks of seagulls flew in from the Great Salt Lake, gorging on the crickets and regurgitating them before eating more.",
+      "The pioneer harvest was saved in what became known as the Miracle of the Gulls."
+    ],
+    "funFact": "The Seagull Monument on Temple Square was sculpted by Mahonri Young, a grandson of Brigham Young."
+  },
+  {
+    "id": "when-history-16",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "April 6, 1853",
+    "aliases": ["1853", "april 1853", "april 6 1853"],
+    "clues": [
+      "Twenty-three years to the day had passed since the organization of the Church in Fayette, New York.",
+      "Thousands of Saints gathered around a large excavation on Temple Square in Salt Lake City.",
+      "The First Presidency laid the massive southeast cornerstone of a great granite temple.",
+      "Three more cornerstones were laid by priesthood quorums at the remaining corners.",
+      "Construction officially began on the Salt Lake Temple—a project that would take forty years to finish."
+    ],
+    "funFact": "Truman O. Angell, Brigham Young's brother-in-law, served as the principal architect of the Salt Lake Temple."
+  },
+  {
+    "id": "when-history-17",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "October–November 1856",
+    "aliases": ["1856", "fall 1856", "autumn 1856", "november 1856", "october 1856"],
+    "clues": [
+      "To save money, newly arrived European converts pushed and pulled two-wheeled wooden carts across the plains.",
+      "Two late-departing companies—led by James G. Willie and Edward Martin—were caught in Wyoming by fierce early snowstorms.",
+      "At October General Conference in Salt Lake City, Brigham Young called for immediate teams, food, and warm clothing to rescue them.",
+      "Rescuers battled blizzards to reach the starving pioneers at Rocky Ridge and Martin's Cove.",
+      "The Willie and Martin handcart tragedy and rescue unfolded during these autumn months."
+    ],
+    "funFact": "Between 1856 and 1860, ten handcart companies traveled to Utah; eight of the ten completed the journey with remarkably low mortality."
+  },
+  {
+    "id": "when-history-18",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "April 6, 1877",
+    "aliases": ["1877", "april 1877", "april 6 1877"],
+    "clues": [
+      "Brigham Young was in his final year of life and spent the winter in southern Utah.",
+      "Workers had completed a gleaming white-plastered sandstone temple in Utah's Dixie.",
+      "During General Conference held inside the new building, Daniel H. Wells offered the dedicatory prayer.",
+      "Here, full temple endowments for the dead were performed for the first time in a completed temple.",
+      "The St. George Temple was dedicated on this Friday—the first temple completed in Utah."
+    ],
+    "funFact": "Brigham Young died in Salt Lake City on August 29, 1877, just four months after dedicating the St. George Temple."
+  },
+  {
+    "id": "when-history-19",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "September–October 1890",
+    "aliases": ["1890", "september 1890", "october 1890"],
+    "clues": [
+      "Federal laws had disenfranchised Church members, imprisoned leaders, and threatened to seize Church temples.",
+      "President Wilford Woodruff prayed earnestly for guidance on the future of the Church and its temples.",
+      "In a vision, the Lord showed him what would happen to the Church and temple work if plural marriage did not cease.",
+      "On September 24, he issued Official Declaration 1 (the Manifesto), advising members to refrain from contracting any marriage forbidden by the law of the land.",
+      "On October 6, Latter-day Saints unanimously sustained the Manifesto in General Conference."
+    ],
+    "funFact": "Official Declaration 1 appears at the end of the Doctrine and Covenants alongside Wilford Woodruff's explanatory excerpts from three sermons."
+  },
+  {
+    "id": "when-history-20",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "April 6, 1893",
+    "aliases": ["1893", "april 1893", "april 6 1893"],
+    "clues": [
+      "Exactly one year earlier, forty thousand Saints had cheered as the capstone and angel Moroni statue were set in place.",
+      "Forty years had passed since Brigham Young and the First Presidency laid the southeast cornerstone.",
+      "President Wilford Woodruff offered the dedicatory prayer inside the upper assembly room.",
+      "Over 70,000 Latter-day Saints attended thirty-one dedication sessions during April.",
+      "The Salt Lake Temple was finally dedicated on this Thursday."
+    ],
+    "funFact": "During the Salt Lake Temple dedication in April 1893, non-member civic leaders were also invited to tour the building prior to the dedicatory services."
   }
 ]

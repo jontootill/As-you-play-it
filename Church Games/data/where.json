@@ -543,5 +543,325 @@
       "Jesus raised him from the dead."
     ],
     "funFact": "Nain is mentioned only once in the Bible, in Luke 7:11."
+  },
+  {
+    "id": "where-history-01",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "The Sacred Grove",
+    "aliases": ["sacred grove", "the sacred grove", "palmyra woods", "smith farm woods"],
+    "clues": [
+      "I am a quiet stand of hardwood trees on the western edge of a family farm in Manchester, New York.",
+      "In the spring of 1820, a fourteen-year-old boy came here alone after reading James 1:5.",
+      "As he knelt to pray, a thick darkness seized him before a pillar of light descended from above.",
+      "Here, God the Father and His Son, Jesus Christ, appeared in person and spoke to him by name.",
+      "Today, visitors walk peaceful trails beneath my beech and maple trees near Palmyra, New York."
+    ],
+    "funFact": "A witness tree study confirmed that several massive beech and sugar maple trees still standing in the Sacred Grove were already alive in 1820."
+  },
+  {
+    "id": "where-history-02",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Hill Cumorah",
+    "aliases": ["hill cumorah", "cumorah", "the hill cumorah"],
+    "clues": [
+      "I am a prominent glacial drumlin rising above the farmland south of Palmyra, New York.",
+      "Around 421 AD, a Nephite commander buried sacred metal records near my summit.",
+      "Beginning in September 1823, an angel met a young prophet on my western slope once every year for four years.",
+      "In September 1827, the golden plates, Urim and Thummim, and breastplate were finally entrusted to Joseph Smith here.",
+      "A tall granite monument crowned by a statue of the angel Moroni now stands at my crest."
+    ],
+    "funFact": "The Hill Cumorah rises roughly 110 feet above the surrounding Ontario County valley floor."
+  },
+  {
+    "id": "where-history-03",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Harmony, Pennsylvania",
+    "aliases": ["harmony", "harmony pennsylvania", "harmony pa", "oakland township"],
+    "clues": [
+      "I am a rural settlement along the Susquehanna River in northeastern Pennsylvania.",
+      "Joseph and Emma Smith moved here in late 1827 to escape relentless harassment in New York.",
+      "Here, Oliver Cowdery arrived in April 1829 and began serving as scribe for the translation of the Book of Mormon.",
+      "Nearby along the riverbanks, John the Baptist restored the Aaronic Priesthood in May 1829.",
+      "Peter, James, and John also restored the Melchizedek Priesthood in my surrounding woods."
+    ],
+    "funFact": "The vast majority of the Book of Mormon was translated in Joseph and Emma Smith's small frame home in Harmony between April and May 1829."
+  },
+  {
+    "id": "where-history-04",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Peter Whitmer Farm (Fayette, New York)",
+    "aliases": ["fayette", "fayette new york", "peter whitmer farm", "whitmer farm", "fayette ny"],
+    "clues": [
+      "I am a homestead in Seneca County, New York, between Seneca and Cayuga Lakes.",
+      "In June 1829, my family welcomed Joseph Smith and Oliver Cowdery into our home to finish translating the Book of Mormon.",
+      "In the nearby woods, the Three Witnesses beheld the angel Moroni and the golden plates.",
+      "On April 6, 1830, six official organizers and roughly fifty guests gathered inside my log home.",
+      "Here, The Church of Jesus Christ of Latter-day Saints was formally organized."
+    ],
+    "funFact": "Doctrine and Covenants sections 14 through 18, 20 through 22, and 28 through 38 were received at or near the Peter Whitmer farm."
+  },
+  {
+    "id": "where-history-05",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Newel K. Whitney Store (Kirtland, Ohio)",
+    "aliases": ["whitney store", "newel k whitney store", "kirtland store", "newel k. whitney store"],
+    "clues": [
+      "I am a two-story mercantile building standing at the crossroads of a growing Ohio town.",
+      "In February 1831, Joseph Smith stepped inside and greeted my proprietor by name, saying, 'Thou art the man!'",
+      "Joseph and Emma Smith lived in my upstairs rooms from 1832 to 1833.",
+      "In my upper room, the School of the Prophets met and smelled tobacco smoke that prompted a famous health revelation.",
+      "Here, Doctrine and Covenants section 89—the Word of Wisdom—was received in February 1833."
+    ],
+    "funFact": "More than a dozen revelations in the Doctrine and Covenants were received inside the Newel K. Whitney Store."
+  },
+  {
+    "id": "where-history-06",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Kirtland Temple",
+    "aliases": ["kirtland temple", "the kirtland temple"],
+    "clues": [
+      "I was the very first temple built in this dispensation, constructed between 1833 and 1836.",
+      "Saints sacrificed their time, savings, and even crushed fine china to mix into my exterior plaster so my walls would sparkle.",
+      "Inside my main assembly room, movable canvas veils could divide the space into smaller classrooms.",
+      "At my dedication in March 1836, the Saints sang 'The Spirit of God' and gave the Hosanna Shout.",
+      "One week after my dedication, Jesus Christ, Moses, Elias, and Elijah appeared within my walls."
+    ],
+    "funFact": "Unlike later temples, the Kirtland Temple did not have a baptismal font; it was designed primarily as a house of learning, worship, and priesthood assembly."
+  },
+  {
+    "id": "where-history-07",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Independence, Missouri (Jackson County)",
+    "aliases": ["independence", "independence missouri", "jackson county", "center place", "zion missouri"],
+    "clues": [
+      "I sit near the western border of Missouri, close to the starting point of the Santa Fe and Oregon Trails.",
+      "In July 1831, a revelation identified me as the 'center place' of the City of Zion.",
+      "On August 3, 1831, Joseph Smith dedicated a specific lot here for a future temple.",
+      "W. W. Phelps operated a printing press here that published early copies of the Book of Commandments.",
+      "In late 1833, mobs drove the Saints out of my county across the Missouri River."
+    ],
+    "funFact": "Joseph Smith placed a corner marker stone on the Independence temple lot in August 1831 that remained undisturbed for decades."
+  },
+  {
+    "id": "where-history-08",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Liberty Jail",
+    "aliases": ["liberty jail", "liberty missouri", "liberty clay county"],
+    "clues": [
+      "I am a thick-walled stone building in Clay County, Missouri, built with four-foot-thick double walls filled with loose rubble.",
+      "From December 1838 to April 1839, six Church leaders were imprisoned in my freezing lower dungeon.",
+      "My ceiling was barely six feet high, forcing tall men like Hyrum Smith to stoop constantly.",
+      "Inside my dark walls, Joseph Smith cried out, 'O God, where art thou?'",
+      "In answer to that prayer, Doctrine and Covenants sections 121, 122, and 123 were revealed here."
+    ],
+    "funFact": "Because of the revelations received inside its walls, Latter-day Saints often refer to Liberty Jail as a 'prison-temple.'"
+  },
+  {
+    "id": "where-history-09",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Far West, Missouri",
+    "aliases": ["far west", "far west missouri", "caldwell county"],
+    "clues": [
+      "I was founded in 1836 in Caldwell County, Missouri, as a refuge for Saints expelled from earlier settlements.",
+      "By 1838, I had grown into a thriving community of several thousand Latter-day Saints.",
+      "In April 1838, a revelation here established the official full name of the Church and the law of tithing.",
+      "In October 1838, state militia surrounded me and arrested Joseph Smith and other leaders.",
+      "In April 1839, the Twelve Apostles returned secretly at night to my temple site before departing for their mission to Great Britain."
+    ],
+    "funFact": "At Far West, Wilford Woodruff and George A. Smith were ordained Apostles on the cornerstone of the temple lot in the middle of the night."
+  },
+  {
+    "id": "where-history-10",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Preston, England (River Ribble)",
+    "aliases": ["preston", "preston england", "river ribble", "vauxhall chapel"],
+    "clues": [
+      "I am a bustling Lancashire mill town in northwest England.",
+      "In July 1837, Heber C. Kimball, Orson Hyde, and five companions arrived here to open the first overseas mission of the Church.",
+      "They preached their first sermons in my Vauxhall Chapel before large crowds.",
+      "On July 30, 1837, nine converts—led by George D. Watt—were baptized in the River Ribble here.",
+      "I am home to the oldest continuously functioning congregation in the Church."
+    ],
+    "funFact": "George D. Watt won a footrace to the water's edge on July 30, 1837, making him the very first convert baptized in Great Britain."
+  },
+  {
+    "id": "where-history-11",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Nauvoo, Illinois",
+    "aliases": ["nauvoo", "nauvoo illinois", "commerce illinois", "city beautiful"],
+    "clues": [
+      "I sit on a sweeping bend of the Mississippi River in western Illinois, once known as a swampy village called Commerce.",
+      "When the Saints drained my swamps in 1839, Joseph Smith renamed me from a Hebrew word meaning 'beautiful.'",
+      "By 1844, my population rivaled Chicago's, and I boasted my own university, newspaper, and Nauvoo Legion.",
+      "Baptisms for the dead were first performed in the river bordering my streets.",
+      "A majestic limestone temple crowned my bluff overlooking the Mississippi."
+    ],
+    "funFact": "In the 1840s, Nauvoo was one of the largest cities in Illinois, with a population of roughly 12,000 people."
+  },
+  {
+    "id": "where-history-12",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Red Brick Store (Nauvoo, Illinois)",
+    "aliases": ["red brick store", "joseph smith red brick store", "the red brick store"],
+    "clues": [
+      "I am a two-story brick commercial building near the Mississippi River landing in Nauvoo.",
+      "My ground floor sold groceries, hardware, and dry goods, while Joseph Smith kept his private office upstairs.",
+      "On March 17, 1842, twenty women met in my upper room to organize the Female Relief Society of Nauvoo.",
+      "In May 1842, Joseph Smith introduced the full temple endowment ceremony in my second-floor assembly room.",
+      "I served as the administrative heart of the Church in Nauvoo until the temple was ready."
+    ],
+    "funFact": "Emma Smith was elected the first president of the Relief Society in the upstairs room of the Red Brick Store."
+  },
+  {
+    "id": "where-history-13",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Carthage Jail",
+    "aliases": ["carthage jail", "carthage illinois", "carthage"],
+    "clues": [
+      "I am a two-story stone county jail located about twenty miles southeast of Nauvoo, Illinois.",
+      "In June 1844, Joseph and Hyrum Smith surrendered here under a pledge of protection from Governor Thomas Ford.",
+      "John Taylor and Willard Richards stayed voluntarily with the brothers in my upstairs bedroom.",
+      "On the afternoon of June 27, 1844, a mob with painted faces stormed up my stairs.",
+      "Here, Joseph and Hyrum Smith sealed their testimonies with their blood."
+    ],
+    "funFact": "Before the attack at Carthage Jail, John Taylor sang 'A Poor Wayfaring Man of Grief' twice at Joseph Smith's request."
+  },
+  {
+    "id": "where-history-14",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Winter Quarters, Nebraska",
+    "aliases": ["winter quarters", "winter quarters nebraska", "florence nebraska", "omaha"],
+    "clues": [
+      "I was a temporary pioneer settlement built on the west bank of the Missouri River in present-day Omaha, Nebraska.",
+      "During the harsh winter of 1846–1847, thousands of Saints lived here in log cabins and sod dugouts.",
+      "Scurvy, malaria, and freezing cold claimed hundreds of lives, leaving a large pioneer cemetery on my hillside.",
+      "Here, Brigham Young received Doctrine and Covenants section 136, organizing the Saints into companies for the trek west.",
+      "In April 1847, the vanguard pioneer company departed from my streets toward the Rocky Mountains."
+    ],
+    "funFact": "At its peak in the winter of 1846–1847, Winter Quarters had more than 800 log cabins and sod houses."
+  },
+  {
+    "id": "where-history-15",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Martin's Cove, Wyoming",
+    "aliases": ["martins cove", "martin's cove", "sweetwater river", "devil's gate"],
+    "clues": [
+      "I am a sheltered granite alcove along the Sweetwater River in central Wyoming, near Devil's Gate.",
+      "In November 1856, an early blizzard trapped the Edward Martin handcart company in subzero temperatures near my entrance.",
+      "Rescuers from Salt Lake City found stranded emigrants suffering from frostbite and exhaustion.",
+      "Three young men—George Grant, Robert Burton, and David Kimball—carried freezing pioneers across the icy Sweetwater River here.",
+      "My rocky walls shielded hundreds of handcart pioneers from deadly prairie winds for five days."
+    ],
+    "funFact": "Today, Martin's Cove is preserved as a historic site where visitors can pull replica handcarts along the trail."
+  },
+  {
+    "id": "where-history-16",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Emigration Canyon (This Is the Place)",
+    "aliases": ["emigration canyon", "this is the place", "mouth of emigration canyon", "big mountain"],
+    "clues": [
+      "I am a mountain pass cutting through the Wasatch Range just east of the Salt Lake Valley.",
+      "In 1846, the Donner-Reed party hacked a rough wagon road through my brushy slopes.",
+      "On July 22, 1847, advance scouts Orson Pratt and Erastus Snow emerged from my canyon into the valley below.",
+      "Two days later, an ill Brigham Young looked out from my mouth and declared, 'It is enough. This is the right place. Drive on.'",
+      "A grand monument featuring bronze figures of pioneer leaders now stands at my exit."
+    ],
+    "funFact": "Wilford Woodruff drove the carriage carrying Brigham Young when they exited Emigration Canyon on July 24, 1847."
+  },
+  {
+    "id": "where-history-17",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Salt Lake Tabernacle",
+    "aliases": ["salt lake tabernacle", "the tabernacle", "mormon tabernacle", "temple square tabernacle"],
+    "clues": [
+      "I am a famous domed auditorium on Temple Square built between 1864 and 1867.",
+      "My turtle-shell wooden roof spans 150 feet wide and 250 feet long without a single interior support pillar.",
+      "Builders fastened my lattice-truss timber arches together using wooden dowels and rawhide strips.",
+      "Because of my acoustics, a pin dropped at my pulpit can be heard clearly at the far back gallery.",
+      "I have served as the longtime home of the Tabernacle Choir and housed General Conference for over a century."
+    ],
+    "funFact": "The massive pipe organ inside the Salt Lake Tabernacle contains 11,623 pipes."
+  },
+  {
+    "id": "where-history-18",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "St. George Temple",
+    "aliases": ["st george temple", "st. george temple", "saint george temple"],
+    "clues": [
+      "I stand in Utah's warm 'Dixie' region, built of locally quarried red sandstone and covered in gleaming white plaster.",
+      "Before builders could lay my foundation, they had to pound volcanic lava rock into swampy ground using a cannon barrel.",
+      "I was the first temple completed in Utah, dedicated in April 1877 just months before Brigham Young's death.",
+      "Here, Wilford Woodruff performed vicarious temple ordinances for the Founding Fathers of the United States.",
+      "I am the oldest continuously operating temple in the Church."
+    ],
+    "funFact": "A lightning strike shortly after Brigham Young's death damaged the original tower of the St. George Temple, prompting builders to replace it with the taller cupola seen today."
+  },
+  {
+    "id": "where-history-19",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Manti Temple",
+    "aliases": ["manti temple", "the manti temple"],
+    "clues": [
+      "I sit atop a steep oolite limestone hill in Sanpete Valley in central Utah.",
+      "Brigham Young dedicated my hilltop site in April 1877, remarking that Moroni had once stood on that very spot.",
+      "I am famous inside for my twin self-supporting spiral staircases that ascend without central support columns.",
+      "Wilford Woodruff dedicated me in May 1888.",
+      "For decades, an annual pageant telling the story of the Book of Mormon was performed on my grassy hillside."
+    ],
+    "funFact": "Craftsman William Folsom designed the Manti Temple's spiral staircases using shipbuilding joinery techniques so they stand without a center post."
+  },
+  {
+    "id": "where-history-20",
+    "week": null,
+    "block": "Church History",
+    "scripture": "Church History",
+    "answer": "Salt Lake Temple",
+    "aliases": ["salt lake temple", "the salt lake temple"],
+    "clues": [
+      "Four days after entering the Salt Lake Valley in July 1847, Brigham Young struck his cane into the ground and declared, 'Here we will build a temple to our God.'",
+      "Workers quarried my grey granite blocks twenty miles away in Little Cottonwood Canyon and hauled them by ox team and later by rail.",
+      "My construction spanned forty years, surviving the Utah War and the rebuilding of my cracked sandstone foundation.",
+      "Cyrus Dallin sculpted the gilded statue of the angel Moroni that stands atop my highest eastern spire.",
+      "President Wilford Woodruff dedicated me in April 1893."
+    ],
+    "funFact": "During the 40 years it took to build the Salt Lake Temple, four Church Presidents—Brigham Young, John Taylor, Wilford Woodruff, and Lorenzo Snow—took part in its milestones."
   }
 ]
