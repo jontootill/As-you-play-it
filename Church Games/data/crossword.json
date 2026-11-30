@@ -1,0 +1,841 @@
+{
+  "words": [
+    {
+      "id": "cw-moroni",
+      "answer": "MORONI",
+      "clues": {
+        "easy": "Ancient prophet who sealed up the golden plates and visited Joseph Smith.",
+        "medium": "Final writer of the Book of Mormon who gave the promise in chapter 10.",
+        "hard": "His statue crowns temple spires, and his final exhortation centres on charity and real intent."
+      }
+    },
+    {
+      "id": "cw-nephi",
+      "answer": "NEPHI",
+      "clues": {
+        "easy": "Book of Mormon prophet who built a ship.",
+        "medium": "He said he would go and do what the Lord commanded.",
+        "hard": "The son of Lehi who records a vision of the tree of life and the interpretation given by an angel."
+      }
+    },
+    {
+      "id": "cw-lehi",
+      "answer": "LEHI",
+      "clues": {
+        "easy": "Father of Nephi who led his family from Jerusalem.",
+        "medium": "A prophet whose family travelled into the wilderness and crossed the sea.",
+        "hard": "His dream of a tree, a rod and a great building opens the Book of Mormon narrative."
+      }
+    },
+    {
+      "id": "cw-sariah",
+      "answer": "SARIAH",
+      "clues": {
+        "easy": "Wife of Lehi and mother of Nephi.",
+        "medium": "She rejoiced when her sons returned safely from Jerusalem.",
+        "hard": "The matriarch whose fears turned to testimony after her sons returned with the brass plates."
+      }
+    },
+    {
+      "id": "cw-plates",
+      "answer": "PLATES",
+      "clues": {
+        "easy": "The metal records from which the Book of Mormon was translated.",
+        "medium": "A record Moroni hid in the Hill Cumorah.",
+        "hard": "The engraved source material entrusted successively to Nephite record keepers."
+      }
+    },
+    {
+      "id": "cw-temple",
+      "answer": "TEMPLE",
+      "clues": {
+        "easy": "A sacred house of the Lord.",
+        "medium": "A place for ordinances, covenants and worship.",
+        "hard": "A dedicated structure associated with endowment, sealing and the making of sacred covenants."
+      }
+    },
+    {
+      "id": "cw-covenant",
+      "answer": "COVENANT",
+      "clues": {
+        "easy": "A sacred promise between God and a person.",
+        "medium": "A solemn agreement with God, accompanied by commitments and blessings.",
+        "hard": "A binding relationship with the Lord, entered through ordinances and kept through faithfulness."
+      }
+    },
+    {
+      "id": "cw-baptism",
+      "answer": "BAPTISM",
+      "clues": {
+        "easy": "An ordinance performed by immersion.",
+        "medium": "The first covenantal ordinance of the restored gospel.",
+        "hard": "The birth into a new life, followed by confirmation and the gift of the Holy Ghost."
+      }
+    },
+    {
+      "id": "cw-eden",
+      "answer": "EDEN",
+      "clues": {
+        "easy": "The garden where Adam and Eve lived.",
+        "medium": "The setting of the Creation account before the Fall.",
+        "hard": "The garden from which humanity's mortal journey began."
+      }
+    },
+    {
+      "id": "cw-joseph",
+      "answer": "JOSEPH",
+      "clues": {
+        "easy": "The first name of the latter-day prophet who restored the Church.",
+        "medium": "The young man who prayed in a grove and saw the Father and the Son.",
+        "hard": "The seer whose First Vision began the Restoration in the spring of 1820."
+      }
+    },
+    {
+      "id": "cw-restoration",
+      "answer": "RESTORATION",
+      "clues": {
+        "easy": "The return of Christ's Church and gospel in the latter days.",
+        "medium": "The unfolding work beginning with a young man's prayer in 1820.",
+        "hard": "The dispensation in which priesthood keys, doctrine and ordinances were brought back to earth."
+      }
+    },
+    {
+      "id": "cw-scripture",
+      "answer": "SCRIPTURE",
+      "clues": {
+        "easy": "Sacred writing such as the Bible or Book of Mormon.",
+        "medium": "The word of God recorded by prophets.",
+        "hard": "A canon of sacred records studied for doctrine, covenant and personal revelation."
+      }
+    },
+    {
+      "id": "cw-angel",
+      "answer": "ANGEL",
+      "clues": {
+        "easy": "A heavenly messenger.",
+        "medium": "The visitor who instructed Joseph Smith about the plates.",
+        "hard": "A messenger from God; in the Restoration account, Moroni appeared repeatedly to the young Joseph."
+      }
+    },
+    {
+      "id": "cw-cumorah",
+      "answer": "CUMORAH",
+      "clues": {
+        "easy": "The hill where Moroni buried the plates.",
+        "medium": "The New York location associated with the final battles of the Nephites.",
+        "hard": "The place where the record was deposited, later retrieved by Joseph Smith."
+      }
+    },
+    {
+      "id": "cw-aaron",
+      "answer": "AARON",
+      "clues": {
+        "easy": "Moses' brother who helped him speak to Pharaoh.",
+        "medium": "The first high priest of Israel in the Old Testament account.",
+        "hard": "The brother of Moses whose descendants held the hereditary priesthood office."
+      }
+    },
+    {
+      "id": "cw-manna",
+      "answer": "MANNA",
+      "clues": {
+        "easy": "Food provided to Israel in the wilderness.",
+        "medium": "The daily bread from heaven gathered by the Israelites.",
+        "hard": "The wilderness provision that could not be hoarded overnight, except before the Sabbath."
+      }
+    },
+    {
+      "id": "cw-zion",
+      "answer": "ZION",
+      "clues": {
+        "easy": "A name for the pure in heart.",
+        "medium": "A people united in righteousness and without poverty among them.",
+        "hard": "Enoch's city, taken up because its inhabitants were of one heart and one mind."
+      }
+    },
+    {
+      "id": "cw-sinai",
+      "answer": "SINAI",
+      "clues": {
+        "easy": "The mountain where Moses received the commandments.",
+        "medium": "The mountain associated with Israel's covenant with the Lord.",
+        "hard": "The wilderness mountain where the law was given amid cloud, fire and trumpet."
+      }
+    },
+    {
+      "id": "cw-elijah",
+      "answer": "ELIJAH",
+      "clues": {
+        "easy": "Old Testament prophet associated with the priests of Baal.",
+        "medium": "The prophet whose return is linked to turning hearts of fathers and children.",
+        "hard": "The Old Testament figure whose sealing authority is central to latter-day temple work."
+      }
+    },
+    {
+      "id": "cw-urim",
+      "answer": "URIM",
+      "clues": {
+        "easy": "Part of an instrument used in ancient revelation and translation.",
+        "medium": "A means of divine communication associated with the breastplate.",
+        "hard": "A sacred revelatory instrument, paired in scripture with the Thummim."
+      }
+    },
+    {
+  "id": "cw-samuel",
+  "answer": "SAMUEL",
+  "clues": {
+    "easy": "Book of Mormon prophet who preached from a city wall.",
+    "medium": "The Lamanite prophet who foretold signs of Christ's birth.",
+    "hard": "His prophecy included a night without darkness and a new star."
+  }
+},
+{
+  "id": "cw-alma",
+  "answer": "ALMA",
+  "clues": {
+    "easy": "Book of Mormon prophet who was once a wicked priest.",
+    "medium": "He taught his son Helaman about the word of God as a seed.",
+    "hard": "The younger one experienced a dramatic conversion after an angelic visitation."
+  }
+},
+{
+  "id": "cw-ammon",
+  "answer": "AMMON",
+  "clues": {
+    "easy": "Missionary who defended a king's flocks.",
+    "medium": "The Nephite missionary who served among the Lamanites.",
+    "hard": "His service to King Lamoni included defending the animals at the waters of Sebus."
+  }
+},
+{
+  "id": "cw-mosiah",
+  "answer": "MOSIAH",
+  "clues": {
+    "easy": "Book of Mormon king who translated the Jaredite record.",
+    "medium": "The king who established a system of judges.",
+    "hard": "His people exchanged kingship for a system of elected judges."
+  }
+},
+{
+  "id": "cw-helaman",
+  "answer": "HELAMAN",
+  "clues": {
+    "easy": "Father of the two thousand stripling warriors.",
+    "medium": "The prophet who led a group of young Lamanite converts into battle.",
+    "hard": "His young soldiers were taught by their mothers that God would deliver them."
+  }
+},
+{
+  "id": "cw-jared",
+  "answer": "JARED",
+  "clues": {
+    "easy": "One of the leaders of an ancient people who crossed the ocean.",
+    "medium": "His brother asked the Lord to touch stones to provide light.",
+    "hard": "His people travelled to a promised land following the scattering at Babel."
+  }
+},
+{
+  "id": "cw-ether",
+  "answer": "ETHER",
+  "clues": {
+    "easy": "Prophet who recorded the history of the Jaredites.",
+    "medium": "The final Jaredite prophet whose record was found by Limhi's people.",
+    "hard": "His record contains the prophecy that a New Jerusalem would be built upon this continent."
+  }
+},
+{
+  "id": "cw-mormon",
+  "answer": "MORMON",
+  "clues": {
+    "easy": "Prophet whose name appears on the book used by Latter-day Saints.",
+    "medium": "Nephite commander who compiled and abridged many sacred records.",
+    "hard": "He entrusted his son's final record to Moroni."
+  }
+},
+{
+  "id": "cw-jacob",
+  "answer": "JACOB",
+  "clues": {
+    "easy": "Brother of Nephi who taught about the allegory of the olive tree.",
+    "medium": "He quoted Zenos and taught the Nephites about the vineyard.",
+    "hard": "His record contains the extended allegory found in chapter five."
+  }
+},
+{
+  "id": "cw-enos",
+  "answer": "ENOS",
+  "clues": {
+    "easy": "Book of Mormon prophet who prayed all day and into the night.",
+    "medium": "Son of Jacob who received forgiveness after a prolonged prayer.",
+    "hard": "His experience in the wilderness became a record of faith and concern for future generations."
+  }
+},
+{
+  "id": "cw-omni",
+  "answer": "OMNI",
+  "clues": {
+    "easy": "A short book near the end of the small plates of Nephi.",
+    "medium": "The book containing several generations of record keepers.",
+    "hard": "Its closing verses introduce the people of Zarahemla and the reign of Mosiah."
+  }
+},
+{
+  "id": "cw-abinadi",
+  "answer": "ABINADI",
+  "clues": {
+    "easy": "Prophet who was burned for his testimony.",
+    "medium": "He preached before King Noah and his priests.",
+    "hard": "His teachings about the Atonement helped bring Alma the Elder to conversion."
+  }
+},
+{
+  "id": "cw-laman",
+  "answer": "LAMAN",
+  "clues": {
+    "easy": "The eldest son of Lehi.",
+    "medium": "Brother of Nephi who repeatedly opposed his father's teachings.",
+    "hard": "His descendants became associated with the people who opposed the Nephites."
+  }
+},
+{
+  "id": "cw-lemuel",
+  "answer": "LEMUEL",
+  "clues": {
+    "easy": "Brother of Nephi who travelled from Jerusalem.",
+    "medium": "Son of Lehi who joined Laman in opposing Nephi.",
+    "hard": "He was among those who rebelled during the journey into the wilderness."
+  }
+},
+{
+  "id": "cw-ishmael",
+  "answer": "ISHMAEL",
+  "clues": {
+    "easy": "Father of the family who travelled with Lehi's sons.",
+    "medium": "His daughters married sons of Lehi.",
+    "hard": "His family joined the wilderness journey after Nephi returned to Jerusalem."
+  }
+},
+{
+  "id": "cw-laban",
+  "answer": "LABAN",
+  "clues": {
+    "easy": "Man who possessed the brass plates.",
+    "medium": "The keeper of the record Nephi was commanded to obtain.",
+    "hard": "His death preceded Nephi's acquisition of the brass plates."
+  }
+},
+{
+  "id": "cw-neh or",
+  "answer": "NEHOR",
+  "clues": {
+    "easy": "A man who taught false doctrine in the Book of Mormon.",
+    "medium": "He promoted priestcraft and was executed for murder.",
+    "hard": "His teachings became associated with a recurring form of opposition to the Church."
+  }
+},
+{
+  "id": "cw-korihor",
+  "answer": "KORIHOR",
+  "clues": {
+    "easy": "Man who challenged the teachings of Alma.",
+    "medium": "An anti-Christ who demanded a sign and was struck dumb.",
+    "hard": "He later met his end among the Zoramites."
+  }
+},
+{
+  "id": "cw-gideon",
+  "answer": "GIDEON",
+  "clues": {
+    "easy": "Book of Mormon man who opposed King Noah.",
+    "medium": "He helped lead the people of Limhi away from bondage.",
+    "hard": "The valley and city named after him feature in the account of the Nephite wars."
+  }
+},
+{
+  "id": "cw-teancum",
+  "answer": "TEANCUM",
+  "clues": {
+    "easy": "Nephite military leader who fought the Lamanites.",
+    "medium": "He killed Amalickiah and later Ammoron.",
+    "hard": "His military actions included a daring night-time assassination."
+  }
+},
+{
+  "id": "cw-liahona",
+  "answer": "LIAHONA",
+  "clues": {
+    "easy": "A special compass-like instrument given to Lehi.",
+    "medium": "It worked according to faith and diligence.",
+    "hard": "Its pointers directed the wilderness journey and its operation was linked to obedience."
+  }
+},
+{
+  "id": "cw-barge",
+  "answer": "BARGE",
+  "clues": {
+    "easy": "A vessel used by the brother of Jared's people.",
+    "medium": "The Jaredites crossed the ocean in enclosed vessels.",
+    "hard": "These vessels were described as being tight like a dish."
+  }
+},
+{
+  "id": "cw-jaredites",
+  "answer": "JAREDITES",
+  "clues": {
+    "easy": "Ancient people who travelled to the promised land in enclosed vessels.",
+    "medium": "Their history is recorded in the Book of Ether.",
+    "hard": "Their civilisation began after the events surrounding the Tower of Babel."
+  }
+},
+{
+  "id": "cw-jesus",
+  "answer": "JESUS",
+  "clues": {
+    "easy": "The Saviour and Redeemer of the world.",
+    "medium": "The central figure of the New Testament and the restored gospel.",
+    "hard": "The Only Begotten Son whose resurrection overcame death."
+  }
+},
+{
+  "id": "cw-christ",
+  "answer": "CHRIST",
+  "clues": {
+    "easy": "A title meaning the Anointed One.",
+    "medium": "The title used in the name of the Church.",
+    "hard": "The English form of a Greek title corresponding to Messiah."
+  }
+},
+{
+  "id": "cw-messiah",
+  "answer": "MESSIAH",
+  "clues": {
+    "easy": "Another title for Jesus Christ.",
+    "medium": "A Hebrew title meaning the Anointed One.",
+    "hard": "The promised deliverer anticipated in Jewish scripture."
+  }
+},
+{
+  "id": "cw-moses",
+  "answer": "MOSES",
+  "clues": {
+    "easy": "Prophet who led Israel out of Egypt.",
+    "medium": "He received the Ten Commandments on Mount Sinai.",
+    "hard": "The leader who parted the Red Sea and received the law."
+  }
+},
+{
+  "id": "cw-david",
+  "answer": "DAVID",
+  "clues": {
+    "easy": "Young shepherd who defeated Goliath.",
+    "medium": "King of Israel associated with Jerusalem and the Psalms.",
+    "hard": "The ancestor through whom the promised Messiah was to come."
+  }
+},
+{
+  "id": "cw-esther",
+  "answer": "ESTHER",
+  "clues": {
+    "easy": "Queen who helped save her people.",
+    "medium": "Jewish woman who became queen of Persia.",
+    "hard": "Her courage and intervention are remembered during Purim."
+  }
+},
+{
+  "id": "cw-ruth",
+  "answer": "RUTH",
+  "clues": {
+    "easy": "Woman who stayed loyal to Naomi.",
+    "medium": "She became the wife of Boaz.",
+    "hard": "Her lineage connects to King David."
+  }
+},
+{
+  "id": "cw-isaiah",
+  "answer": "ISAIAH",
+  "clues": {
+    "easy": "Old Testament prophet who spoke of the coming Messiah.",
+    "medium": "His writings are frequently quoted in the Book of Mormon.",
+    "hard": "Nephi encouraged readers to delight in his prophecies."
+  }
+},
+{
+  "id": "cw-jonah",
+  "answer": "JONAH",
+  "clues": {
+    "easy": "Prophet swallowed by a great fish.",
+    "medium": "He was sent to preach repentance to Nineveh.",
+    "hard": "His experience became a sign referenced by Jesus."
+  }
+},
+{
+  "id": "cw-noah",
+  "answer": "NOAH",
+  "clues": {
+    "easy": "Man who built an ark before the great flood.",
+    "medium": "He preserved his family and animals through the flood.",
+    "hard": "The covenant sign associated with his story was the rainbow."
+  }
+},
+{
+  "id": "cw-abraham",
+  "answer": "ABRAHAM",
+  "clues": {
+    "easy": "Patriarch who was promised a great posterity.",
+    "medium": "The Lord made a covenant with him concerning land and descendants.",
+    "hard": "His account includes the command to offer Isaac as a sacrifice."
+  }
+},
+{
+  "id": "cw-isaac",
+  "answer": "ISAAC",
+  "clues": {
+    "easy": "Son of Abraham and Sarah.",
+    "medium": "Father of Jacob and Esau.",
+    "hard": "He was the child of promise whose birth was announced to his elderly parents."
+  }
+},
+{
+  "id": "cw-sarah",
+  "answer": "SARAH",
+  "clues": {
+    "easy": "Wife of Abraham and mother of Isaac.",
+    "medium": "She laughed when told she would have a son in old age.",
+    "hard": "Her son fulfilled the promise made to Abraham and his posterity."
+  }
+},
+{
+  "id": "cw-daniel",
+  "answer": "DANIEL",
+  "clues": {
+    "easy": "Prophet who was thrown into a den of lions.",
+    "medium": "He interpreted dreams in the court of Babylon.",
+    "hard": "His visions include the kingdoms represented by a great image."
+  }
+},
+{
+  "id": "cw-peter",
+  "answer": "PETER",
+  "clues": {
+    "easy": "Apostle who walked on water towards Jesus.",
+    "medium": "He was one of the leading Apostles in the early Church.",
+    "hard": "He received the keys of the kingdom and was present at the Mount of Transfiguration."
+  }
+},
+{
+  "id": "cw-paul",
+  "answer": "PAUL",
+  "clues": {
+    "easy": "Apostle who was converted on the road to Damascus.",
+    "medium": "He wrote many of the epistles in the New Testament.",
+    "hard": "Formerly known as Saul, he became a major missionary to the Gentiles."
+  }
+},
+{
+  "id": "cw-matthew",
+  "answer": "MATTHEW",
+  "clues": {
+    "easy": "One of the four Gospel writers.",
+    "medium": "The tax collector who became an Apostle and recorded a Gospel.",
+    "hard": "His account includes the Sermon on the Mount."
+  }
+},
+{
+  "id": "cw-lazarus",
+  "answer": "LAZARUS",
+  "clues": {
+    "easy": "Man whom Jesus raised from the dead.",
+    "medium": "Brother of Mary and Martha of Bethany.",
+    "hard": "His return to life is recorded in the Gospel of John."
+  }
+},
+{
+  "id": "cw-goliath",
+  "answer": "GOLIATH",
+  "clues": {
+    "easy": "Giant defeated by David.",
+    "medium": "Philistine warrior who challenged the armies of Israel.",
+    "hard": "His defeat involved a sling, a stone and a young shepherd."
+  }
+},
+{
+  "id": "cw-bethlehem",
+  "answer": "BETHLEHEM",
+  "clues": {
+    "easy": "Town where Jesus was born.",
+    "medium": "The birthplace foretold by the prophet Micah.",
+    "hard": "The City of David associated with the Nativity."
+  }
+},
+{
+  "id": "cw-nazareth",
+  "answer": "NAZARETH",
+  "clues": {
+    "easy": "Town where Jesus grew up.",
+    "medium": "The Galilean home of Joseph, Mary and Jesus.",
+    "hard": "The place from which Jesus was known as a Nazarene."
+  }
+},
+{
+  "id": "cw-jericho",
+  "answer": "JERICHO",
+  "clues": {
+    "easy": "City whose walls fell after Israel marched around them.",
+    "medium": "The city conquered under Joshua's leadership.",
+    "hard": "Its conquest involved trumpets, shouting and the seventh day."
+  }
+},
+{
+  "id": "cw-galilee",
+  "answer": "GALILEE",
+  "clues": {
+    "easy": "Region where Jesus taught and performed miracles.",
+    "medium": "The sea associated with many of Christ's ministry experiences.",
+    "hard": "The northern region of Israel where much of the Saviour's public ministry took place."
+  }
+},
+{
+  "id": "cw-gethsemane",
+  "answer": "GETHSEMANE",
+  "clues": {
+    "easy": "Garden where Jesus prayed before His arrest.",
+    "medium": "Place where the Saviour began His suffering for the sins of the world.",
+    "hard": "The olive grove on the Mount of Olives associated with the beginning of the Atonement."
+  }
+},
+{
+  "id": "cw-calvary",
+  "answer": "CALVARY",
+  "clues": {
+    "easy": "Place where Jesus was crucified.",
+    "medium": "The site of the Crucifixion, also called Golgotha.",
+    "hard": "The hill outside Jerusalem associated with the Saviour's death."
+  }
+},
+{
+  "id": "cw-pentecost",
+  "answer": "PENTECOST",
+  "clues": {
+    "easy": "Day when the Holy Ghost came upon the disciples after the Resurrection.",
+    "medium": "The event in Acts when the Apostles spoke in other tongues.",
+    "hard": "A Jewish feast that became associated with the outpouring of the Spirit in Acts chapter two."
+  }
+},
+{
+  "id": "cw-brigham",
+  "answer": "BRIGHAM",
+  "clues": {
+    "easy": "First name of the second President of the Church.",
+    "medium": "The leader who guided the pioneers to the Salt Lake Valley.",
+    "hard": "The President associated with the westward migration of the Saints."
+  }
+},
+{
+  "id": "cw-kirtland",
+  "answer": "KIRTLAND",
+  "clues": {
+    "easy": "Ohio location of an early Latter-day Saint temple.",
+    "medium": "The place where the first temple of this dispensation was dedicated.",
+    "hard": "The location associated with the restoration of priesthood keys in 1836."
+  }
+},
+{
+  "id": "cw-nauvoo",
+  "answer": "NAUVOO",
+  "clues": {
+    "easy": "Illinois city where the Saints built a temple.",
+    "medium": "The city where Joseph Smith lived during the final years of his life.",
+    "hard": "The place from which many Saints began their westward journey after 1846."
+  }
+},
+{
+  "id": "cw-carthage",
+  "answer": "CARTHAGE",
+  "clues": {
+    "easy": "Illinois town where Joseph and Hyrum Smith were killed.",
+    "medium": "Location of the jail associated with the martyrdom.",
+    "hard": "The site of the events of 27 June 1844."
+  }
+},
+{
+  "id": "cw-palmyra",
+  "answer": "PALMYRA",
+  "clues": {
+    "easy": "New York town near the Sacred Grove.",
+    "medium": "Location associated with the early life of Joseph Smith.",
+    "hard": "The area where the Book of Mormon was first published."
+  }
+},
+{
+  "id": "cw-sacrament",
+  "answer": "SACRAMENT",
+  "clues": {
+    "easy": "Ordinance involving bread and water in Sunday worship.",
+    "medium": "A weekly opportunity to remember the Saviour and renew covenants.",
+    "hard": "The ordinance in which members remember the body and blood of Christ."
+  }
+},
+{
+  "id": "cw-priesthood",
+  "answer": "PRIESTHOOD",
+  "clues": {
+    "easy": "The authority and power of God delegated to His servants.",
+    "medium": "Authority restored through heavenly messengers to Joseph Smith and Oliver Cowdery.",
+    "hard": "The power and authority through which the ordinances and work of salvation are administered."
+  }
+},
+{
+  "id": "cw-deacon",
+  "answer": "DEACON",
+  "clues": {
+    "easy": "An office in the Aaronic Priesthood.",
+    "medium": "Young men may be ordained to this office beginning at age twelve.",
+    "hard": "An office associated with duties including passing the sacrament."
+  }
+},
+{
+  "id": "cw-elder",
+  "answer": "ELDER",
+  "clues": {
+    "easy": "An office in the Melchizedek Priesthood.",
+    "medium": "Missionaries commonly hold this priesthood office.",
+    "hard": "An office associated with the authority to confer the gift of the Holy Ghost when properly authorised."
+  }
+},
+{
+  "id": "cw-apostle",
+  "answer": "APOSTLE",
+  "clues": {
+    "easy": "A special witness of Jesus Christ.",
+    "medium": "A member of the Quorum of the Twelve or First Presidency.",
+    "hard": "An ordained office associated with special witness and priesthood keys."
+  }
+},
+{
+  "id": "cw-prophet",
+  "answer": "PROPHET",
+  "clues": {
+    "easy": "A person called by God to speak for Him.",
+    "medium": "The President of the Church is sustained in this role.",
+    "hard": "One who receives revelation and declares the Lord's will to His people."
+  }
+},
+{
+  "id": "cw-seer",
+  "answer": "SEER",
+  "clues": {
+    "easy": "A person who sees by the power of God.",
+    "medium": "A title used in scripture for someone who receives divine knowledge.",
+    "hard": "A revelatory calling associated with the use of interpreters and the gift of discernment."
+  }
+},
+{
+  "id": "cw-missionary",
+  "answer": "MISSIONARY",
+  "clues": {
+    "easy": "A person who shares the gospel.",
+    "medium": "Someone who serves to invite others to come unto Christ.",
+    "hard": "A representative of the Church who teaches the restored gospel and invites people to make covenants."
+  }
+},
+{
+  "id": "cw-pioneer",
+  "answer": "PIONEER",
+  "clues": {
+    "easy": "A person who helped establish early settlements in the West.",
+    "medium": "A name often given to the Saints who travelled to the Salt Lake Valley.",
+    "hard": "Those remembered for their journey across the plains beginning in 1847."
+  }
+},
+{
+  "id": "cw-handcart",
+  "answer": "HANDCART",
+  "clues": {
+    "easy": "A small cart pulled by pioneers across the plains.",
+    "medium": "A form of transport used by some emigrating Latter-day Saints.",
+    "hard": "The Willie and Martin companies are associated with this type of migration."
+  }
+},
+{
+  "id": "cw-testimony",
+  "answer": "TESTIMONY",
+  "clues": {
+    "easy": "A personal witness of gospel truths.",
+    "medium": "A spiritual conviction gained through the Holy Ghost.",
+    "hard": "A witness of the truthfulness of Jesus Christ and His restored gospel."
+  }
+},
+{
+  "id": "cw-revelation",
+  "answer": "REVELATION",
+  "clues": {
+    "easy": "Communication from God to His children.",
+    "medium": "Divine guidance received through the Holy Ghost.",
+    "hard": "The means by which the Lord makes His will and truth known."
+  }
+},
+{
+  "id": "cw-ordinance",
+  "answer": "ORDINANCE",
+  "clues": {
+    "easy": "A sacred religious act performed with priesthood authority.",
+    "medium": "A ceremony such as baptism or confirmation.",
+    "hard": "A sacred, formal act through which covenants are made and blessings received."
+  }
+},
+{
+  "id": "cw-tithing",
+  "answer": "TITHING",
+  "clues": {
+    "easy": "A contribution of one tenth of one's increase.",
+    "medium": "An offering used to support the work of the Church.",
+    "hard": "The law associated with the promise of the windows of heaven in Malachi."
+  }
+},
+{
+  "id": "cw-sabbath",
+  "answer": "SABBATH",
+  "clues": {
+    "easy": "A holy day set apart for worship and rest.",
+    "medium": "Sunday is observed by Latter-day Saints as this day.",
+    "hard": "The covenant people are commanded to remember and keep this day holy."
+  }
+},
+{
+  "id": "cw-atonement",
+  "answer": "ATONEMENT",
+  "clues": {
+    "easy": "The saving work Jesus Christ performed for all people.",
+    "medium": "Through this, Christ overcame sin and death.",
+    "hard": "The infinite and eternal sacrifice that makes redemption and reconciliation with God possible."
+  }
+},
+{
+  "id": "cw-resurrection",
+  "answer": "RESURRECTION",
+  "clues": {
+    "easy": "The return of the body and spirit to an immortal state.",
+    "medium": "A gift made possible through Jesus Christ.",
+    "hard": "The universal victory over physical death promised through the Saviour."
+  }
+},
+{
+  "id": "cw-forgiveness",
+  "answer": "FORGIVENESS",
+  "clues": {
+    "easy": "Letting go of resentment and seeking mercy for wrongdoing.",
+    "medium": "A gift available through repentance and the Atonement of Christ.",
+    "hard": "A principle taught in the Lord's Prayer and repeatedly emphasised by the Saviour."
+  }
+},
+{
+  "id": "cw-repentance",
+  "answer": "REPENTANCE",
+  "clues": {
+    "easy": "Turning away from sin and returning to God.",
+    "medium": "A change of heart and behaviour made possible through Christ.",
+    "hard": "A process involving faith, confession, restitution where possible and a turning to the Lord."
+  }
+}
+  ]
+}

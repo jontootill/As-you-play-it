@@ -1,0 +1,484 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#541b24">
+  <title>Scripture Crosswords</title>
+
+  <style>
+    :root {
+      --burgundy: #541b24;
+      --burgundy-deep: #351018;
+      --gold: #b18a43;
+      --gold-light: #d7bd80;
+      --parchment: #f1e5c9;
+      --paper: #fbf5e8;
+      --ink: #30251e;
+      --muted: #786b5b;
+      --line: #c8b58e;
+      --correct: #dce8d5;
+      --wrong: #f0d6d2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at top, rgba(177,138,67,.12), transparent 55%),
+        #e5d7b8;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .page {
+      width: min(1180px, calc(100% - 28px));
+      margin: 28px auto;
+      border: 1px solid var(--gold);
+      outline: 5px solid rgba(84,27,36,.08);
+      background: var(--paper);
+      box-shadow: 0 14px 40px rgba(45,25,14,.22);
+    }
+
+    header {
+      text-align: center;
+      padding: 28px 20px 22px;
+      color: var(--parchment);
+      background: var(--burgundy);
+      border-bottom: 5px double var(--gold);
+      position: relative;
+    }
+
+    header::before,
+    header::after {
+      content: "✦";
+      position: absolute;
+      top: 25px;
+      color: var(--gold-light);
+      font-size: 25px;
+    }
+
+    header::before { left: 24px; }
+    header::after { right: 24px; }
+
+    .eyebrow {
+      margin: 0 0 7px;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: .24em;
+      font: 11px Arial, sans-serif;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: normal;
+      letter-spacing: .045em;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      margin: 8px 0 0;
+      color: #e6d8b8;
+      font-style: italic;
+    }
+
+    main {
+      padding: 22px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px 18px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      background: #f5ecd9;
+      margin-bottom: 20px;
+    }
+
+    .control {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font: 14px Arial, sans-serif;
+    }
+
+    select,
+    button {
+      min-height: 38px;
+      border: 1px solid var(--gold);
+      border-radius: 2px;
+      padding: 8px 12px;
+      font: 14px Arial, sans-serif;
+    }
+
+    select {
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    button {
+      cursor: pointer;
+      color: var(--parchment);
+      background: var(--burgundy);
+      border-color: var(--burgundy);
+      letter-spacing: .04em;
+    }
+
+    button:hover {
+      background: var(--burgundy-deep);
+    }
+
+    button.secondary {
+      color: var(--burgundy);
+      background: transparent;
+      border-color: var(--gold);
+    }
+
+    button.secondary:hover {
+      background: #eee1c4;
+    }
+
+    .toggle {
+      accent-color: var(--burgundy);
+      width: 16px;
+      height: 16px;
+    }
+
+    .status {
+      min-height: 22px;
+      text-align: center;
+      margin: 0 0 14px;
+      color: var(--muted);
+      font: 13px Arial, sans-serif;
+    }
+
+    .game {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.2fr) minmax(250px, .8fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .grid-panel,
+    .clues-panel {
+      border: 1px solid var(--line);
+      background: #f8f0df;
+      padding: 16px;
+      min-width: 0;
+    }
+
+    h2 {
+      margin: 0 0 13px;
+      padding-bottom: 8px;
+      color: var(--burgundy);
+      border-bottom: 1px solid var(--gold);
+      font-size: 20px;
+      font-weight: normal;
+      letter-spacing: .04em;
+    }
+
+    .grid-scroll {
+      overflow: auto;
+      max-width: 100%;
+      padding: 3px;
+    }
+
+    .crossword {
+      display: grid;
+      width: max-content;
+      margin: 0 auto;
+      border-top: 1px solid #8f8069;
+      border-left: 1px solid #8f8069;
+      background: #8f8069;
+      gap: 1px;
+    }
+
+    .cell {
+      width: clamp(25px, 3.3vw, 36px);
+      height: clamp(25px, 3.3vw, 36px);
+      position: relative;
+      background: var(--paper);
+    }
+
+    .cell.block {
+      background: var(--burgundy-deep);
+    }
+
+    .cell input {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      border-radius: 0;
+      padding: 7px 0 0;
+      background: transparent;
+      color: var(--burgundy-deep);
+      text-align: center;
+      text-transform: uppercase;
+      font: bold clamp(14px, 2vw, 20px) Georgia, serif;
+      outline: none;
+    }
+
+    .cell input:focus {
+      background: #f1dfaa;
+      box-shadow: inset 0 0 0 2px var(--gold);
+    }
+
+    .cell input.given {
+      color: var(--burgundy);
+      background: #eadbb8;
+    }
+
+    .cell input.incorrect {
+      background: var(--wrong);
+    }
+
+    .cell input.correct {
+      background: var(--correct);
+    }
+
+    .number {
+      position: absolute;
+      top: 1px;
+      left: 2px;
+      z-index: 1;
+      font: 8px Arial, sans-serif;
+      color: #6b5945;
+      pointer-events: none;
+    }
+
+    .clue-section + .clue-section {
+      margin-top: 20px;
+    }
+
+    h3 {
+      margin: 0 0 8px;
+      color: var(--burgundy);
+      font: bold 12px Arial, sans-serif;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .clue-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .clue-list li {
+      margin: 0;
+    }
+
+    .clue-button {
+      display: flex;
+      width: 100%;
+      gap: 9px;
+      min-height: 0;
+      padding: 7px 6px;
+      color: var(--ink);
+      text-align: left;
+      line-height: 1.35;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px dotted #c9b895;
+      font: 13px Georgia, serif;
+      letter-spacing: 0;
+    }
+
+    .clue-button:hover,
+    .clue-button.active {
+      color: var(--burgundy);
+      background: #eee2c8;
+    }
+
+    .clue-button .clue-no {
+      min-width: 22px;
+      color: var(--burgundy);
+      font-weight: bold;
+    }
+
+    .clue-button .length {
+      margin-left: auto;
+      color: var(--muted);
+      white-space: nowrap;
+      font: 11px Arial, sans-serif;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      justify-content: center;
+      margin-top: 18px;
+    }
+
+    .instructions {
+      margin: 18px 0 0;
+      color: var(--muted);
+      text-align: center;
+      font: 12px/1.5 Arial, sans-serif;
+    }
+
+    footer {
+      padding: 13px 18px;
+      color: #e5d6b5;
+      background: var(--burgundy);
+      border-top: 3px double var(--gold);
+      text-align: center;
+      font: 10px Arial, sans-serif;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: calc(100% - 12px);
+        margin: 6px auto;
+      }
+
+      main {
+        padding: 12px 9px;
+      }
+
+      header {
+        padding: 22px 12px 18px;
+      }
+
+      header::before,
+      header::after {
+        display: none;
+      }
+
+      .game {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .grid-panel,
+      .clues-panel {
+        padding: 11px;
+      }
+
+      .cell {
+        width: 29px;
+        height: 29px;
+      }
+
+      .toolbar {
+        justify-content: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <header>
+      <p class="eyebrow">A word puzzle of scripture and history</p>
+      <h1>Scripture Crosswords</h1>
+      <p class="subtitle">Discover the words. Follow the crossings.</p>
+    </header>
+
+    <main>
+
+      <section class="toolbar" aria-label="Crossword settings">
+
+        <label class="control" for="difficulty">
+          Difficulty
+
+          <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </label>
+
+        <label class="control" id="firstLettersControl">
+          <input
+            class="toggle"
+            id="firstLetters"
+            type="checkbox"
+          >
+          Show First Letters
+        </label>
+
+        <button id="newBoard">
+          New Board
+        </button>
+
+      </section>
+
+      <p class="status" id="status" aria-live="polite">
+        Choose a clue and fill in the crossword.
+      </p>
+
+      <div class="game">
+
+        <section class="grid-panel">
+
+          <h2>Crossword</h2>
+
+          <div class="grid-scroll">
+            <div
+              id="crossword"
+              class="crossword"
+              aria-label="Crossword grid"
+            ></div>
+          </div>
+
+          <div class="actions">
+            <button id="checkAnswers">
+              Check Answers
+            </button>
+
+            <button id="clearAnswers" class="secondary">
+              Clear Answers
+            </button>
+          </div>
+
+          <p class="instructions">
+            Select a clue or square to begin.
+            Use the arrow keys to move around the grid.
+            Letters are entered automatically in capitals.
+          </p>
+
+        </section>
+
+        <aside class="clues-panel">
+
+          <h2>Clues</h2>
+
+          <div class="clue-section">
+            <h3>Across</h3>
+            <ol class="clue-list" id="acrossClues"></ol>
+          </div>
+
+          <div class="clue-section">
+            <h3>Down</h3>
+            <ol class="clue-list" id="downClues"></ol>
+          </div>
+
+        </aside>
+
+      </div>
+
+    </main>
+
+    <footer>
+      Faith · Knowledge · Discovery
+    </footer>
+
+  </div>
+
+  <script src="crossword.js"></script>
+
+</body>
+</html>

@@ -94,7 +94,7 @@
       "id": "dale-g-renlund",
       "category": "apostles",
       "name": "Dale G. Renlund",
-      "image": "./images/apostles/Dale-G-Renlund.png",
+      "image": "./images/Apostles/Dale-G-Renlund.png",
       "subtitle": "Apostle"
     },
     {
@@ -136,14 +136,14 @@
     "id": "liahona",
     "category": "objects",
     "name": "The Liahona",
-    "image": "./images/objects/liahona.png",
+    "image": "./images/Objects/liahona.png",
     "subtitle": "Book of Mormon compass"
   },
   {
     "id": "brass-plates",
     "category": "objects",
     "name": "The Brass Plates",
-    "image": "./images/objects/brass-plates.png",
+    "image": "./images/Objects/brass-plates.png",
     "subtitle": "Record Nephi obtained from Laban"
   },
   {

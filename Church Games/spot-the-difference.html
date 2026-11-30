@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spot the Difference</title>
+  <style>
+    :root {
+      --bg: #f5ecdc;
+      --card: #fffaf0;
+      --ink: #3a2a1b;
+      --muted: #7b6650;
+      --line: #e0d1b5;
+      --accent: #a85a1a;
+      --accent-dark: #7e4210;
+      --gold: #d9a23c;
+      --ok: #2e7d4f;
+      --miss: #b03a2e;
+      --radius: 12px;
+      --shadow: 0 2px 8px rgba(58, 42, 27, 0.14);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    [hidden] { display: none !important; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.45;
+    }
+
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; margin: 0; }
+
+    .site-header { text-align: center; padding: 28px 16px 8px; }
+    .site-header h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+    .tagline { color: var(--muted); margin: 6px 0 0; }
+
+    main { max-width: 1200px; margin: 0 auto; padding: 16px; }
+
+    button { font: inherit; cursor: pointer; }
+
+    .btn {
+      background: var(--accent);
+      color: #fff;
+      border: 0;
+      border-radius: 999px;
+      padding: 0.55em 1.2em;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .btn.secondary {
+      background: transparent;
+      color: var(--accent-dark);
+      border: 2px solid var(--accent);
+      box-shadow: none;
+    }
+    .btn.secondary:hover { background: rgba(168, 90, 26, 0.1); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn:focus-visible, .card:focus-visible, .pill:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    /* ---------- Menu ---------- */
+    .notice {
+      background: #fff3d6;
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 0.6em 1em;
+      margin: 0 0 16px;
+    }
+    .error {
+      background: #fbe5e1;
+      border: 1px solid var(--miss);
+      color: #6e1f16;
+      border-radius: 8px;
+      padding: 0.8em 1em;
+    }
+
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 8px 0 20px; }
+    .pill {
+      background: var(--card);
+      color: var(--ink);
+      border: 2px solid var(--line);
+      border-radius: 999px;
+      padding: 0.3em 1em;
+      font-weight: 600;
+    }
+    .pill.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px;
+      text-align: left;
+      color: inherit;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .card h3 { font-size: 1.2rem; }
+    .card .meta { color: var(--muted); font-size: 0.9rem; }
+    .card .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+    .badge {
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: 999px;
+      padding: 0.15em 0.7em;
+      background: #efe3cc;
+      color: var(--accent-dark);
+    }
+    .badge.easy { background: #e1f1e6; color: #1f6139; }
+    .badge.medium { background: #fdf0cf; color: #7a5a0c; }
+    .badge.hard { background: #f8dcd6; color: #8a2a1d; }
+    .badge.best { background: #e4ecf8; color: #234a85; }
+
+    /* ---------- Play ---------- */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 14px;
+      margin-bottom: 14px;
+    }
+    .toolbar .title-wrap { flex: 1; min-width: 180px; }
+    .toolbar .title-wrap h2 { font-size: 1.3rem; }
+    .toolbar .title-wrap .meta { color: var(--muted); font-size: 0.9rem; }
+    .stats { display: flex; gap: 14px; align-items: baseline; }
+    .timer {
+      font-variant-numeric: tabular-nums;
+      font-size: 1.6rem;
+      font-weight: 700;
+      min-width: 3.2ch;
+      transition: color 0.2s ease;
+    }
+    .timer.penalty { color: var(--miss); }
+    .count { color: var(--muted); font-weight: 600; }
+
+    .status {
+      background: #fff3d6;
+      border: 1px solid var(--gold);
+      padding: 0.6em 1em;
+      border-radius: 8px;
+      margin: 0 0 12px;
+    }
+
+    .boards {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .board { margin: 0; }
+    .frame {
+      position: relative;
+      border: 3px solid #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: #e8dcc4;
+      line-height: 0;
+    }
+    .frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+    .boards.loading .frame { min-height: 180px; }
+    .boards.loading .frame img { opacity: 0; }
+    .overlay {
+      position: absolute;
+      inset: 0;
+      cursor: crosshair;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .board figcaption {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 6px;
+    }
+
+    .paused {
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+      justify-content: center;
+      background: rgba(245, 236, 220, 0.97);
+      border-radius: 10px;
+      font-family: Georgia, serif;
+      font-size: 1.6rem;
+    }
+
+    /* Markers drawn on the images */
+    .marker {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      pointer-events: none;
+      box-sizing: border-box;
+    }
+    .marker.found {
+      border: 3px solid var(--ok);
+      background: rgba(46, 125, 79, 0.14);
+      animation: pop 0.3s ease-out;
+    }
+    .marker.hint {
+      border: 4px solid var(--gold);
+      background: rgba(217, 162, 60, 0.18);
+      animation: pulse 0.9s ease-in-out infinite;
+    }
+    .marker.edit {
+      border: 2px dashed #c0392b;
+      background: rgba(192, 57, 43, 0.14);
+    }
+    .marker.edit-existing {
+      border: 2px dashed #2563a8;
+      background: rgba(37, 99, 168, 0.12);
+      color: #1d4f88;
+      font: 700 14px/1 system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .marker.miss {
+      width: 26px;
+      color: var(--miss);
+      font: 700 22px/1 system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeout 0.7s ease-out forwards;
+    }
+
+    @keyframes pop { from { transform: translate(-50%, -50%) scale(0.4); } to { transform: translate(-50%, -50%) scale(1); } }
+    @keyframes pulse { 0%, 100% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.15); } }
+    @keyframes fadeout { from { opacity: 1; } to { opacity: 0; } }
+
+    .found-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 0;
+      margin: 18px 0;
+    }
+    .found-list li {
+      background: #fff;
+      border: 2px dashed var(--line);
+      border-radius: 999px;
+      padding: 0.25em 0.9em;
+      color: var(--muted);
+    }
+    .found-list li.found {
+      border-style: solid;
+      border-color: var(--ok);
+      background: #eaf5ee;
+      color: var(--ink);
+    }
+
+    /* ---------- Author mode ---------- */
+    .edit-panel {
+      background: var(--card);
+      border: 2px solid #2563a8;
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-top: 18px;
+    }
+    .edit-panel h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .edit-panel p { margin: 0 0 10px; color: var(--muted); }
+    .edit-panel label { font-weight: 600; margin-right: 8px; }
+    .edit-panel input[type="number"] { width: 5em; padding: 0.3em; }
+    .edit-panel textarea {
+      width: 100%;
+      min-height: 160px;
+      margin: 10px 0;
+      font: 0.85rem/1.4 ui-monospace, Menlo, Consolas, monospace;
+      padding: 8px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+    }
+    .edit-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* ---------- Results ---------- */
+    .results-card {
+      max-width: 640px;
+      margin: 12px auto;
+      background: var(--card);
+      border: 2px solid var(--line);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .eyebrow { color: var(--ok); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; margin: 0 0 6px; }
+    .big-time {
+      font-family: Georgia, serif;
+      font-variant-numeric: tabular-nums;
+      font-size: clamp(2.4rem, 8vw, 3.6rem);
+      font-weight: 700;
+      margin: 10px 0 4px;
+    }
+    .results-card .best { font-weight: 600; margin: 0; }
+    .results-card .muted { color: var(--muted); margin: 4px 0 0; }
+    .results-card .found-list { justify-content: center; }
+    .results-card blockquote {
+      margin: 16px 0 0;
+      padding: 10px 16px;
+      border-left: 4px solid var(--gold);
+      background: #fff;
+      text-align: left;
+      font-style: italic;
+    }
+    .results-card .fun { margin: 12px 0 0; text-align: left; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 22px; }
+
+    @media (max-width: 760px) {
+      .boards { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marker { animation: none !important; }
+      .card { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Spot the Difference</h1>
+    <p class="tagline">Look closely at the two scenes and find every difference. The clock is ticking!</p>
+  </header>
+
+  <main>
+    <!-- ================= Puzzle picker ================= -->
+    <section id="screen-menu" class="screen">
+      <p id="menu-note" class="notice" hidden>
+        Author mode: choose a puzzle, then click on either image to capture the coordinates of a difference.
+      </p>
+      <div id="filters" class="filters"></div>
+      <div id="puzzle-grid" class="grid"></div>
+      <p id="load-error" class="error" hidden></p>
+    </section>
+
+    <!-- ================= Play ================= -->
+    <section id="screen-play" class="screen" hidden>
+      <div class="toolbar">
+        <button id="btn-back" class="btn secondary" type="button">&larr; Puzzles</button>
+        <div class="title-wrap">
+          <h2 id="play-title"></h2>
+          <div id="play-meta" class="meta"></div>
+        </div>
+        <div class="stats">
+          <span id="timer" class="timer" aria-label="Time">0:00</span>
+          <span id="found-count" class="count" aria-live="polite">0 / 0</span>
+        </div>
+        <button id="btn-hint" class="btn secondary" type="button">Hint</button>
+        <button id="btn-pause" class="btn secondary" type="button">Pause</button>
+      </div>
+
+      <p id="board-status" class="status" role="status" hidden></p>
+
+      <div id="boards" class="boards loading">
+        <figure class="board">
+          <div class="frame">
+            <img id="img-a" alt="Scene A" draggable="false">
+            <div id="overlay-a" class="overlay"></div>
+          </div>
+          <figcaption>Original</figcaption>
+        </figure>
+        <figure class="board">
+          <div class="frame">
+            <img id="img-b" alt="Scene B, with differences" draggable="false">
+            <div id="overlay-b" class="overlay"></div>
+          </div>
+          <figcaption>Find the differences here, or on the original</figcaption>
+        </figure>
+        <div id="paused-overlay" class="paused" hidden>
+          <span>Paused</span>
+          <button id="btn-resume" class="btn" type="button">Resume</button>
+        </div>
+      </div>
+
+      <ol id="found-list" class="found-list" aria-label="Differences found"></ol>
+
+      <div id="edit-panel" class="edit-panel" hidden>
+        <h3>Author mode</h3>
+        <p>Click on either image where a difference is. Each click adds a hotspot below. Copy the JSON into the <code>differences</code> list for this puzzle, then fill in the <code>label</code> and <code>hint</code> for each one.</p>
+        <label for="edit-radius">Hotspot radius (% of image width)</label>
+        <input id="edit-radius" type="number" min="1" max="20" step="0.5" value="4">
+        <textarea id="edit-output" readonly placeholder="Hotspots you add will appear here as JSON."></textarea>
+        <div class="edit-actions">
+          <button id="edit-copy" class="btn" type="button">Copy JSON</button>
+          <button id="edit-undo" class="btn secondary" type="button">Undo last</button>
+          <button id="edit-clear" class="btn secondary" type="button">Clear all</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Results ================= -->
+    <section id="screen-results" class="screen" hidden>
+      <div class="results-card">
+        <p class="eyebrow">Puzzle complete</p>
+        <h2 id="res-title"></h2>
+        <div id="res-time" class="big-time"></div>
+        <p id="res-best" class="best"></p>
+        <p id="res-hints" class="muted"></p>
+        <ol id="res-found" class="found-list"></ol>
+        <blockquote id="res-takeaway" hidden></blockquote>
+        <p id="res-funfact" class="fun" hidden></p>
+        <div class="actions">
+          <button id="btn-again" class="btn" type="button">Play again</button>
+          <button id="btn-next" class="btn secondary" type="button">Next puzzle</button>
+          <button id="btn-menu" class="btn secondary" type="button">All puzzles</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="spot-the-difference.js"></script>
+</body>
+</html>
