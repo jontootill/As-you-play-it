@@ -1,0 +1,482 @@
+[
+  {
+    "id": "who-easy-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Bukayo Saka",
+    "aliases": ["saka", "bukayo saka"],
+    "clues": [
+      "I was born in West London and joined my club's youth academy when I was seven years old.",
+      "Early in my senior career, I filled in at left-back and wing-back before moving higher up the pitch.",
+      "I wore the number 77 shirt when I made my senior European debut in 2018.",
+      "I am a left-footed winger who loves cutting inside from the right for Arsenal and England.",
+      "Arsenal supporters affectionately call me 'Starboy'."
+    ],
+    "funFact": "He achieved four A*s and three As in his GCSEs while training full-time in Arsenal's academy."
+  },
+  {
+    "id": "who-easy-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Erling Haaland",
+    "aliases": ["haaland", "erling haaland", "erling braut haaland"],
+    "clues": [
+      "I was born in England while my father was playing top-flight football there, though I grew up in Scandinavia.",
+      "Before moving to one of Europe's biggest leagues, I scored a hat-trick on my UEFA Champions League debut for an Austrian club.",
+      "I spent two and a half prolific seasons in Germany wearing black and yellow.",
+      "In my debut Premier League campaign, I broke the single-season goal record and won a historic Treble.",
+      "I am a towering Norwegian striker who plays for Manchester City."
+    ],
+    "funFact": "He once scored nine goals in a single match for Norway at the 2019 FIFA U-20 World Cup."
+  },
+  {
+    "id": "who-easy-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Jude Bellingham",
+    "aliases": ["bellingham", "jude bellingham"],
+    "clues": [
+      "I became my boyhood club's youngest-ever first-team player at 16 years and 38 days old.",
+      "When I left that Championship club, they retired my number 22 shirt.",
+      "I spent three seasons developing into a complete midfielder in the German Bundesliga.",
+      "I scored a dramatic late bicycle kick for England at Euro 2024 and celebrate with outstretched arms.",
+      "I am an English midfielder who became a superstar at Real Madrid."
+    ],
+    "funFact": "His younger brother, Jobe Bellingham, also came through Birmingham City's academy before moving to Sunderland."
+  },
+  {
+    "id": "who-easy-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Kylian Mbappé",
+    "aliases": ["mbappe", "mbappé", "kylian mbappe"],
+    "clues": [
+      "I grew up in the Paris suburbs and first caught Europe's eye helping a club from the south coast win Ligue 1 in 2017.",
+      "I spent seven seasons back in my home city becoming that club's all-time leading goalscorer.",
+      "My game is built around explosive acceleration that leaves defenders trailing behind.",
+      "I scored a hat-trick in the 2022 World Cup final, though my team still lost on penalties.",
+      "I captain France and fulfilled a long-running transfer saga by joining Real Madrid."
+    ],
+    "funFact": "He was the first teenager since Pelé in 1958 to score in a men's World Cup final."
+  },
+  {
+    "id": "who-easy-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Harry Kane",
+    "aliases": ["kane", "harry kane"],
+    "clues": [
+      "Early in my career, I went on four separate loan spells to Leyton Orient, Millwall, Norwich City, and Leicester City.",
+      "I became the all-time top goalscorer for the North London club where I came through the youth ranks.",
+      "I am known as much for dropping deep to ping long diagonal passes as I am for clinical finishing.",
+      "I moved to Bavaria in 2023 to play for Bayern Munich in the Bundesliga.",
+      "I am England's all-time record men's goalscorer and long-serving captain."
+    ],
+    "funFact": "He briefly played in goal during a Europa League match in 2014 after Hugo Lloris was sent off—and let a free-kick slip through his hands."
+  },
+  {
+    "id": "who-easy-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Cole Palmer",
+    "aliases": ["palmer", "cole palmer"],
+    "clues": [
+      "I grew up in Wythenshawe and came through the youth setup on the blue side of Manchester.",
+      "In August 2023, I scored in both the Community Shield and the UEFA Super Cup before changing clubs on deadline day.",
+      "I quickly became the main penalty taker and creative spark after moving to West London.",
+      "In April 2024, I scored four goals in a single Premier League match against Everton.",
+      "I am a Chelsea and England playmaker famous for my shivering 'Cold' goal celebration."
+    ],
+    "funFact": "He scored the equaliser for England in the Euro 2024 final just minutes after coming off the bench."
+  },
+  {
+    "id": "who-easy-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Mohamed Salah",
+    "aliases": ["salah", "mo salah", "mohamed salah"],
+    "clues": [
+      "My first taste of European football was in Switzerland with FC Basel before a brief spell at Chelsea.",
+      "I rebuilt my career in Italy with Fiorentina and Roma before returning to England in 2017.",
+      "Playing from the right wing, I broke the 38-game Premier League scoring record in my very first season back.",
+      "I have won multiple Premier League Golden Boots, a Champions League, and a league title at Anfield.",
+      "I am an Egyptian forward affectionately nicknamed the 'Egyptian King' by Liverpool fans."
+    ],
+    "funFact": "He originally started his youth career in Egypt playing as a left-back before a coach moved him into attack."
+  },
+  {
+    "id": "who-easy-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Pep Guardiola",
+    "aliases": ["guardiola", "pep guardiola"],
+    "clues": [
+      "As a deep-lying midfielder, I captained the Spanish club where I came through the famous La Masia academy.",
+      "My first senior managerial job was taking charge of that same club's B team in Spain's fourth tier.",
+      "After winning two Champions Leagues in Spain, I spent three seasons coaching Bayern Munich in Germany.",
+      "My teams are famous for dominating possession, pressing high, and using inverted full-backs.",
+      "I have won six Premier League titles and a Treble as manager of Manchester City."
+    ],
+    "funFact": "In 2009, his Barcelona side became the first team in history to win all six major trophies available in a single calendar year."
+  },
+  {
+    "id": "who-easy-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Phil Foden",
+    "aliases": ["foden", "phil foden"],
+    "clues": [
+      "I was born in Stockport and have supported my boyhood club for my entire life.",
+      "I won the Golden Ball as the best player at the 2017 FIFA U-17 World Cup in India.",
+      "I can play on either wing or as a central attacking midfielder, gliding through tight spaces with close control.",
+      "I was named Premier League Player of the Season for the 2023–24 campaign.",
+      "I wear the number 47 shirt for Manchester City in honour of my late grandfather."
+    ],
+    "funFact": "He turned down requests to take the famous number 10 shirt at City so he could keep wearing 47."
+  },
+  {
+    "id": "who-easy-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Jürgen Klopp",
+    "aliases": ["klopp", "jurgen klopp", "jürgen klopp"],
+    "clues": [
+      "I spent almost my entire playing career as a striker turned defender at one German club, Mainz 05.",
+      "After retiring as a player, I immediately became Mainz's manager and led them to the Bundesliga for the first time.",
+      "I broke Bayern Munich's dominance in Germany by winning back-to-back Bundesliga titles with Borussia Dortmund.",
+      "I called my high-energy pressing style 'heavy metal football' and was famous for touchline fist-pumps.",
+      "I ended Liverpool's 30-year wait for a league title and won the 2019 Champions League at Anfield."
+    ],
+    "funFact": "He studied sports science at Goethe University Frankfurt and wrote his thesis on race walking."
+  },
+  {
+    "id": "who-med-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Luka Modrić",
+    "aliases": ["modric", "modrić", "luka modric"],
+    "clues": [
+      "As a young player, I had loan spells in Bosnia and Herzegovina and Croatia before starring for Dinamo Zagreb.",
+      "I spent four seasons in North London with Tottenham Hotspur, wearing the number 14 shirt.",
+      "I am famous for disguising passes with the outside of my right boot and dictating tempo into my late thirties.",
+      "In 2018, I ended a decade-long stranglehold by winning the Ballon d'Or.",
+      "I have won six UEFA Champions Leagues with Real Madrid and captained Croatia to a World Cup final."
+    ],
+    "funFact": "When he first arrived at Real Madrid in 2012, a Spanish newspaper poll infamously voted him the worst signing of the season."
+  },
+  {
+    "id": "who-med-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "José Mourinho",
+    "aliases": ["mourinho", "jose mourinho", "josé mourinho", "the special one"],
+    "clues": [
+      "Early in my career, I worked at Barcelona as a translator and assistant under Bobby Robson and Louis van Gaal.",
+      "I shocked Europe in 2004 by winning the Champions League with FC Porto before moving to England.",
+      "I went more than nine years unbeaten in home league matches across spells in Portugal, England, Italy, and Spain.",
+      "I won a historic Treble with Inter Milan in 2010 and later managed Real Madrid, Manchester United, and Tottenham.",
+      "At my very first Chelsea press conference, I famously called myself 'a special one'."
+    ],
+    "funFact": "He has won every major UEFA club competition: the Champions League, the Europa League, and the Conference League."
+  },
+  {
+    "id": "who-med-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Kevin De Bruyne",
+    "aliases": ["de bruyne", "kevin de bruyne", "kdb"],
+    "clues": [
+      "I began my senior career in Belgium with Genk before signing for Chelsea in 2012, where I barely played.",
+      "I revived my career in Germany with Werder Bremen and VfL Wolfsburg, setting a Bundesliga assist record.",
+      "I am renowned for whipped early crosses from the right half-space and powerful strikes with either foot.",
+      "I jointly hold the Premier League single-season assist record of 20 alongside Thierry Henry.",
+      "I am the long-serving Belgian playmaker and captain who orchestrated Manchester City's midfield."
+    ],
+    "funFact": "He was eligible to play international football for Burundi through his mother, who was born there."
+  },
+  {
+    "id": "who-med-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Antoine Griezmann",
+    "aliases": ["griezmann", "antoine griezmann"],
+    "clues": [
+      "Rejected by several French youth academies for being too small, I moved to Spain at 14 to join Real Sociedad.",
+      "I spent most of my club career in Madrid, apart from a two-year spell at Barcelona between 2019 and 2021.",
+      "I am a tireless left-footed forward who links midfield and attack while tracking back like a defender.",
+      "I won the Golden Boot at Euro 2016 and scored in the 2018 World Cup final for France.",
+      "I am Atlético Madrid's all-time record goalscorer, famous for my 'Take the L' dance celebration."
+    ],
+    "funFact": "Between 2016 and 2023, he played in 84 consecutive international matches for France without missing a single game."
+  },
+  {
+    "id": "who-med-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Carlo Ancelotti",
+    "aliases": ["ancelotti", "carlo ancelotti"],
+    "clues": [
+      "As a midfielder in Italy, I played for Parma and Roma before winning back-to-back European Cups with AC Milan.",
+      "Early in my coaching career, I managed Reggiana, Parma, and Juventus before returning to San Siro.",
+      "In England, I won a Premier League and FA Cup double with Chelsea and later had a spell managing Everton.",
+      "I am famous on the touchline for a calm demeanour and a single raised eyebrow.",
+      "I have won more Champions League titles as a manager than anyone else and won league titles in all five major European leagues."
+    ],
+    "funFact": "He is the only manager to have won the domestic league title in Italy, England, France, Germany, and Spain."
+  },
+  {
+    "id": "who-med-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Virgil van Dijk",
+    "aliases": ["van dijk", "virgil van dijk"],
+    "clues": [
+      "I started my professional career in the Netherlands with Groningen before moving to Scottish football with Celtic.",
+      "I spent two and a half seasons in the Premier League with Southampton before a £75 million transfer in January 2018.",
+      "I am famous for aerial dominance, recovery pace, and rarely being dribbled past.",
+      "In 2019, I finished just seven voting points behind Lionel Messi in the Ballon d'Or.",
+      "I captain both Liverpool and the Netherlands national team from centre-back."
+    ],
+    "funFact": "As a teenager in Breda, he worked part-time washing dishes in a local restaurant while playing in Willem II's academy."
+  },
+  {
+    "id": "who-med-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Unai Emery",
+    "aliases": ["emery", "unai emery"],
+    "clues": [
+      "After a modest playing career in Spain's lower divisions, I retired at 32 and immediately took over as manager of Lorca Deportiva.",
+      "I coached Valencia, Spartak Moscow, and Paris Saint-Germain before arriving in England in 2018.",
+      "I succeeded Arsène Wenger at Arsenal, reaching a Europa League final in my first season.",
+      "No manager in history has won the UEFA Europa League more times than my four triumphs with Sevilla and Villarreal.",
+      "I transformed Aston Villa from relegation battlers into Champions League qualifiers."
+    ],
+    "funFact": "His father and grandfather were both professional goalkeepers in Spain."
+  },
+  {
+    "id": "who-med-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Rodri",
+    "aliases": ["rodri", "rodrigo", "rodrigo hernandez"],
+    "clues": [
+      "I came through the youth ranks at Atlético Madrid and Villarreal before returning to Atlético for one season in 2018–19.",
+      "I am an imposing central midfielder known for shielding the back four, recycling possession, and scoring crucial late goals.",
+      "I scored the only goal of the 2023 UEFA Champions League final in Istanbul against Inter Milan.",
+      "I was named Player of the Tournament as Spain won Euro 2024 in Germany.",
+      "I play for Manchester City with my shirt tucked in and won the 2024 Ballon d'Or."
+    ],
+    "funFact": "While already playing professionally in La Liga, he lived in university student halls and completed a degree in business administration."
+  },
+  {
+    "id": "who-med-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Gareth Bale",
+    "aliases": ["bale", "gareth bale"],
+    "clues": [
+      "I began my career at Southampton as an attacking left-back before moving to Tottenham Hotspur in 2007.",
+      "It took 25 Premier League appearances before I finally played on the winning side for Spurs.",
+      "After converting into a devastating wide forward, I joined Real Madrid for a then-world-record fee in 2013.",
+      "I scored a spectacular bicycle kick in the 2018 Champions League final in Kyiv.",
+      "I am Wales's all-time record goalscorer and famously posed behind a flag reading 'Wales. Golf. Madrid. In That Order.'"
+    ],
+    "funFact": "At school in Cardiff, his PE teacher banned him from using his left foot in football matches to make games fairer."
+  },
+  {
+    "id": "who-med-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Xabi Alonso",
+    "aliases": ["alonso", "xabi alonso"],
+    "clues": [
+      "As a deep-lying playmaker, I started out at Real Sociedad before moving to England in 2004.",
+      "I scored from inside my own half twice in English football—against Luton Town and Newcastle United.",
+      "As a player, I won the Champions League with both Liverpool and Real Madrid, plus two Euros and a World Cup with Spain.",
+      "I finished my playing days in Germany under Pep Guardiola at Bayern Munich.",
+      "As a manager, I led Bayer Leverkusen to an unbeaten Bundesliga title in 2023–24."
+    ],
+    "funFact": "He spent a few months living in Kells, County Meath in Ireland as a teenager to learn English—and even played Gaelic football while there."
+  },
+  {
+    "id": "who-hard-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Jorginho",
+    "aliases": ["jorginho", "jorge luiz frello filho"],
+    "clues": [
+      "Although I was born in Brazil, I grew up in Italy and made my senior international debut for the Azzurri rather than the Seleção.",
+      "I first caught wide attention in Serie A playing deep in midfield under Maurizio Sarri at Napoli.",
+      "I followed my manager to West London in 2018 and wore the number 5 shirt rather than the number 8 I had in Italy.",
+      "In 2021, I won club football's biggest European trophy and the European Championship in the same summer, finishing third in the Ballon d'Or.",
+      "I am famous for my hopping penalty run-up and later moved across London to play for Arsenal."
+    ],
+    "funFact": "He moved to southern Italy at age 15 and survived on €20 a week in Verona's youth setup before breaking into the first team."
+  },
+  {
+    "id": "who-hard-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "César Azpilicueta",
+    "aliases": ["azpilicueta", "cesar azpilicueta", "césar azpilicueta", "dave"],
+    "clues": [
+      "I began my career in Spain as a winger and attacking midfielder at Osasuna before moving to French side Marseille.",
+      "I signed for an English club in August 2012 for around £7 million and went on to make over 500 appearances there.",
+      "I played right-back, left-back, and right centre-back in a back three across more than a decade in London.",
+      "My teammates gave me a very ordinary English nickname because they struggled to pronounce my Basque surname.",
+      "I captained Chelsea to the 2021 Champions League and Club World Cup titles, and fans called me 'Dave'."
+    ],
+    "funFact": "He won every major club trophy available during his 11 years at Chelsea, including two Premier Leagues, the FA Cup, League Cup, Champions League, Europa League, Super Cup, and Club World Cup."
+  },
+  {
+    "id": "who-hard-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Ilkay Gündoğan",
+    "aliases": ["gundogan", "gündoğan", "ilkay gundogan", "ilkay gündoğan"],
+    "clues": [
+      "Born in Gelsenkirchen to Turkish parents, I made my Bundesliga breakthrough at 1. FC Nürnberg.",
+      "I played a key midfield role in Jürgen Klopp's Borussia Dortmund team, scoring a penalty in the 2013 Champions League final.",
+      "I was Pep Guardiola's very first signing when he arrived in England in the summer of 2016.",
+      "After captaining my club to a Treble in 2023, I spent one season in Spain with Barcelona before returning to Manchester.",
+      "I scored a brace against Aston Villa on the final day of 2021–22 and a 12-second volley in the 2023 FA Cup final."
+    ],
+    "funFact": "His 12-second opening goal against Manchester United at Wembley in June 2023 is the fastest goal in FA Cup final history."
+  },
+  {
+    "id": "who-hard-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "N'Golo Kanté",
+    "aliases": ["kante", "kanté", "ngolo kante", "n'golo kante"],
+    "clues": [
+      "Until the age of 21, I was still playing amateur lower-tier football in France with Boulogne while studying accountancy.",
+      "I helped Caen win promotion to Ligue 1 before moving to England in 2015 for roughly £5.6 million.",
+      "I won back-to-back Premier League titles with two different clubs in 2016 and 2017.",
+      "Footballers often joked that 70% of the Earth is covered by water and the rest is covered by me.",
+      "I was the tirelessly smiling midfield engine of Leicester's miracle title, Chelsea's 2021 Champions League, and France's 2018 World Cup."
+    ],
+    "funFact": "Even after becoming a Premier League and World Cup winner, he famously continued driving a second-hand Mini Cooper to training."
+  },
+  {
+    "id": "who-hard-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Ivan Rakitić",
+    "aliases": ["rakitic", "rakitić", "ivan rakitic"],
+    "clues": [
+      "I was born and raised in Switzerland and represented the Swiss national team at youth level before switching allegiance.",
+      "I played in the Bundesliga for Schalke 04 before moving to Spain in 2011, where I later captained Sevilla to a Europa League trophy.",
+      "I replaced Xavi Hernández in midfield at Camp Nou, wearing the number 4 shirt.",
+      "I scored the opening goal in the fourth minute of the 2015 UEFA Champions League final in Berlin.",
+      "I formed a legendary Croatian international midfield partnership alongside Luka Modrić."
+    ],
+    "funFact": "He met his wife in a hotel bar in Seville on the very first night he arrived in the city in 2011, even though he couldn't speak Spanish at the time."
+  },
+  {
+    "id": "who-hard-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Petr Čech",
+    "aliases": ["cech", "čech", "petr cech", "petr čech"],
+    "clues": [
+      "As a youth player, I started out as a winger before breaking my leg and switching positions permanently.",
+      "I played in France for Rennes before moving to England in 2004, where I kept 24 clean sheets in my debut Premier League season.",
+      "I hold the all-time Premier League record for clean sheets with 202 across spells at two London rivals.",
+      "After retiring from football, I played semi-professional ice hockey as a goaltender in the UK.",
+      "I wore a distinctive protective rugby-style scrum cap in every match after suffering a fractured skull in 2006."
+    ],
+    "funFact": "He is also an accomplished rock drummer who has recorded covers and performed live with Queen's Roger Taylor."
+  },
+  {
+    "id": "who-hard-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Didier Deschamps",
+    "aliases": ["deschamps", "didier deschamps"],
+    "clues": [
+      "As a defensive midfielder, I captained Marseille to their 1993 Champions League triumph and later won it again with Juventus.",
+      "Early in my coaching career, I guided Monaco to the 2004 Champions League final and steered Juventus back out of Serie B.",
+      "Eric Cantona once dismissed me as merely a 'water carrier' because of my understated, disciplined midfield style.",
+      "I am one of only three people in football history to win the FIFA World Cup both as a player and as a manager.",
+      "I captained France to glory in 1998 and managed Les Bleus to the 2018 World Cup title."
+    ],
+    "funFact": "The other two men to win the World Cup as both player and manager are Brazil's Mário Zagallo and Germany's Franz Beckenbauer."
+  },
+  {
+    "id": "who-hard-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Thomas Müller",
+    "aliases": ["muller", "müller", "thomas muller", "thomas müller"],
+    "clues": [
+      "I joined my club's youth academy at age 10 in 2000 and spent more than two decades as a one-club man in Bavaria.",
+      "I won the Golden Boot and Best Young Player award at the 2010 World Cup in South Africa.",
+      "I am neither the fastest nor the flashiest dribbler, so I invented my own position name: the 'Raumdeuter' or space interpreter.",
+      "I have won more German Bundesliga titles than any other player in history.",
+      "I am Bayern Munich's all-time appearance record holder and won the 2014 World Cup with Germany."
+    ],
+    "funFact": "His wife Lisa is a competitive dressage rider, and together they breed and train horses in Bavaria."
+  },
+  {
+    "id": "who-hard-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Claudio Ranieri",
+    "aliases": ["ranieri", "claudio ranieri", "the tinkerman"],
+    "clues": [
+      "Before becoming famous in England, I managed Cagliari, Napoli, Fiorentina, Valencia, and Atlético Madrid.",
+      "During my first spell in the Premier League in the early 2000s, the British press nicknamed me 'The Tinkerman' for rotating my line-ups.",
+      "I had a brief, disastrous four-month spell in charge of the Greece national team in 2014.",
+      "I famously promised my squad pizza for keeping clean sheets and loved ringing an imaginary bell in press conferences ('dilly ding, dilly dong').",
+      "In 2015–16, I led 5,000-to-1 outsiders Leicester City to the most improbable Premier League title in history."
+    ],
+    "funFact": "After Leicester won the title in May 2016, Italian tenor Andrea Bocelli sang at the King Power Stadium wearing a Leicester shirt in Ranieri's honour."
+  },
+  {
+    "id": "who-hard-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Gerard Piqué",
+    "aliases": ["pique", "piqué", "gerard pique", "gerard piqué"],
+    "clues": [
+      "Although I grew up in Catalonia, I signed my first professional contract in England and spent a season on loan at Real Zaragoza.",
+      "I won a Premier League and Champions League double with Manchester United in 2008 before returning to my boyhood club.",
+      "At international level, I formed a rock-solid centre-back partnership with Real Madrid rival Sergio Ramos.",
+      "After retiring from playing, I founded the seven-a-side Kings League in Spain.",
+      "I won 30 major trophies as a towering defender for Barcelona and won the 2010 World Cup with Spain."
+    ],
+    "funFact": "His grandfather, Amador Bernabéu, was a former vice-president of FC Barcelona who enrolled Gerard as a club member on the day he was born."
+  }
+]

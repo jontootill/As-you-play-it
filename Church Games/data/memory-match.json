@@ -122,7 +122,7 @@
       "id": "gerald-causse",
       "category": "apostles",
       "name": "Gerald Causse",
-      "image": "./images/apostles/Gerald-Causse.png",
+      "image": "./images/Apostles/Gerald-Causse.png",
       "subtitle": "Apostle"
     },
     {
@@ -241,7 +241,7 @@
     "id": "bangkok-thailand",
     "category": "temples",
     "name": "Bangkok Thailand Temple",
-    "image": "./images/Temples/bangkok-thailand.jpeg",
+    "image": "./images/Temples/bangkok-thailand.png",
     "subtitle": "Dedicated 2023"
   },
   {
