@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "where-easy-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Wembley Stadium",
+    "aliases": ["wembley", "wembley stadium", "new wembley"],
+    "clues": [
+      "Located in northwest London, this venue sits on the site of an older stadium whose twin towers were replaced in the 2000s.",
+      "It hosts the FA Cup semi-finals and final every spring as well as the EFL Cup final.",
+      "England's men's and women's national football teams play their home matches here.",
+      "A giant steel arch rises 133 metres above the roof and dominates the surrounding skyline.",
+      "Famous for its 107-metre 'Way of Walkthrough' tunnel and players climbing steps to the Royal Box to collect trophies."
+    ],
+    "funFact": "The stadium's arch is the longest single-span roof structure in the world."
+  },
+  {
+    "id": "where-easy-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Old Trafford",
+    "aliases": ["old trafford", "theatre of dreams", "the theatre of dreams"],
+    "clues": [
+      "This stadium sits just outside Manchester city centre in Trafford and has been a club home since 1910.",
+      "It has hosted major international football matches, including the 1966 World Cup and Euro 96.",
+      "Overlooking one end is a clock and memorial plaque remembering the 1958 Munich air disaster.",
+      "Sir Alex Ferguson's name stands above one of the main stands.",
+      "Bobby Charlton nicknamed it the 'Theatre of Dreams', and it is the home of Manchester United."
+    ],
+    "funFact": "It was the first stadium in England to feature perimeter pitch-side advertising boards."
+  },
+  {
+    "id": "where-easy-3",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "easy",
+    "answer": "Eiffel Tower",
+    "aliases": ["eiffel tower", "la tour eiffel"],
+    "clues": [
+      "This structure stands on the Champ de Mars in western Europe's most-visited capital city.",
+      "It was built as a temporary entrance arch for the 1889 World's Fair.",
+      "Initially, many local artists and writers hated the wrought-iron lattice design and wanted it torn down.",
+      "Visitors can take lifts or climb stairs to observation decks overlooking the River Seine.",
+      "This iconic iron tower in Paris is nicknamed 'La Dame de Fer' (the Iron Lady)."
+    ],
+    "funFact": "In hot summer weather, thermal expansion can make the tower grow by up to 15 cm (around 6 inches)."
+  },
+  {
+    "id": "where-easy-4",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "easy",
+    "answer": "Stonehenge",
+    "aliases": ["stonehenge"],
+    "clues": [
+      "This prehistoric monument sits on Salisbury Plain in Wiltshire, southern England.",
+      "Construction began around 5,000 years ago in stages over more than a millennium.",
+      "Some of its smaller stones—known as bluestones—were hauled all the way from the Preseli Hills in Wales.",
+      "Its massive upright stones support horizontal lintels arranged in a ring.",
+      "This famous Neolithic stone circle aligns closely with the sunrise of the summer solstice and sunset of the winter solstice."
+    ],
+    "funFact": "No one knows for certain how the heaviest sarsen stones, weighing around 25 tonnes each, were moved into place."
+  },
+  {
+    "id": "where-easy-5",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "easy",
+    "answer": "Colosseum",
+    "aliases": ["colosseum", "coliseum", "flavian amphitheatre"],
+    "clues": [
+      "Construction on this ancient stone arena began under Emperor Vespasian in AD 72 and finished in AD 80.",
+      "It sits in the centre of Italy's capital city, just east of the Roman Forum.",
+      "Tens of thousands of spectators once packed its tiered seating to watch gladiatorial contests and public spectacles.",
+      "Beneath the wooden arena floor was a maze of tunnels and cages called the hypogeum.",
+      "This massive elliptical amphitheatre in Rome is the largest ancient amphitheatre ever built."
+    ],
+    "funFact": "It could hold an estimated 50,000 to 80,000 spectators and even featured a retractable canvas awning called a velarium."
+  },
+  {
+    "id": "where-easy-6",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "easy",
+    "answer": "Tokyo",
+    "aliases": ["tokyo"],
+    "clues": [
+      "Located on the eastern coast of Honshu, this city was once a small fishing village known as Edo.",
+      "It became the imperial capital in 1868 when the emperor moved there from Kyoto.",
+      "Its greater metropolitan area is the most populous urban region in the world.",
+      "It hosted the Summer Olympic Games in both 1964 and 2021.",
+      "Famous for the neon-lit Shibuya crossing and bullet trains, it is the capital city of Japan."
+    ],
+    "funFact": "Shinjuku Station in this city handles well over three million passengers a day, making it the world's busiest railway station."
+  },
+  {
+    "id": "where-easy-7",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "easy",
+    "answer": "Great Wall of China",
+    "aliases": ["great wall", "great wall of china"],
+    "clues": [
+      "Built across northern terrain over many centuries, it was designed largely to protect agricultural heartlands from raids.",
+      "Different dynasties constructed, repaired, and linked sections rather than building it all at once.",
+      "The best-preserved stone and brick sections date mostly from the Ming dynasty.",
+      "It stretches across mountains, deserts, and grasslands for thousands of miles.",
+      "This winding fortification across northern China is often visible in photos from places like Badaling."
+    ],
+    "funFact": "Contrary to a popular myth, it cannot be seen with the naked eye from low Earth orbit without magnification."
+  },
+  {
+    "id": "where-easy-8",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "easy",
+    "answer": "Mount Everest",
+    "aliases": ["mount everest", "everest", "chomolungma", "sagarmatha"],
+    "clues": [
+      "This peak lies in the Mahalangur Himal sub-range of the Himalayas.",
+      "It sits on the international border between Nepal and the Tibet Autonomous Region of China.",
+      "Climbing expeditions typically base themselves at camps on the Khumbu Glacier or northern approach.",
+      "Edmund Hillary and Tenzing Norgay made the first officially recorded summit in May 1953.",
+      "At more than 8,848 metres above sea level, it is the highest mountain on Earth above sea level."
+    ],
+    "funFact": "Tectonic collision between the Indian and Eurasian plates still pushes the peak slightly higher by a few millimetres each year."
+  },
+  {
+    "id": "where-easy-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Camp Nou",
+    "aliases": ["camp nou", "spotify camp nou", "nou camp"],
+    "clues": [
+      "Opened in 1957 in Catalonia, this stadium was built because the club had outgrown its older Les Corts ground.",
+      "It has hosted Olympic football matches, World Cup games, and two European Cup finals.",
+      "Major renovation work in the 2020s has modernised its tiers and added a new roof.",
+      "It is the largest stadium in Spain and the largest in Europe by seating capacity.",
+      "Home to FC Barcelona, its name translates from Catalan as 'New Field'."
+    ],
+    "funFact": "Its pitch is slightly lower than the surrounding ground level, requiring stairs down into the bowl rather than up."
+  },
+  {
+    "id": "where-easy-10",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "easy",
+    "answer": "Pyramids of Giza",
+    "aliases": ["pyramids of giza", "great pyramid", "giza pyramids", "giza"],
+    "clues": [
+      "Located on a rocky plateau just outside Cairo, these monuments were built during the Old Kingdom.",
+      "They served as monumental tombs for pharaohs including Khufu, Khafre, and Menkaure.",
+      "Millions of limestone and granite blocks were quarried, transported, and fitted together without modern cranes.",
+      "The largest of the three stood as the tallest human-made structure in the world for over 3,800 years.",
+      "Guarded nearby by the Great Sphinx, these ancient wonders stand in Egypt."
+    ],
+    "funFact": "The Great Pyramid originally had a smooth white casing of Tura limestone that reflected sunlight brilliantly."
+  },
+  {
+    "id": "where-easy-11",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "easy",
+    "answer": "Buckingham Palace",
+    "aliases": ["buckingham palace"],
+    "clues": [
+      "Originally built in 1703 as a townhouse for the Duke of Buckingham, it became a royal residence in the 1830s.",
+      "It sits at the western end of The Mall in central London, near St James's Park.",
+      "The Queen Victoria Memorial stands directly outside its front gates.",
+      "Crowds gather outside to watch the Changing of the Guard ceremony.",
+      "It is the official London residence and administrative headquarters of the British monarch."
+    ],
+    "funFact": "The palace has 775 rooms, including 19 State rooms, 52 royal and guest bedrooms, and 78 bathrooms."
+  },
+  {
+    "id": "where-easy-12",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "easy",
+    "answer": "Statue of Liberty",
+    "aliases": ["statue of liberty", "lady liberty"],
+    "clues": [
+      "Designed by French sculptor Frédéric Auguste Bartholdi with internal engineering support from Gustave Eiffel.",
+      "It was a gift from the people of France to the United States and dedicated in 1886.",
+      "It stands on Liberty Island in New York Harbor, near the entrance to the Hudson River.",
+      "The figure wears a spiked crown and holds a tablet inscribed with the date of American independence.",
+      "Originally copper-coloured, oxidation turned this famous harbour statue in New York a pale green."
+    ],
+    "funFact": "A broken shackle and chain lie at her feet, symbolising freedom from tyranny and oppression."
+  },
+  {
+    "id": "where-easy-13",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "easy",
+    "answer": "London",
+    "aliases": ["london"],
+    "clues": [
+      "Founded by the Romans around AD 47 as Londinium at a navigable crossing point on a major river.",
+      "Its historic core is the Square Mile, while Westminster sits slightly upriver.",
+      "The Great Fire of 1666 destroyed large parts of the medieval wooden city.",
+      "It operates the world's oldest underground metro network, opened in 1863.",
+      "Straddling the River Thames, it is the capital city of England and the United Kingdom."
+    ],
+    "funFact": "More than 300 languages are spoken across this city, making it one of the most linguistically diverse places on Earth."
+  },
+  {
+    "id": "where-easy-14",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "easy",
+    "answer": "Grand Canyon",
+    "aliases": ["grand canyon"],
+    "clues": [
+      "Carved over millions of years by the rushing waters of the Colorado River.",
+      "It is located in northern Arizona in the southwestern United States.",
+      "Its exposed rock layers act like a geological timeline stretching back hundreds of millions of years.",
+      "It measures up to 18 miles wide in places and over a mile deep.",
+      "This vast, colourful gorge in the USA is protected as a famous national park."
+    ],
+    "funFact": "The canyon is so huge that it creates its own microclimates, with desert heat at the bottom and pine forests along the higher North Rim."
+  },
+  {
+    "id": "where-easy-15",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "easy",
+    "answer": "Sydney Opera House",
+    "aliases": ["sydney opera house", "opera house"],
+    "clues": [
+      "Designed by Danish architect Jørn Utzon, it opened in 1973 after a decade of construction.",
+      "It sits on Bennelong Point jutting into Sydney Harbour in New South Wales.",
+      "Its roof is covered with more than one million self-cleaning Swedish ceramic tiles.",
+      "It hosts concerts, theatre, dance, and opera across multiple performance halls.",
+      "Famous for its white 'sail'-like shells beside Sydney Harbour Bridge, it is an icon of Australia."
+    ],
+    "funFact": "All of the curved roof shells were designed to be cut from sections of a single giant sphere."
+  },
+  {
+    "id": "where-easy-16",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "easy",
+    "answer": "Big Ben",
+    "aliases": ["big ben", "elizabeth tower"],
+    "clues": [
+      "Located at the northern end of the Palace of Westminster beside the River Thames.",
+      "The clock tower was completed in 1859 and later officially renamed Elizabeth Tower in 2012.",
+      "Its four clock faces were among the largest in the world when built.",
+      "Radio and television broadcasts have used its chimes to mark the new year and major national moments.",
+      "Strictly the nickname of the great bell inside the tower, it is famously heard chiming in London."
+    ],
+    "funFact": "Old pennies are sometimes placed on the pendulum mechanism to make the clock run slightly faster or slower by fractions of a second."
+  },
+  {
+    "id": "where-easy-17",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "easy",
+    "answer": "Paris",
+    "aliases": ["paris"],
+    "clues": [
+      "Settled originally on the Île de la Cité in the middle of a winding northern French river.",
+      "Its wide boulevards and apartment blocks were heavily reshaped during Baron Haussmann's 19th-century rebuild.",
+      "It is home to the Louvre, the Arc de Triomphe, and Notre-Dame Cathedral.",
+      "It hosted the Summer Olympics in 1900, 1924, and 2024.",
+      "Known as the 'City of Light', it is the capital city of France."
+    ],
+    "funFact": "There are 37 bridges crossing the River Seine within this city's limits."
+  },
+  {
+    "id": "where-easy-18",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Santiago Bernabéu",
+    "aliases": ["santiago bernabeu", "santiago bernabéu", "bernabeu", "bernabeu stadium"],
+    "clues": [
+      "Situated in the Chamartín district of Spain's capital, this stadium opened in December 1947.",
+      "It has staged a World Cup final, a European Championship final, and four European Cup finals.",
+      "A major modern redevelopment added a retractable roof and a 360-degree video scoreboard.",
+      "It is named after a former club president, player, and manager who helped shape the club's European dominance.",
+      "Home to Real Madrid, this famous stadium stands in Madrid."
+    ],
+    "funFact": "During its renovation, engineers built a subterranean pitch-storage system that retracts the grass beneath the turf in trays."
+  },
+  {
+    "id": "where-easy-19",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "easy",
+    "answer": "Taj Mahal",
+    "aliases": ["taj mahal"],
+    "clues": [
+      "Commissioned in 1632 by Mughal emperor Shah Jahan on the southern bank of the Yamuna River.",
+      "It was built as a grand mausoleum in memory of his favourite wife, Mumtaz Mahal.",
+      "Its design blends Persian, Islamic, and Indian architectural styles with a central dome and four minarets.",
+      "Translucent white marble inlaid with semi-precious stones makes it appear to shift colour in different light.",
+      "Located in Agra, India, this ivory-white marble monument is one of the world's most famous buildings."
+    ],
+    "funFact": "The four corner minarets lean slightly outward from the tomb so that in an earthquake they would fall away from the main structure."
+  },
+  {
+    "id": "where-easy-20",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "easy",
+    "answer": "New York City",
+    "aliases": ["new york", "new york city", "nyc"],
+    "clues": [
+      "Situated where the Hudson River meets the Atlantic Ocean on one of the world's largest natural harbours.",
+      "It is made up of five boroughs: Manhattan, Brooklyn, Queens, The Bronx, and Staten Island.",
+      "Central Park sits right in the middle of its densest borough.",
+      "It is famous for yellow cabs, Broadway theatres, and skyscrapers like the Empire State Building.",
+      "Often nicknamed 'The Big Apple', it is the most populous city in the United States."
+    ],
+    "funFact": "More than 800 languages are spoken across its five boroughs, earning it a spot among the world's most diverse cities."
+  },
+  {
+    "id": "where-easy-21",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "easy",
+    "answer": "Tower of London",
+    "aliases": ["tower of london"],
+    "clues": [
+      "Founded in the late 11th century following the Norman Conquest on the north bank of the Thames.",
+      "Over the centuries it has served as a royal palace, fortress, prison, armoury, and mint.",
+      "Its central keep, the White Tower, was built by William the Conqueror.",
+      "Yeoman Warders—known as Beefeaters—live on site and give guided tours.",
+      "This historic London fortress guards the Crown Jewels."
+    ],
+    "funFact": "Tradition holds that if the resident ravens ever leave the tower, the Crown and kingdom will fall."
+  },
+  {
+    "id": "where-easy-22",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "easy",
+    "answer": "Amazon Rainforest",
+    "aliases": ["amazon rainforest", "the amazon", "amazon"],
+    "clues": [
+      "This vast tropical forest basin covers much of northwestern South America.",
+      "Most of it lies within Brazil, alongside parts of Peru, Colombia, and several neighbouring countries.",
+      "It is fed by a massive river system that carries more water than any other river on Earth.",
+      "Millions of insect, bird, plant, and animal species live across its layered canopy.",
+      "Often called the 'lungs of the planet', it is the largest tropical rainforest in the world."
+    ],
+    "funFact": "Roughly one in ten known species on Earth lives in this rainforest basin."
+  },
+  {
+    "id": "where-easy-23",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "easy",
+    "answer": "Machu Picchu",
+    "aliases": ["machu picchu"],
+    "clues": [
+      "Built in the 15th century at the height of the Inca Empire high in the Andes Mountains.",
+      "It sits on a steep mountain ridge above the Sacred Valley in southern Peru.",
+      "Dry-stone walls made of tightly fitted blocks without mortar helped it withstand earthquakes.",
+      "Agricultural terraces step down the steep slopes around temples and plazas.",
+      "This famous 'lost city' of the Incas overlooks the Urubamba River valley in Peru."
+    ],
+    "funFact": "It remained largely unknown to the outside world until 1911 when American historian Hiram Bingham was guided there."
+  },
+  {
+    "id": "where-easy-24",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "easy",
+    "answer": "Rome",
+    "aliases": ["rome"],
+    "clues": [
+      "Located in central Italy along the River Tiber in the region of Lazio.",
+      "According to legend, it was founded in 753 BC by twin brothers Romulus and Remus.",
+      "It was the political and military centre of both the Roman Republic and the Roman Empire.",
+      "Vatican City sits completely enclosed within its city limits.",
+      "Known as the 'Eternal City', it is the capital of Italy."
+    ],
+    "funFact": "Visitors toss an estimated €3,000 a day into the Trevi Fountain, with the money donated to charity."
+  },
+  {
+    "id": "where-easy-25",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "easy",
+    "answer": "Antarctica",
+    "aliases": ["antarctica"],
+    "clues": [
+      "Surrounded by the Southern Ocean, this continent sits around the South Pole.",
+      "It has no permanent human residents other than rotating teams of scientists and support staff.",
+      "An ice sheet averaging well over a mile thick covers almost all of its land.",
+      "It is actually the driest, windiest, and coldest continent on Earth.",
+      "Emperor penguins breed on its sea ice, and it is the southernmost continent."
+    ],
+    "funFact": "It holds roughly 70% of the world's fresh water, locked up in ice."
+  },
+  {
+    "id": "where-easy-26",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "easy",
+    "answer": "Edinburgh",
+    "aliases": ["edinburgh"],
+    "clues": [
+      "Built across a series of extinct volcanic hills and ridges on the east coast of Scotland.",
+      "Its Old Town and New Town are both recognised as UNESCO World Heritage Sites.",
+      "Every August it hosts the world's largest arts festival, the Fringe.",
+      "A dramatic fortress sits atop Castle Rock overlooking Princes Street.",
+      "This historic Scottish city is the capital of Scotland."
+    ],
+    "funFact": "Arthur's Seat, an ancient extinct volcano right next to the city centre, rises over 250 metres above sea level."
+  },
+  {
+    "id": "where-easy-27",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "easy",
+    "answer": "Cairo",
+    "aliases": ["cairo"],
+    "clues": [
+      "Situated on the banks and islands of the Nile just south of where the river fans into its delta.",
+      "It grew into a major Islamic and political centre following the Arab conquest of the area in the 7th century.",
+      "Its name in Arabic is often translated as 'The Victorious'.",
+      "The Pyramids of Giza sit on its western outskirts.",
+      "This bustling metropolis is the capital city of Egypt."
+    ],
+    "funFact": "It is the largest city in both Egypt and the Arab world."
+  },
+  {
+    "id": "where-easy-28",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "easy",
+    "answer": "Niagara Falls",
+    "aliases": ["niagara falls", "niagara"],
+    "clues": [
+      "These waterfalls sit on the Niagara River, which links Lake Erie to Lake Ontario.",
+      "They straddle the international border between Ontario in Canada and New York in the United States.",
+      "They are made up of three waterfalls: Horseshoe Falls, American Falls, and Bridal Veil Falls.",
+      "Millions of cubic feet of water pour over the crest every minute, generating hydroelectric power.",
+      "Famous for boat tours right up to the misty base, they are among North America's best-known waterfalls."
+    ],
+    "funFact": "Over thousands of years, erosion has caused the falls to gradually retreat upstream by roughly a foot per year on average."
+  },
+  {
+    "id": "where-easy-29",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "easy",
+    "answer": "Leaning Tower of Pisa",
+    "aliases": ["leaning tower of pisa", "tower of pisa", "pisa"],
+    "clues": [
+      "Construction on this freestanding bell tower began in 1173 beside a cathedral in Tuscany, Italy.",
+      "It began tilting while still being built because the soft ground beneath it was unstable.",
+      "Engineers spent years working to stabilise the tilt without straightening it completely.",
+      "Visitors climb a spiral staircase inside to reach the top belfry.",
+      "Famous for its noticeable tilt, this bell tower stands in Pisa, Italy."
+    ],
+    "funFact": "Stabilisation work in the late 1990s and early 2000s reduced its lean slightly and ensured it will remain safe for centuries."
+  },
+  {
+    "id": "where-easy-30",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "easy",
+    "answer": "Washington, D.C.",
+    "aliases": ["washington dc", "washington d.c.", "washington"],
+    "clues": [
+      "Established after the American Revolutionary War on land donated along the Potomac River.",
+      "Unlike a state, it is a federal district created specifically to serve as the seat of government.",
+      "Key landmarks include the White House, the U.S. Capitol, and the Lincoln Memorial.",
+      "Many free museums and galleries line the wide grassy National Mall.",
+      "This city is the capital of the United States."
+    ],
+    "funFact": "It was named after George Washington, the first U.S. president, and 'D.C.' stands for District of Columbia."
+  },
+  {
+    "id": "where-med-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Anfield",
+    "aliases": ["anfield", "anfield stadium", "anfield road"],
+    "clues": [
+      "This ground originally opened in 1884 as the home of Everton before a rent dispute led to a new club forming in 1892.",
+      "It sits in a residential area of Merseyside and has seen major stand expansions in recent years.",
+      "European knockout nights here have a reputation for dramatic turnarounds.",
+      "One of its ends is a steep single-tier stand named after a 1900 Boer War battle hill.",
+      "Players touch a 'This Is Anfield' sign as 'You'll Never Walk Alone' rings out for Liverpool."
+    ],
+    "funFact": "A bronze statue of former manager Bill Shankly outside the ground carries the words 'He made the people happy'."
+  },
+  {
+    "id": "where-med-2",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "medium",
+    "answer": "Acropolis of Athens",
+    "aliases": ["acropolis", "acropolis of athens", "the acropolis"],
+    "clues": [
+      "This rocky outcrop rises roughly 150 metres above the surrounding Greek city.",
+      "It has been inhabited since prehistoric times and became the religious and ceremonial heart of ancient Athens.",
+      "Its most famous building, the Parthenon, was built in the 5th century BC in honour of the city's patron goddess.",
+      "Visitors enter through a monumental gateway called the Propylaea.",
+      "Crowned by the Parthenon in Greece's capital, this ancient citadel is the Acropolis."
+    ],
+    "funFact": "The Parthenon's columns subtly swell slightly in the middle—a technique called entasis—to trick the human eye into seeing straight lines."
+  },
+  {
+    "id": "where-med-3",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "medium",
+    "answer": "Petra",
+    "aliases": ["petra"],
+    "clues": [
+      "Carved directly into rose-red sandstone cliffs in a desert canyon in southern Jordan.",
+      "It served as the capital of the Nabataean kingdom and thrived as a caravan trade hub.",
+      "Clever rock-cut channels and dams allowed residents to store scarce desert rainwater.",
+      "Visitors reach the site through a narrow, towering gorge called the Siq.",
+      "Famous for the rock-cut facade known as Al-Khazneh ('The Treasury'), it is an ancient city in Jordan."
+    ],
+    "funFact": "It was long known to local Bedouin communities before Swiss explorer Johann Ludwig Burckhardt visited in 1812."
+  },
+  {
+    "id": "where-med-4",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "medium",
+    "answer": "Reykjavik",
+    "aliases": ["reykjavik", "reykjavík"],
+    "clues": [
+      "Located on Faxaflói Bay in southwestern Iceland, it is the world's northernmost capital of a sovereign state.",
+      "Its name comes from Old Norse words meaning 'Smoky Bay', inspired by steam rising from geothermal vents.",
+      "Geothermal energy heats homes and swimming pools across the city.",
+      "The concrete Hallgrímskirkja church rises above colourful corrugated-metal roofs.",
+      "This is the capital and largest city of Iceland."
+    ],
+    "funFact": "In mid-summer around June, the city experiences nearly continuous daylight with barely any true night."
+  },
+  {
+    "id": "where-med-5",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "medium",
+    "answer": "Mount Fuji",
+    "aliases": ["mount fuji", "fuji", "mt fuji", "fujisan"],
+    "clues": [
+      "This symmetrical stratovolcano rises on Honshu island about 100 kilometres southwest of Tokyo.",
+      "It last erupted in 1707 during the Edo period, leaving a visible crater on its southeastern flank.",
+      "Thousands of hikers climb its marked trails during the short summer climbing season.",
+      "It has inspired woodblock prints by Hokusai and centuries of poetry and art.",
+      "At 3,776 metres, this snow-capped cone is Japan's highest mountain."
+    ],
+    "funFact": "Despite looking like a single peak, it is actually composed of three separate volcanoes stacked on top of one another."
+  },
+  {
+    "id": "where-med-6",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "medium",
+    "answer": "Angkor Wat",
+    "aliases": ["angkor wat"],
+    "clues": [
+      "Built in the early 12th century by Khmer King Suryavarman II in northwestern Cambodia.",
+      "Originally constructed as a Hindu temple dedicated to Vishnu, it gradually transitioned into a Buddhist temple.",
+      "A wide rectangular moat surrounds its outer walls and galleries.",
+      "Five lotus-bud towers rise above the inner sanctuary.",
+      "Featured on Cambodia's national flag, it is the largest religious monument in the world."
+    ],
+    "funFact": "So much sandstone was used to build the complex that it rivals the volume of stone used in the Egyptian pyramids."
+  },
+  {
+    "id": "where-med-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "San Siro",
+    "aliases": ["san siro", "giuseppe meazza", "stadiosan siro", "san siro stadium"],
+    "clues": [
+      "Located in Milan, Italy, this stadium opened in 1926 and has been expanded several times.",
+      "It is shared by two fierce city rivals who play in red-and-black stripes and black-and-blue stripes.",
+      "Its concrete spiral ramps on the outside are a distinctive architectural feature.",
+      "It has hosted four European Cup/Champions League finals and World Cup matches.",
+      "Also named after former star Giuseppe Meazza, it is the home of AC Milan and Inter Milan."
+    ],
+    "funFact": "A steep roof beam over one corner gives the stadium a distinctive silhouette visible from across the city."
+  },
+  {
+    "id": "where-med-8",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "medium",
+    "answer": "Istanbul",
+    "aliases": ["istanbul"],
+    "clues": [
+      "This city straddles the Bosphorus strait, placing one half in Europe and the other half in Asia.",
+      "It was founded by Greek settlers as Byzantium and later renamed Constantinople by Emperor Constantine.",
+      "It served as the capital of the Roman, Byzantine, and Ottoman empires.",
+      "Landmarks include the Hagia Sophia, the Blue Mosque, and the Grand Bazaar.",
+      "This transcontinental city is the largest city in Turkey."
+    ],
+    "funFact": "It is the only major metropolis in the world spanning two continents separated by a natural strait."
+  },
+  {
+    "id": "where-med-9",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "medium",
+    "answer": "Sagrada Família",
+    "aliases": ["sagrada familia", "la sagrada familia", "sagrada família"],
+    "clues": [
+      "Work on this basilica in Barcelona began in 1882 under architect Francisco de Paula del Villar before another took over.",
+      "Antoni Gaudí dedicated more than 40 years of his life to its design until his death in 1926.",
+      "Its pillars branch out like stone trees supporting a soaring vaulted ceiling.",
+      "Construction has continued for well over a century, funded largely by ticket sales and donations.",
+      "This unfinished church in Barcelona is Antoni Gaudí's most famous masterpiece."
+    ],
+    "funFact": "Gaudí used upside-down models hung with weights and strings to calculate natural arch curves."
+  },
+  {
+    "id": "where-med-10",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "medium",
+    "answer": "Victoria Falls",
+    "aliases": ["victoria falls", "mosi oa tunya", "mosi-oa-tunya"],
+    "clues": [
+      "Located on the Zambezi River along the border between Zambia and Zimbabwe.",
+      "It is neither the highest nor the widest waterfall in the world, but forms a single sheet over a mile wide.",
+      "Water plunges into a narrow chasm with a roaring sound and a spray cloud visible miles away.",
+      "David Livingstone named it in 1855 after Queen Victoria.",
+      "Locally known as 'Mosi-oa-Tunya' ('The Smoke That Thunders'), it sits in southern Africa."
+    ],
+    "funFact": "During drier months, swimmers can sometimes reach a natural rock ledge right near the crest called Devil's Pool."
+  },
+  {
+    "id": "where-med-11",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "medium",
+    "answer": "Chichen Itza",
+    "aliases": ["chichen itza", "chichén itzá"],
+    "clues": [
+      "This pre-Columbian archaeological site is located on the Yucatán Peninsula in Mexico.",
+      "It was a major focal point of Maya civilisation during the Late Classic and Terminal Classic periods.",
+      "It includes a large ball court, sacred cenotes (sinkholes), and a stepped pyramid temple.",
+      "At the spring and autumn equinoxes, sunlight and shadow form a 'serpent' slithering down the balustrade.",
+      "Centered on the stepped pyramid of El Castillo (Temple of Kukulcán), it is a famous Maya site in Mexico."
+    ],
+    "funFact": "The pyramid of El Castillo has 91 steps on each of its four sides plus the top platform—totalling 365."
+  },
+  {
+    "id": "where-med-12",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "medium",
+    "answer": "Venice",
+    "aliases": ["venice"],
+    "clues": [
+      "Built across more than 100 small islands in a lagoon on the Adriatic Sea in northeastern Italy.",
+      "Its historic centre has no roads or cars, relying instead on footbridges and boats.",
+      "The Grand Canal curves through the city past historic palaces and St Mark's Square.",
+      "It once ruled a powerful maritime republic across the Mediterranean.",
+      "Famous for gondolas and canals, it is a city in northern Italy."
+    ],
+    "funFact": "The city rests on millions of closely packed wooden pilings driven into clay beneath the lagoon mud."
+  },
+  {
+    "id": "where-med-13",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "medium",
+    "answer": "Hadrian's Wall",
+    "aliases": ["hadrians wall", "hadrian's wall"],
+    "clues": [
+      "Construction began around AD 122 on the orders of a Roman emperor visiting Britain.",
+      "It ran roughly 73 miles across northern England from the River Tyne to the Solway Firth.",
+      "Forts, milecastles, and turrets were built along its length to garrison Roman soldiers.",
+      "It marked the northwestern frontier of the Roman Empire in Britain.",
+      "Built across northern England rather than along the exact Scottish border, this stone barrier is Hadrian's Wall."
+    ],
+    "funFact": "Vindolanda, a Roman fort just south of the wall, preserved hundreds of thin wooden writing tablets with everyday messages."
+  },
+  {
+    "id": "where-med-14",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "medium",
+    "answer": "Great Barrier Reef",
+    "aliases": ["great barrier reef"],
+    "clues": [
+      "Stretching more than 1,400 miles along the coast of Queensland in northeastern Australia.",
+      "It is made up of thousands of individual reefs and hundreds of islands.",
+      "Tiny coral polyps build calcium carbonate skeletons over thousands of years.",
+      "It supports sea turtles, reef sharks, dugongs, and countless colourful fish.",
+      "This vast coral reef system off Australia is the largest living structure on Earth."
+    ],
+    "funFact": "It is so extensive that it can be seen clearly from space."
+  },
+  {
+    "id": "where-med-15",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "medium",
+    "answer": "Lisbon",
+    "aliases": ["lisbon", "lisboa"],
+    "clues": [
+      "Built across seven hills near where the Tagus River meets the Atlantic Ocean.",
+      "A devastating earthquake, tsunami, and fire struck the city in 1755, reshaping its downtown grid.",
+      "Yellow trams clatter up steep cobbled streets and narrow alleys.",
+      "It was a launching point for 15th- and 16th-century voyages of exploration.",
+      "Famous for pastéis de nata and overlooking the Tagus estuary, it is the capital of Portugal."
+    ],
+    "funFact": "Its Vasco da Gama Bridge is one of the longest bridges in Europe, stretching over 17 kilometres."
+  },
+  {
+    "id": "where-med-16",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "medium",
+    "answer": "Golden Gate Bridge",
+    "aliases": ["golden gate bridge", "golden gate"],
+    "clues": [
+      "Opened in 1937, this suspension bridge spans a mile-wide strait connecting San Francisco Bay to the Pacific.",
+      "Strong tidal currents and frequent fog made building its foundations a major engineering challenge.",
+      "It was the longest main-span suspension bridge in the world until 1964.",
+      "It is painted in a signature reddish-orange shade called 'international orange'.",
+      "Linking San Francisco to Marin County in California, this suspension bridge is the Golden Gate Bridge."
+    ],
+    "funFact": "The 'international orange' colour was originally chosen as a temporary primer coat because it stood out clearly in fog and marine mist."
+  },
+  {
+    "id": "where-med-17",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Stamford Bridge",
+    "aliases": ["stamford bridge"],
+    "clues": [
+      "Located in Fulham, southwest London, this ground opened in 1877 for athletics before football arrived.",
+      "A club was formed specifically to use this ground in 1905 after its original owners turned it down.",
+      "It is bordered by the Fulham Broadway district and sits near a railway line.",
+      "It has hosted FA Cup finals in the early 20th century and England international matches.",
+      "Home to Chelsea FC, it shares its name with a famous 1066 battle in Yorkshire."
+    ],
+    "funFact": "Chelsea's original owner Gus Mears bought the ground in 1904 hoping to sell it to Fulham, and created Chelsea when Fulham declined."
+  },
+  {
+    "id": "where-med-18",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "medium",
+    "answer": "Louvre",
+    "aliases": ["the louvre", "louvre", "louvre museum", "musée du louvre"],
+    "clues": [
+      "Located on the right bank of the River Seine in central Paris.",
+      "It began as a medieval fortress built by King Philip II around 1190 and later served as a royal palace.",
+      "Its vast collections span antiquities, sculptures, and European paintings.",
+      "In 1989, a striking glass-and-metal pyramid entrance designed by I. M. Pei opened in its courtyard.",
+      "Home to the Mona Lisa and Venus de Milo, it is the world's most-visited art museum."
+    ],
+    "funFact": "If you spent just 30 seconds looking at each piece on display, it would take months of continuous viewing to see everything."
+  },
+  {
+    "id": "where-med-19",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "medium",
+    "answer": "Amsterdam",
+    "aliases": ["amsterdam"],
+    "clues": [
+      "Founded in the late 12th century as a small fishing village on the Amstel River.",
+      "A network of concentric canals was dug in the 17th-century Dutch Golden Age for trade and transport.",
+      "Narrow gabled canal houses lean slightly forward to help hoist goods into upper attics.",
+      "Bicycles outnumber cars and are a staple of everyday travel along its streets.",
+      "Known for its canal ring and Anne Frank House, it is the capital of the Netherlands."
+    ],
+    "funFact": "The city has more than 1,200 bridges across its canals—even more than Venice."
+  },
+  {
+    "id": "where-med-20",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "medium",
+    "answer": "Sahara Desert",
+    "aliases": ["sahara", "sahara desert"],
+    "clues": [
+      "Stretching across North Africa from the Atlantic Ocean to the Red Sea.",
+      "It covers parts of countries including Algeria, Mali, Niger, Chad, Libya, and Egypt.",
+      "Despite images of endless sand dunes, much of it consists of rocky plateaus, gravel plains, and mountains.",
+      "Temperatures can swing dramatically between scorching daytime heat and chilly desert nights.",
+      "It is the largest hot desert in the world."
+    ],
+    "funFact": "Around 5,000 to 10,000 years ago, shifts in Earth's orbit made this region much wetter and greener, with lakes and grasslands."
+  },
+  {
+    "id": "where-med-21",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "medium",
+    "answer": "Christ the Redeemer",
+    "aliases": ["christ the redeemer"],
+    "clues": [
+      "Standing atop Corcovado mountain overlooking the city and its bays.",
+      "Designed largely by Brazilian engineer Heitor da Silva Costa and French sculptor Paul Landowski.",
+      "Constructed from reinforced concrete clad in millions of small soapstone tiles, it opened in 1931.",
+      "It stands about 30 metres tall (excluding its pedestal) with a 28-metre arm span.",
+      "Overlooking Rio de Janeiro in Brazil, this hilltop statue is one of the New Seven Wonders of the World."
+    ],
+    "funFact": "Because of its exposed hilltop position, lightning strikes the statue several times a year."
+  },
+  {
+    "id": "where-med-22",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "medium",
+    "answer": "Berlin",
+    "aliases": ["berlin"],
+    "clues": [
+      "Situated in northeastern Germany along the Spree and Havel rivers.",
+      "It became the capital of a unified Germany in 1871 and later served as the capital of Weimar and Nazi Germany.",
+      "After World War II, it was divided into East and West sectors and physically split from 1961 to 1989.",
+      "Landmarks include the Brandenburg Gate, Museum Island, and the Reichstag.",
+      "Reunited in 1990 following the fall of its dividing wall, it is the capital of Germany."
+    ],
+    "funFact": "It has more bridges than Venice—around 1,700—crossing its rivers and canals."
+  },
+  {
+    "id": "where-med-23",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "medium",
+    "answer": "Vatican City",
+    "aliases": ["vatican city", "the vatican", "vatican"],
+    "clues": [
+      "Completely surrounded by the city of Rome on the west bank of the Tiber.",
+      "It became an independent sovereign state under the Lateran Treaty of 1929.",
+      "It contains St Peter's Basilica, St Peter's Square, and the Sistine Chapel.",
+      "It has its own postal service, railway station, and Swiss Guard.",
+      "The residence of the Pope, it is the smallest sovereign state in the world by area."
+    ],
+    "funFact": "Its entire area is just under half a square kilometre—small enough to walk around in under an hour."
+  },
+  {
+    "id": "where-med-24",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "medium",
+    "answer": "Hollywood Sign",
+    "aliases": ["hollywood sign"],
+    "clues": [
+      "Erected in 1923 on Mount Lee in the Santa Monica Mountains overlooking Los Angeles.",
+      "It originally read 'HOLLYWOODLAND' to advertise a local housing development.",
+      "By the late 1970s the original metal letters had fallen into disrepair and were replaced.",
+      "Each white capital letter stands roughly 45 feet (about 14 metres) tall.",
+      "A global symbol of the American film industry, this hillside sign overlooks Los Angeles."
+    ],
+    "funFact": "In 1978, rock singer Alice Cooper helped fund one of the new letters in memory of comedian Groucho Marx."
+  },
+  {
+    "id": "where-med-25",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Emirates Stadium",
+    "aliases": ["emirates stadium", "the emirates"],
+    "clues": [
+      "Opened in July 2006 in Islington, north London, just a few hundred yards from Highbury.",
+      "Its curved bowl and translucent roof panels were designed to let natural light onto the pitch.",
+      "A four-sided 'Clock End' scoreboard nods to a famous clock at the club's former stadium.",
+      "It has hosted international football matches for Brazil and England as well as concerts.",
+      "Home to Arsenal FC, it takes its name from an airline sponsor."
+    ],
+    "funFact": "A bridge across a nearby railway line was named after former Arsenal manager Arsène Wenger."
+  },
+  {
+    "id": "where-med-26",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "medium",
+    "answer": "Dublin",
+    "aliases": ["dublin"],
+    "clues": [
+      "Founded originally as a Viking settlement beside the River Liffey on Ireland's east coast.",
+      "Its name derives from Gaelic phrases meaning 'black pool' and 'hurdle ford'.",
+      "Georgian squares, Trinity College, and Phoenix Park are prominent features of the city.",
+      "Literary greats including James Joyce and Oscar Wilde have strong ties to the city.",
+      "Home to the Guinness Storehouse, it is the capital of the Republic of Ireland."
+    ],
+    "funFact": "Phoenix Park is one of the largest enclosed urban parks in Europe, and wild fallow deer roam there."
+  },
+  {
+    "id": "where-med-27",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "medium",
+    "answer": "Dead Sea",
+    "aliases": ["dead sea"],
+    "clues": [
+      "This landlocked salt lake lies in the Jordan Rift Valley bordering Jordan and Israel/the West Bank.",
+      "Its shoreline sits more than 400 metres below sea level—the lowest land elevation on Earth.",
+      "Water flows in from the Jordan River, but there is no outlet, so evaporation concentrates minerals.",
+      "The extreme salinity makes it very easy for bathers to float effortlessly on top of the water.",
+      "Despite its name a 'sea', this hyper-saline lake in the Middle East is the Dead Sea."
+    ],
+    "funFact": "Its salt concentration is roughly ten times higher than typical ocean water."
+  },
+  {
+    "id": "where-med-28",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "medium",
+    "answer": "Pompeii",
+    "aliases": ["pompeii"],
+    "clues": [
+      "Located near the Bay of Naples in southern Italy at the foot of Mount Vesuvius.",
+      "It was a bustling Roman town with forums, baths, villas, and an amphitheatre.",
+      "In AD 79, a massive eruption buried the town under metres of volcanic ash and pumice.",
+      "The volcanic layer sealed out air and moisture, preserving streets, frescoes, and everyday objects.",
+      "Frozen in time by Mount Vesuvius in AD 79, this ancient Roman city is Pompeii."
+    ],
+    "funFact": "Archaeologists poured plaster into hollow cavities left where bodies and organic materials had decayed, revealing shapes of victims."
+  },
+  {
+    "id": "where-med-29",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "medium",
+    "answer": "Madrid",
+    "aliases": ["madrid"],
+    "clues": [
+      "Situated on the Meseta Central plateau in the middle of the Iberian Peninsula.",
+      "It rose to prominence in the 16th century when King Philip II made it the royal court.",
+      "Wide avenues, Retiro Park, and the Prado Museum define its central districts.",
+      "It sits at an elevation of roughly 650 metres above sea level—higher than most other major European capitals.",
+      "This central city is the capital of Spain."
+    ],
+    "funFact": "A bronze statue in Puerta del Sol depicts a bear standing on its hind legs reaching toward a madroño (strawberry tree)."
+  },
+  {
+    "id": "where-med-30",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "medium",
+    "answer": "Panama Canal",
+    "aliases": ["panama canal"],
+    "clues": [
+      "An artificial waterway cut across the narrow isthmus joining North and South America.",
+      "It links the Atlantic Ocean (via the Caribbean Sea) with the Pacific Ocean.",
+      "Early construction by a French company failed due to engineering hurdles and tropical diseases before the U.S. took over in 1904.",
+      "Instead of a sea-level trench, ships are raised and lowered using a system of locks and Gatun Lake.",
+      "Opening in 1914 and later expanded with larger locks, this shipping shortcut runs through Panama."
+    ],
+    "funFact": "Ships moving through the canal are raised about 26 metres (85 feet) above sea level using fresh water from Gatun Lake."
+  },
+  {
+    "id": "where-hard-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Signal Iduna Park",
+    "aliases": ["signal iduna park", "westfalenstadion", "westfalen stadion"],
+    "clues": [
+      "Opened ahead of the 1974 World Cup in western Germany after another local club declined hosting duties.",
+      "It has staged major tournament games including World Cup semi-finals and Euro matches across decades.",
+      "Its commercial sponsor name has been used since 2005, though many fans still use its original name.",
+      "One single-tier end terrace holds around 25,000 standing spectators on domestic matchdays.",
+      "Packed with black-and-yellow fans as the 'Yellow Wall', it is Borussia Dortmund's home ground."
+    ],
+    "funFact": "Because UEFA rules ban standing terraces in Champions League ties, its capacity drops from over 81,000 domestically to around 65,000–66,000 in Europe."
+  },
+  {
+    "id": "where-hard-2",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "hard",
+    "answer": "Ulaanbaatar",
+    "aliases": ["ulaanbaatar", "ulan bator"],
+    "clues": [
+      "Founded in 1639 as a mobile monastic centre that moved dozens of times before settling in the Tuul River valley.",
+      "It lies on a high plateau at around 1,300 metres above sea level, giving it harsh, sub-arctic winters.",
+      "Historically it was known under names such as Urga and later Niislel Khüree.",
+      "Traditional felt gers (yurts) sit alongside Soviet-era blocks and modern glass towers in its ger districts.",
+      "This high-altitude city is the capital of Mongolia."
+    ],
+    "funFact": "It is widely considered the coldest national capital in the world by average annual temperature."
+  },
+  {
+    "id": "where-hard-3",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "hard",
+    "answer": "Mont Saint-Michel",
+    "aliases": ["mont saint michel", "mont saint-michel", "mont-saint-michel"],
+    "clues": [
+      "This rocky tidal island sits in a bay near the border between Normandy and Brittany in northwestern France.",
+      "A monastic abbey was founded on the rock in the 8th century according to legend involving Archangel Michael.",
+      "Its medieval fortifications withstood repeated English attacks during the Hundred Years' War.",
+      "A causeway and bridge now connect it to the mainland, while tidal mudflats surround it at low water.",
+      "Crowned by a Gothic abbey spire and surrounded by dramatic tides, this tidal island is in France."
+    ],
+    "funFact": "The bay experiences some of the largest tidal ranges in continental Europe, with the tide rushing in swiftly across the sands."
+  },
+  {
+    "id": "where-hard-4",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "hard",
+    "answer": "Lake Baikal",
+    "aliases": ["lake baikal", "baikal"],
+    "clues": [
+      "Nestled in a deep rift valley in southern Siberia, Russia, north of the Mongolian border.",
+      "It is more than 1,600 metres deep—deeper than any other lake on Earth.",
+      "Though only around 636 kilometres long, it holds roughly a fifth of the world's unfrozen surface fresh water.",
+      "Thick ice covers it for several months each winter, sometimes cracking with loud booming sounds.",
+      "Home to the freshwater Baikal seal (nerpa), this ancient rift lake is in Siberia."
+    ],
+    "funFact": "At around 25–30 million years old, it is the oldest lake on Earth."
+  },
+  {
+    "id": "where-hard-5",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "hard",
+    "answer": "Cappadocia",
+    "aliases": ["cappadocia"],
+    "clues": [
+      "A historic region in central Anatolia (modern-day Turkey) shaped by ancient volcanic eruptions and erosion.",
+      "Soft volcanic tuff was carved out over centuries into cave dwellings, churches, and underground cities.",
+      "Early Christian communities used rock-cut chapels and multi-level underground refuges like Derinkuyu.",
+      "Fairy chimneys—tall conical rock pillars with capstones—stand across its valleys.",
+      "Famous for hot-air balloons drifting over rock-cut valleys and cave hotels, this region is in Turkey."
+    ],
+    "funFact": "Some underground cities in this region descended multiple levels deep and included ventilation shafts, stables, and stone rolling doors."
+  },
+  {
+    "id": "where-hard-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Celtic Park",
+    "aliases": ["celtic park", "parkhead"],
+    "clues": [
+      "Located in the Parkhead area of Glasgow's East End, the club moved here in 1892 after leaving its original ground.",
+      "It has hosted Scotland internationals, Scottish Cup semi-finals, and major European ties.",
+      "Its modernised stands were rebuilt in stages during the 1990s.",
+      "Supporters often refer to it by the name of its local district.",
+      "Nicknamed 'Paradise' by fans, it is the home stadium of Celtic FC."
+    ],
+    "funFact": "The club's very first match in 1888 was played at an earlier ground in Glasgow's East End against Rangers."
+  },
+  {
+    "id": "where-hard-7",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "hard",
+    "answer": "La Paz",
+    "aliases": ["la paz", "chuquiago marka"],
+    "clues": [
+      "Founded by Spanish colonisers in 1548 in a steep canyon bowl formed by the Choqueyapu River.",
+      "It sits high on the Altiplano plateau in western South America, with snow-capped Mount Illimani visible nearby.",
+      "Because steep hills made road traffic slow, the city built an extensive network of urban cable cars (Mi Teleférico).",
+      "While Sucre is the constitutional capital, this city serves as the seat of government and executive branch.",
+      "Perched high in the Andes, it is the de facto seat of government of Bolivia."
+    ],
+    "funFact": "Its cable car network is the largest urban aerial cable-car system in the world, used daily for commuting."
+  },
+  {
+    "id": "where-hard-8",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "hard",
+    "answer": "Giant's Causeway",
+    "aliases": ["giants causeway", "giant's causeway"],
+    "clues": [
+      "Situated on the north coast of County Antrim in Northern Ireland.",
+      "Around 50–60 million years ago, cooling lava flows contracted and cracked into tens of thousands of interlocking columns.",
+      "Most of the columns have hexagonal cross-sections, though some have four, five, seven, or eight sides.",
+      "Irish folklore explains the stepping-stone columns as a path built by giant Finn McCool to reach Scotland.",
+      "This formation of interlocking basalt columns sits on Northern Ireland's northern coast."
+    ],
+    "funFact": "The tops of many columns form flat stepping stones that sit just above or below sea level along the headland."
+  },
+  {
+    "id": "where-hard-9",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "hard",
+    "answer": "Atacama Desert",
+    "aliases": ["atacama", "atacama desert"],
+    "clues": [
+      "Stretches along a narrow coastal strip west of the Andes Mountains in northern Chile.",
+      "A combination of the cold Humboldt Current and the rain shadow of the Andes blocks almost all moisture.",
+      "Some weather stations there have recorded virtually no measurable rainfall for decades at a time.",
+      "High altitude, dry air, and minimal light pollution make its skies prized for astronomy.",
+      "Widely regarded as the driest non-polar desert on Earth, it lies in Chile."
+    ],
+    "funFact": "Parts of its landscape look so barren and Martian that NASA has tested planetary rovers there."
+  },
+  {
+    "id": "where-hard-10",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "hard",
+    "answer": "Rapa Nui",
+    "aliases": ["rapa nui", "easter island"],
+    "clues": [
+      "One of the most remote inhabited islands in the world, located in the southeastern Pacific Ocean.",
+      "Polynesian navigators settled it centuries ago and developed a distinct culture and script called rongorongo.",
+      "Hundreds of monumental stone statues were carved primarily from volcanic tuff at Rano Raraku.",
+      "European navigators arrived on Easter Sunday in 1722, giving the island its best-known English name.",
+      "Famous for its monolithic moai statues, this territory of Chile is also known as Easter Island."
+    ],
+    "funFact": "Most moai were carved to face inland toward the island's villages rather than out toward the ocean."
+  },
+  {
+    "id": "where-hard-11",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Allianz Arena",
+    "aliases": ["allianz arena"],
+    "clues": [
+      "Opened in 2005 in the Fröttmaning district north of central Munich, Germany.",
+      "It hosted matches at the 2006 World Cup, Euro 2020, Euro 2024, and Champions League finals.",
+      "Its exterior is clad in nearly 3,000 inflated ETFE plastic panels that can glow in different colours.",
+      "It was originally built as a shared stadium for two Munich rivals before one club remained there full-time.",
+      "Home to Bayern Munich, its glowing outer shell is a familiar sight in northern Munich."
+    ],
+    "funFact": "Because the outer panels are lightweight and flexible, they required less structural steel support than heavy glass panels would have."
+  },
+  {
+    "id": "where-hard-12",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "hard",
+    "answer": "Tallinn",
+    "aliases": ["tallinn"],
+    "clues": [
+      "Situated on the southern coast of the Gulf of Finland in the Baltic region.",
+      "Its walled medieval Old Town kept cobbled lanes, merchant guild halls, and watchtowers largely intact.",
+      "It became a major Hanseatic League trading port during the Middle Ages.",
+      "After regaining independence in 1991, it became a pioneer in e-government and digital public services.",
+      "This Baltic port city is the capital of Estonia."
+    ],
+    "funFact": "It was one of the first cities in the world to offer free public transit for registered residents."
+  },
+  {
+    "id": "where-hard-13",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "hard",
+    "answer": "White Cliffs of Dover",
+    "aliases": ["white cliffs of dover", "cliffs of dover", "dover cliffs"],
+    "clues": [
+      "Forming part of the North Downs coastline in Kent, southeastern England.",
+      "They are composed of soft white chalk rich in microscopic shells of ancient marine organisms.",
+      "Thin dark bands of flint run horizontally through the chalk face.",
+      "For centuries they have been a visual landmark for ships crossing the Strait of Dover toward France.",
+      "Rising above Dover's port in Kent, these chalk cliffs have long symbolised home to cross-Channel travellers."
+    ],
+    "funFact": "The chalk was deposited during the Late Cretaceous period when a warm shallow sea covered much of northern Europe."
+  },
+  {
+    "id": "where-hard-14",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "hard",
+    "answer": "Salar de Uyuni",
+    "aliases": ["salar de uyuni", "uyuni"],
+    "clues": [
+      "Located on the Altiplano in southwestern Bolivia at an elevation of roughly 3,656 metres.",
+      "It formed from prehistoric lakes that evaporated, leaving behind a thick crust of salt.",
+      "During the dry season, its surface forms striking polygonal salt patterns.",
+      "During the wet season, a thin layer of water turns it into a giant mirror reflecting the sky.",
+      "This vast Bolivian salt flat is the largest salt flat in the world."
+    ],
+    "funFact": "Because the surface is so flat and uniform, satellites sometimes use it to calibrate altimeters."
+  },
+  {
+    "id": "where-hard-15",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "hard",
+    "answer": "Hagia Sophia",
+    "aliases": ["hagia sophia", "aya sofya"],
+    "clues": [
+      "Originally completed in AD 537 under Emperor Justinian I in what was then Constantinople.",
+      "Architects Anthemius of Tralles and Isidore of Miletus solved the challenge of placing a wide dome over a square base using pendentives.",
+      "It served for centuries as the patriarchal cathedral of Constantinople before becoming an imperial mosque after 1453.",
+      "Minarets were added during the Ottoman era alongside large round calligraphic medallions inside.",
+      "Standing in Istanbul's Sultanahmet district, its vast dome has shaped architecture for nearly 1,500 years."
+    ],
+    "funFact": "An early version of its dome collapsed after an earthquake in 558 and was rebuilt slightly higher to reduce outward thrust."
+  },
+  {
+    "id": "where-hard-16",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "St James' Park",
+    "aliases": ["st james park", "st james' park", "st. james' park"],
+    "clues": [
+      "Situated on a hill just north of Newcastle city centre, football has been played on or near this site since the 1880s.",
+      "Its Leazes Terrace and Milburn Stand tower sharply above the surrounding streets.",
+      "It hosted football matches at the 2012 Olympics and Rugby World Cup games in 2015.",
+      "Unlike many modern grounds, it has a single large stand towering on one side.",
+      "Home to Newcastle United, it sits in northeast England."
+    ],
+    "funFact": "Its name uses 'James' in the singular rather than 'James's' in official club usage, though spelling variations appear widely."
+  },
+  {
+    "id": "where-hard-17",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "hard",
+    "answer": "Lima",
+    "aliases": ["lima"],
+    "clues": [
+      "Founded in 1535 by Francisco Pizarro in the valleys of the Rímac, Chillón, and Lurín rivers near the Pacific coast.",
+      "It served as the capital of the Viceroyalty of Peru during much of Spanish colonial rule.",
+      "Coastal fog known as garúa often blankets the city in winter, yet rainfall is minimal.",
+      "Cliffside parks in districts like Miraflores overlook crashing Pacific waves.",
+      "Famous for ceviche and historic plazas, it is the capital city of Peru."
+    ],
+    "funFact": "Despite being a coastal city, it receives very little rain each year because the cold Peru Current cools the air above the ocean."
+  },
+  {
+    "id": "where-hard-18",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "hard",
+    "answer": "Matterhorn",
+    "aliases": ["matterhorn", "cervino"],
+    "clues": [
+      "This steep, pyramid-like peak straddles the border between Switzerland and Italy in the Pennine Alps.",
+      "Glacial erosion carved its four sharp faces, giving it a distinctive four-sided horn shape.",
+      "The village of Zermatt sits at its Swiss base, where petrol cars are restricted.",
+      "Its first ascent in 1865 ended in tragedy when four of the seven climbers fell on the descent.",
+      "Rising to 4,478 metres above Zermatt, this Alpine peak once inspired a famous chocolate bar silhouette."
+    ],
+    "funFact": "It is one of the deadliest peaks in the Alps for climbers, partly due to rockfall and rapid weather shifts."
+  },
+  {
+    "id": "where-hard-19",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "hard",
+    "answer": "Galápagos Islands",
+    "aliases": ["galapagos", "galápagos", "galapagos islands", "galápagos islands"],
+    "clues": [
+      "An archipelago of volcanic islands straddling the equator roughly 1,000 kilometres off the coast of Ecuador.",
+      "Because the islands are isolated in the Pacific, many species evolved nowhere else on Earth.",
+      "Giant tortoises, marine iguanas, and blue-footed boobies are among its famous residents.",
+      "Observations of mockingbirds and finches here helped inspire Charles Darwin's theory of natural selection.",
+      "This Pacific archipelago belonging to Ecuador is famous for its endemic wildlife."
+    ],
+    "funFact": "The name 'galápagos' comes from an old Spanish word for saddle, inspired by the shape of some giant tortoise shells."
+  },
+  {
+    "id": "where-hard-20",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "hard",
+    "answer": "Alhambra",
+    "aliases": ["alhambra", "the alhambra"],
+    "clues": [
+      "Perched on a rocky terrace (Sabika hill) overlooking the city of Granada in southern Spain.",
+      "Its name comes from Arabic words meaning 'The Red One', likely referring to sun-baked clay or brick walls.",
+      "It served as a fortress and royal residence for the Nasrid sultans, the last Muslim dynasty in Spain.",
+      "Intricate stucco carving, geometric tilework, and tranquil water courtyards fill its palaces.",
+      "Overlooking Granada with the Sierra Nevada behind it, this palace-fortress is in Spain."
+    ],
+    "funFact": "Water channels and fountains inside the Nasrid palaces were engineered to cool the air naturally in hot Andalusian summers."
+  },
+  {
+    "id": "where-hard-21",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "De Kuip",
+    "aliases": ["de kuip", "stadion feijenoord", "feijenoord stadium"],
+    "clues": [
+      "Located in Rotterdam, Netherlands, this stadium opened in 1937 using a steel-and-glass cantilever design.",
+      "It has hosted more European cup finals than any other Dutch stadium, plus Euro 2000 matches.",
+      "Its pitch is surrounded by steep stands with no running track.",
+      "Its everyday name means 'The Tub' in Dutch because of its bowl shape.",
+      "Home to Feyenoord, it sits in Rotterdam."
+    ],
+    "funFact": "During World War II, German forces removed copper from the stadium's roof for war production, and it was later restored."
+  },
+  {
+    "id": "where-hard-22",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "hard",
+    "answer": "Prague",
+    "aliases": ["prague"],
+    "clues": [
+      "Straddling the Vltava River in Bohemia, it has long been known as the 'City of a Hundred Spires'.",
+      "A medieval stone bridge lined with statues links its Old Town with the castle hillside.",
+      "It was the seat of Holy Roman Emperors such as Charles IV and kings of Bohemia.",
+      "Its medieval astronomical clock has chimed on the Old Town Hall since the 15th century.",
+      "Crossed by the Charles Bridge over the Vltava, it is the capital of the Czech Republic."
+    ],
+    "funFact": "It escaped the heavy bombing damage suffered by many other central European cities during World War II."
+  },
+  {
+    "id": "where-hard-23",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "hard",
+    "answer": "Neuschwanstein Castle",
+    "aliases": ["neuschwanstein", "neuschwanstein castle"],
+    "clues": [
+      "Built on a rugged hill above a gorge in Bavaria, southern Germany, starting in 1869.",
+      "Commissioned by King Ludwig II of Bavaria as a romantic retreat inspired by medieval knights and Richard Wagner's operas.",
+      "It mixes Romanesque towers and turrets with theatrical interior rooms.",
+      "Construction was still incomplete when Ludwig II died mysteriously in 1886.",
+      "This fairy-tale castle in Bavaria helped inspire Disney's Sleeping Beauty castle."
+    ],
+    "funFact": "It was one of the earliest buildings to incorporate modern features like central heating, running water, and electric bells."
+  },
+  {
+    "id": "where-hard-24",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "hard",
+    "answer": "Uluru",
+    "aliases": ["uluru", "ayers rock"],
+    "clues": [
+      "A massive sandstone monolith rising in the southern part of Australia's Northern Territory.",
+      "It stands more than 340 metres above the surrounding desert plain, though most of the rock lies underground.",
+      "Iron minerals in the sandstone make it glow deep red and orange at sunrise and sunset.",
+      "It holds deep spiritual and cultural significance for the Pitjantjatjara Anangu traditional owners.",
+      "Also known as Ayers Rock, this sacred sandstone landmark sits in central Australia."
+    ],
+    "funFact": "Climbing the rock was permanently closed in October 2019 out of respect for Anangu traditional law and culture."
+  },
+  {
+    "id": "where-hard-25",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "hard",
+    "answer": "Borobudur",
+    "aliases": ["borobudur"],
+    "clues": [
+      "Built in the 9th century during the Sailendra dynasty in central Java, Indonesia.",
+      "It consists of six square platforms topped by three circular terraces and a central stupa.",
+      "Thousands of relief panels carved along its walls depict Buddhist teachings and stories.",
+      "Bell-shaped perforated stupas on the upper terraces contain seated Buddha statues.",
+      "Surrounded by volcanic hills in Java, it is the world's largest Buddhist temple."
+    ],
+    "funFact": "It lay hidden beneath volcanic ash and jungle growth for centuries before major restoration work began in the 19th and 20th centuries."
+  },
+  {
+    "id": "where-hard-26",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Mestalla",
+    "aliases": ["mestalla", "estadio de mestalla"],
+    "clues": [
+      "Opened in May 1923 in eastern Spain's third-largest city, this ground has hosted Copa del Rey finals and Olympic matches.",
+      "Its steep stands rise sharply from the pitch, creating a noisy atmosphere on matchdays.",
+      "Severe flooding in the city in 1957 damaged the stadium and led to renovations.",
+      "A new stadium project elsewhere in the city has been discussed for years while matches continue here.",
+      "Home to Valencia CF, it sits in Valencia, Spain."
+    ],
+    "funFact": "During the 1957 Turia river flood, water reached several feet up into the stadium stands."
+  },
+  {
+    "id": "where-hard-27",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Countries & Cities",
+    "difficulty": "hard",
+    "answer": "Buenos Aires",
+    "aliases": ["buenos aires"],
+    "clues": [
+      "Located on the southern shore of the Río de la Plata estuary in eastern South America.",
+      "First settled in the 16th century, it grew rapidly with European immigration in the late 19th and early 20th centuries.",
+      "Wide avenues, leafy plazas, and colourful neighbourhoods like La Boca and Palermo define its layout.",
+      "It is closely linked with the birth and evolution of the tango.",
+      "This bustling port city is the capital of Argentina."
+    ],
+    "funFact": "Avenida 9 de Julio in this city is often cited as one of the widest urban avenues in the world, stretching across more than a dozen lanes."
+  },
+  {
+    "id": "where-hard-28",
+    "topic": "Geography & Landmarks",
+    "subtopic": "UK & Europe",
+    "difficulty": "hard",
+    "answer": "Skellig Michael",
+    "aliases": ["skellig michael", "great skellig"],
+    "clues": [
+      "A steep, craggy island rising out of the Atlantic about 12 kilometres off the Iveragh Peninsula in County Kerry.",
+      "Early Christian monks built beehive-shaped stone huts (clocháns) on a ledge high above the waves around the 6th to 8th centuries.",
+      "Reaching the monastery requires climbing hundreds of steep, uneven stone steps.",
+      "Puffins, gannets, and Manx shearwaters nest along its cliffs during spring and summer.",
+      "Featured in Star Wars sequel films as Luke Skywalker's secluded hideout, this island lies off southwest Ireland."
+    ],
+    "funFact": "Monks lived there in harsh Atlantic weather for centuries before eventually moving to the mainland around the 12th or 13th century."
+  },
+  {
+    "id": "where-hard-29",
+    "topic": "Geography & Landmarks",
+    "subtopic": "Natural Wonders",
+    "difficulty": "hard",
+    "answer": "Mount Kilimanjaro",
+    "aliases": ["mount kilimanjaro", "kilimanjaro", "mt kilimanjaro"],
+    "clues": [
+      "Located in northeastern Tanzania near the Kenyan border, not far from the equator.",
+      "It is a dormant volcano made up of three main volcanic cones: Kibo, Mawenzi, and Shira.",
+      "Trekkers climbing it pass through distinct climate zones—from farmland and rainforest to alpine desert and summit ice.",
+      "Unlike many high mountains, it is a freestanding volcanic massif rather than part of a continuous mountain range.",
+      "At 5,895 metres, it is the highest mountain in Africa."
+    ],
+    "funFact": "Its summit glaciers have shrunk dramatically over the past century due to climate change."
+  },
+  {
+    "id": "where-hard-30",
+    "topic": "Geography & Landmarks",
+    "subtopic": "World Landmarks",
+    "difficulty": "hard",
+    "answer": "Terracotta Army",
+    "aliases": ["terracotta army", "terracotta warriors"],
+    "clues": [
+      "Buried in pits near Xi'an in Shaanxi province, northwestern China, dating to the 3rd century BC.",
+      "Created for the tomb complex of Qin Shi Huang, the first emperor of a unified China.",
+      "Thousands of life-sized clay soldiers, horses, and chariots were arranged in battle formation.",
+      "Each soldier was crafted with distinct facial features, hairstyles, and armour details.",
+      "Discovered by local farmers digging a well in 1974, this underground army stands near Xi'an, China."
+    ],
+    "funFact": "Many of the figures were originally painted in bright colours, though exposure to air after excavation caused much of the pigment to flake off."
+  },
+  {
+    "id": "where-hist-easy-1",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "easy",
+    "answer": "Hastings",
+    "aliases": ["hastings", "battle", "battle of hastings"],
+    "clues": [
+      "Located near the Sussex coast in southern England, this area saw a major landing of Norman ships in autumn 1066.",
+      "King Harold Godwinson marched his exhausted army south to meet the invading force on a ridge here.",
+      "The fighting lasted all day on 14 October 1066, with shield walls clashing against cavalry charges.",
+      "William the Conqueror later founded Battle Abbey on the exact ridge where his rival fell.",
+      "This East Sussex town gives its name to the 1066 battle that changed English history forever."
+    ],
+    "funFact": "The actual battle took place about six miles inland from the coast, where the town of Battle grew up around William's abbey."
+  },
+  {
+    "id": "where-hist-easy-2",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "easy",
+    "answer": "Colosseum",
+    "aliases": ["colosseum", "coliseum", "flavian amphitheatre"],
+    "clues": [
+      "Commissioned by Emperor Vespasian in AD 72 and completed under Titus in AD 80, it was funded partly from spoils of war.",
+      "Built of travertine limestone, volcanic tuff, and brick-faced concrete, it could hold tens of thousands of spectators.",
+      "An underground network of tunnels and lifts called the hypogeum sat beneath the wooden arena floor.",
+      "Crowds gathered here in the heart of Rome to watch gladiatorial contests and staged animal hunts.",
+      "This massive elliptical stone amphitheatre is the most famous surviving monument of ancient Rome."
+    ],
+    "funFact": "Sailors from the Roman navy operated a giant retractable canvas awning to shade spectators from the sun."
+  },
+  {
+    "id": "where-hist-easy-3",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "easy",
+    "answer": "Pyramids of Giza",
+    "aliases": ["pyramids of giza", "giza", "great pyramid", "giza pyramids"],
+    "clues": [
+      "Built during Egypt's Old Kingdom around 4,500 years ago on a limestone plateau near the Nile.",
+      "The three main structures served as monumental royal tombs for Pharaohs Khufu, Khafre, and Menkaure.",
+      "Workers quarried and hauled millions of heavy stone blocks using ramps, sledges, and levers.",
+      "The largest of the three stood as the tallest human-made structure on Earth for over 3,800 years.",
+      "Watched over by the Great Sphinx just outside Cairo, these ancient tombs are the only surviving Wonder of the Ancient World."
+    ],
+    "funFact": "The Great Pyramid was originally encased in polished white limestone that gleamed brightly in the Egyptian sun."
+  },
+  {
+    "id": "where-hist-easy-4",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "easy",
+    "answer": "Tower of London",
+    "aliases": ["tower of london", "the tower of london"],
+    "clues": [
+      "Founded by William the Conqueror in the late 11th century on the north bank of the River Thames.",
+      "Over the centuries it has served as a royal palace, fortress, armoury, royal mint, and even a menagerie.",
+      "Famous Tudor prisoners held within its walls included Anne Boleyn, Lady Jane Grey, and young Elizabeth I.",
+      "Yeoman Warders known as Beefeaters guard the fortress and live inside its grounds.",
+      "This historic London castle is famous for housing the British Crown Jewels."
+    ],
+    "funFact": "A superstition says that if the resident ravens ever leave the fortress, both the Crown and the kingdom will fall."
+  },
+  {
+    "id": "where-hist-easy-5",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "easy",
+    "answer": "Pompeii",
+    "aliases": ["pompeii"],
+    "clues": [
+      "Located near the Bay of Naples in southern Italy, this prosperous Roman town had busy bakeries, baths, and villas.",
+      "In AD 79, residents ignored warning tremors before a nearby volcano erupted violently.",
+      "Metres of volcanic ash and pumice buried the town within hours, sealing out air and moisture.",
+      "When rediscovered centuries later, archaeologists found remarkably preserved frescoes, street ruts, and everyday objects.",
+      "Destroyed by Mount Vesuvius in AD 79, this frozen Roman city is one of the world's most famous archaeological sites."
+    ],
+    "funFact": "Archaeologists created detailed plaster casts by pouring liquid plaster into hollow cavities left in the hardened ash."
+  },
+  {
+    "id": "where-hist-easy-6",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "Dunkirk",
+    "aliases": ["dunkirk", "dunkerque"],
+    "clues": [
+      "Located on the northern coast of France along the English Channel, near the Belgian border.",
+      "In late May and early June 1940, hundreds of thousands of Allied troops became trapped on its beaches.",
+      "Because large naval destroyers could not reach the shallow sands, hundreds of civilian fishing boats and pleasure craft joined the rescue.",
+      "Code-named Operation Dynamo, the rescue saved more than 338,000 British and Allied soldiers.",
+      "This French port town gave its name to the famous 1940 evacuation and the 'Dunkirk spirit'."
+    ],
+    "funFact": "Some of the 'Little Ships' that crossed the Channel in 1940 still make commemorative crossings to France today."
+  },
+  {
+    "id": "where-hist-easy-7",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "easy",
+    "answer": "Great Wall of China",
+    "aliases": ["great wall", "great wall of china"],
+    "clues": [
+      "Built and rebuilt across northern China over more than two millennia to defend against nomadic raids.",
+      "Early sections were made from rammed earth and wood before later dynasties used brick and cut stone.",
+      "The best-known surviving sections date largely from the Ming dynasty.",
+      "Watchtowers and beacon stations spaced along its ridges allowed soldiers to send smoke and fire signals.",
+      "Winding thousands of miles across mountains and deserts in northern China, it is the longest human-made structure ever built."
+    ],
+    "funFact": "Sticky rice mortar was actually mixed into the lime mortar used to bind bricks in several Ming-era sections."
+  },
+  {
+    "id": "where-hist-easy-8",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "Berlin Wall",
+    "aliases": ["berlin wall", "the berlin wall"],
+    "clues": [
+      "Construction began overnight in August 1961 to stop citizens fleeing from East Germany into West Berlin.",
+      "It surrounded West Berlin completely, turning it into an enclave inside communist East Germany.",
+      "Watchtowers, floodlights, and a guarded strip known as the 'death strip' ran along its length.",
+      "U.S. President Ronald Reagan famously stood near the Brandenburg Gate in 1987 and called for it to be torn down.",
+      "Its dramatic fall in November 1989 became the defining symbol of the end of the Cold War in Europe."
+    ],
+    "funFact": "Parts of the wall still stand today as the East Side Gallery, covered in murals painted by artists from around the world."
+  },
+  {
+    "id": "where-hist-easy-9",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "easy",
+    "answer": "Stonehenge",
+    "aliases": ["stonehenge"],
+    "clues": [
+      "Built in stages between roughly 3000 BC and 1500 BC on Salisbury Plain in Wiltshire.",
+      "Smaller bluestones were transported over 140 miles from the Preseli Hills in southwest Wales.",
+      "Massive upright sarsen stones were shaped with mortise-and-tenon joints to lock horizontal lintels in place.",
+      "Its main axis aligns with the sunrise on the summer solstice and sunset on the winter solstice.",
+      "This prehistoric ring of standing stones in southern England is Britain's most famous Neolithic monument."
+    ],
+    "funFact": "Archaeological evidence shows huge feasting gatherings took place nearby at Durrington Walls during winter."
+  },
+  {
+    "id": "where-hist-easy-10",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "Bletchley Park",
+    "aliases": ["bletchley park", "station x"],
+    "clues": [
+      "Located in Buckinghamshire roughly halfway between Oxford and Cambridge, chosen for its rail and telegraph links.",
+      "Known secretly during World War II as 'Station X', it housed thousands of staff working under strict secrecy.",
+      "Mathematicians, linguists, and crossword enthusiasts worked around the clock in wooden huts.",
+      "Alan Turing and Gordon Welchman helped design electromechanical 'bombe' machines here.",
+      "This Victorian mansion and estate was Britain's top-secret World War II codebreaking centre that cracked German Enigma messages."
+    ],
+    "funFact": "To recruit codebreakers quietly, the Daily Telegraph ran a timed crossword competition—anyone who finished in under 12 minutes was invited for an interview."
+  },
+  {
+    "id": "where-hist-med-1",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "Stamford Bridge",
+    "aliases": ["stamford bridge", "battle of stamford bridge"],
+    "clues": [
+      "Located on the River Derwent in the East Riding of Yorkshire, east of York.",
+      "In September 1066, an invading Scandinavian army was caught off guard here without its armour on a warm autumn day.",
+      "According to legend, a giant Norse axe-man held up the English advance on the narrow wooden crossing.",
+      "King Harold Godwinson's forces killed both Norwegian king Harald Hardrada and Harold's own exiled brother Tostig.",
+      "Often regarded as marking the end of the Viking Age in England, this 1066 battle happened just weeks before Hastings."
+    ],
+    "funFact": "Because the Norse army had left their mail shirts back at their ships at Riccall, they fought at a severe disadvantage."
+  },
+  {
+    "id": "where-hist-med-2",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "medium",
+    "answer": "Hadrian's Wall",
+    "aliases": ["hadrians wall", "hadrian's wall"],
+    "clues": [
+      "Construction began around AD 122 following a visit to Britain by a Roman emperor.",
+      "Stretching roughly 73 miles from Wallsend on the River Tyne to Bowness-on-Solway.",
+      "Garrisoned by auxiliary troops from across the Roman Empire, with milecastles spaced every Roman mile.",
+      "Forts such as Housesteads and Vindolanda sat along or just behind its defensive line.",
+      "This stone frontier barrier marked the northern limit of Roman Britannia across northern England."
+    ],
+    "funFact": "Contrary to popular belief, it does not follow the modern border between England and Scotland—it lies entirely inside England."
+  },
+  {
+    "id": "where-hist-med-3",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "medium",
+    "answer": "Waterloo",
+    "aliases": ["waterloo", "battle of waterloo"],
+    "clues": [
+      "Located south of Brussels in modern-day Belgium, which was then part of the United Kingdom of the Netherlands.",
+      "Heavy overnight rain on 17 June 1815 turned the fields muddy and delayed the start of battle the next morning.",
+      "Allied forces led by the Duke of Wellington held a ridge while Marshal Ney launched repeated French cavalry charges.",
+      "The arrival of Gebhard von Blücher's Prussian army on the eastern flank broke the French lines.",
+      "This June 1815 battle marked the final defeat of Napoleon Bonaparte."
+    ],
+    "funFact": "After the battle, thousands of human teeth were pulled from fallen soldiers to make dentures, known for decades as 'Waterloo teeth'."
+  },
+  {
+    "id": "where-hist-med-4",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "Machu Picchu",
+    "aliases": ["machu picchu"],
+    "clues": [
+      "Constructed around 1450 during the reign of Inca emperor Pachacuti high in the Peruvian Andes.",
+      "Built using polished dry-stone walls where blocks were cut so tightly that not even a knife blade fits between them.",
+      "Stepped agricultural terraces stabilised the steep mountain slopes and grew crops like maize and potatoes.",
+      "Abandoned around the time of the Spanish conquest, it escaped destruction because conquistadors never found it.",
+      "Perched on a dramatic mountain ridge above the Urubamba Valley in Peru, it is the world's most famous Inca citadel."
+    ],
+    "funFact": "More than half of the engineering effort on the site went underground into deep drainage and foundation systems to stop the city sliding down the mountain."
+  },
+  {
+    "id": "where-hist-med-5",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "medium",
+    "answer": "Acropolis of Athens",
+    "aliases": ["acropolis", "acropolis of athens", "parthenon"],
+    "clues": [
+      "A flat-topped limestone rock rising sharply above the surrounding Greek plain, fortified since the Mycenaean era.",
+      "Rebuilt extensively in the 5th century BC under statesman Pericles during Athens's Golden Age.",
+      "Buildings on the hilltop include the Erechtheion with its porch of sculpted maidens and the Temple of Athena Nike.",
+      "Its centrepiece temple housed a giant gold-and-ivory statue of the goddess Athena sculpted by Phidias.",
+      "Crowned by the Doric columns of the Parthenon, this ancient citadel overlooks Athens."
+    ],
+    "funFact": "In 1687, Venetian bombardment ignited gunpowder stored inside the Parthenon by Ottoman forces, blowing out much of its roof and central walls."
+  },
+  {
+    "id": "where-hist-med-6",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "medium",
+    "answer": "Churchill War Rooms",
+    "aliases": ["churchill war rooms", "cabinet war rooms"],
+    "clues": [
+      "Located beneath Treasury buildings in Whitehall, central London, reinforced with a thick concrete slab against Blitz bombs.",
+      "Became operational in August 1939, just days before Britain declared war on Nazi Germany.",
+      "Included a Map Room staffed 24 hours a day to track Allied convoys and front lines.",
+      "Contained a disguised 'transatlantic telephone room' where calls to President Roosevelt were scrambled.",
+      "This underground bunker complex in Westminster served as the wartime command centre for Winston Churchill and his Cabinet."
+    ],
+    "funFact": "When the war ended in 1945, staff simply turned off the lights and locked the doors, leaving maps and pins exactly where they were."
+  },
+  {
+    "id": "where-hist-med-7",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "Bosworth Field",
+    "aliases": ["bosworth", "bosworth field", "battle of bosworth"],
+    "clues": [
+      "Located in Leicestershire in the English Midlands, fought on 22 August 1485.",
+      "Henry Tudor landed in Wales with French mercenaries and marched into England to challenge the reigning Yorkist king.",
+      "Lord Thomas Stanley and Sir William Stanley held back their troops until a decisive moment in the fighting.",
+      "King Richard III led a desperate cavalry charge directly toward Henry Tudor before being unhorsed and killed.",
+      "This 1485 battle effectively ended the Wars of the Roses and began the Tudor dynasty."
+    ],
+    "funFact": "Richard III was the last English king to die in battle; his skeleton was famously found beneath a Leicester car park in 2012."
+  },
+  {
+    "id": "where-hist-med-8",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "medium",
+    "answer": "Omaha Beach",
+    "aliases": ["omaha beach", "omaha", "normandy beaches"],
+    "clues": [
+      "A five-mile stretch of coastline in Normandy, northern France, backed by steep bluffs and concrete bunkers.",
+      "Assigned to American infantry divisions during the Allied invasion of German-occupied France on 6 June 1944.",
+      "Rough seas swamped most of the amphibious Duplex-Drive tanks before they could reach the shore.",
+      "Under heavy machine-gun and artillery fire, troops had to cross open sand and scale defended draws.",
+      "Code-named one of the five D-Day landing sectors, it saw the fiercest fighting and heaviest casualties on 6 June 1944."
+    ],
+    "funFact": "Over 150,000 Allied troops landed across all five Normandy beaches on D-Day alone."
+  },
+  {
+    "id": "where-hist-med-9",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "medium",
+    "answer": "Petra",
+    "aliases": ["petra"],
+    "clues": [
+      "Located in a rugged desert valley in southern Jordan, settled by the Nabataeans several centuries BC.",
+      "Prospered by controlling caravan trade routes carrying frankincense, myrrh, and spices.",
+      "Engineers carved elaborate rock-cut cisterns and channels to capture rare flash-flood rainwater.",
+      "Visitors approach the heart of the city through a narrow, towering sandstone canyon called the Siq.",
+      "Famous for its rose-red rock-cut facade known as 'The Treasury', this ancient city is carved into Jordan's cliffs."
+    ],
+    "funFact": "Only around 15% of the ancient city has been uncovered—most of it still lies buried beneath desert sand."
+  },
+  {
+    "id": "where-hist-med-10",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "Palace of Versailles",
+    "aliases": ["versailles", "palace of versailles"],
+    "clues": [
+      "Began as a modest brick-and-stone hunting lodge built by King Louis XIII southwest of Paris.",
+      "Expanded lavishly by King Louis XIV, who moved the French royal court and government here in 1682.",
+      "Its vast geometric gardens were designed by André Le Nôtre with hundreds of fountains and canals.",
+      "Its Hall of Mirrors features 357 mirrors reflecting arched windows overlooking the gardens.",
+      "Stormed by crowds during the French Revolution and later the site of the 1919 peace treaty, this grand palace sits near Paris."
+    ],
+    "funFact": "The Treaty of Versailles, which officially ended World War I between Germany and the Allied Powers, was signed in its Hall of Mirrors in 1919."
+  },
+  {
+    "id": "where-hist-hard-1",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Bannockburn",
+    "aliases": ["bannockburn", "battle of bannockburn"],
+    "clues": [
+      "Located just south of Stirling Castle in central Scotland, fought over two days in June 1314.",
+      "King Edward II marched a massive English army north to relieve Stirling Castle, which was under Scottish siege.",
+      "Robert the Bruce positioned his smaller army on wooded high ground bounded by marshy streams and dug concealed pits.",
+      "Scottish infantry formed dense circular spear formations called schiltrons that repelled English heavy cavalry.",
+      "This 1314 victory secured Scottish independence under Robert the Bruce during the First War of Scottish Independence."
+    ],
+    "funFact": "On the first day of fighting, Robert the Bruce famously shattered his battle-axe killing English knight Sir Henry de Bohun in single combat."
+  },
+  {
+    "id": "where-hist-hard-2",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "hard",
+    "answer": "Culloden",
+    "aliases": ["culloden", "culloden moor", "battle of culloden"],
+    "clues": [
+      "A bleak, boggy moorland east of Inverness in the Scottish Highlands, fought on 16 April 1746.",
+      "Wet, uneven ground hampered the traditional Highland charge against disciplined government muskets and artillery.",
+      "The fighting lasted less than an hour, ending in heavy Jacobite losses.",
+      "Following the defeat, the British government banned Highland dress, tartans, and the clan system.",
+      "This 1746 battle crushed Bonnie Prince Charlie's Jacobite rising and was the last pitched battle fought on British soil."
+    ],
+    "funFact": "Clan headstones on the moor still mark where fallen Jacobite warriors from different clans were buried."
+  },
+  {
+    "id": "where-hist-hard-3",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "hard",
+    "answer": "Terracotta Army",
+    "aliases": ["terracotta army", "terracotta warriors", "xi'an"],
+    "clues": [
+      "Buried in three main subterranean pits near Mount Li in Shaanxi province, northwestern China.",
+      "Constructed around 210 BC to protect Qin Shi Huang, the first emperor of a unified China, in the afterlife.",
+      "More than 8,000 life-sized clay soldiers, alongside horses and wooden chariots, stand in battle formation.",
+      "Every figure has unique facial features, hairstyles, and rank-specific armour crafted in modular workshops.",
+      "Discovered accidentally in 1974 by local farmers digging a well near Xi'an, this clay army guards China's first emperor."
+    ],
+    "funFact": "The central tomb mound of Emperor Qin Shi Huang nearby remains unexcavated to preserve its contents and avoid suspected mercury traps."
+  },
+  {
+    "id": "where-hist-hard-4",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Naseby",
+    "aliases": ["naseby", "battle of naseby"],
+    "clues": [
+      "Located in Northamptonshire in the English Midlands, fought on 14 June 1645 during the First English Civil War.",
+      "Parliament's newly formed New Model Army, led by Sir Thomas Fairfax and Oliver Cromwell, faced King Charles I.",
+      "Prince Rupert's Royalist cavalry broke Parliament's left wing but rode too far off the field looting baggage wagons.",
+      "Oliver Cromwell's Ironsides cavalry wheeled around to crush the exposed Royalist infantry in the centre.",
+      "This decisive 1645 Parliamentarian victory effectively destroyed Charles I's main field army."
+    ],
+    "funFact": "Parliamentary troops captured the King's private cabinet of letters at Naseby and published them, damaging Charles I's political support."
+  },
+  {
+    "id": "where-hist-hard-5",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "hard",
+    "answer": "Thermopylae",
+    "aliases": ["thermopylae", "battle of thermopylae"],
+    "clues": [
+      "Its name translates from Greek as 'Hot Gates', referring to natural warm sulphur springs nearby.",
+      "In ancient times it was a narrow coastal pass squeezed between steep mountains and the Malian Gulf in Greece.",
+      "In 480 BC, a coalition of Greek city-states held this bottleneck for days against King Xerxes's vast Persian invasion force.",
+      "A local resident named Ephialtes betrayed the Greeks by revealing a mountain path that outflanked their position.",
+      "King Leonidas and 300 Spartans fought to the death here in a legendary last stand."
+    ],
+    "funFact": "Centuries of silt deposited by nearby rivers have pushed the coastline miles outward, so the ancient narrow pass is now an inland plain."
+  },
+  {
+    "id": "where-hist-hard-6",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Forbidden City",
+    "aliases": ["forbidden city", "the forbidden city", "palace museum"],
+    "clues": [
+      "Constructed between 1406 and 1420 under the Yongle Emperor in the heart of Beijing.",
+      "Surrounded by a 10-metre-high defensive wall and a wide moat, ordinary subjects were barred from entering without permission.",
+      "Built largely of timber with traditional mortise-and-tenon joinery and golden-yellow glazed roof tiles.",
+      "It served as the ceremonial and political home of 24 emperors across the Ming and Qing dynasties.",
+      "Home to nearly 1,000 surviving buildings in central Beijing, it is the largest imperial palace complex in the world."
+    ],
+    "funFact": "Legend says the complex was built with 9,999.5 rooms—just half a room shy of the 10,000 rooms reserved for Heaven."
+  },
+  {
+    "id": "where-hist-hard-7",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Alhambra",
+    "aliases": ["alhambra", "the alhambra"],
+    "clues": [
+      "Perched atop Sabika hill overlooking the city of Granada in southern Spain.",
+      "Its Arabic name means 'The Red One', referring to the reddish sun-dried clay bricks of its outer walls.",
+      "Developed mainly during the 13th and 14th centuries as the royal palace-fortress of the Nasrid dynasty.",
+      "Features intricate geometric stucco work, Arabic calligraphy, and the famous Court of the Lions.",
+      "Surrendered in 1492 to Ferdinand and Isabella, this Moorish palace complex is Spain's greatest Islamic architectural treasure."
+    ],
+    "funFact": "Clever water engineering brought snowmelt from the Sierra Nevada mountains into fountains and pools that naturally cooled the palaces."
+  },
+  {
+    "id": "where-hist-hard-8",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "hard",
+    "answer": "IWM Duxford",
+    "aliases": ["duxford", "iwm duxford", "imperial war museum duxford", "raf duxford"],
+    "clues": [
+      "Located in Cambridgeshire, it began operating as a military aerodrome during World War I in 1918.",
+      "In 1938, it became the very first RAF station to receive the new Supermarine Spitfire fighter.",
+      "During the Battle of Britain in 1940, Douglas Bader's 'Big Wing' fighter squadrons flew from its grass airfield.",
+      "Later in World War II, it served as a base for the U.S. Eighth Air Force flying P-47 Thunderbolts and P-51 Mustangs.",
+      "Now Britain's largest aviation museum, its historic hangars house Spitfires, a Lancaster bomber, and a Concorde."
+    ],
+    "funFact": "It still operates as an active airfield today, hosting major flying air shows alongside its museum hangars."
+  },
+  {
+    "id": "where-hist-hard-9",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Agincourt",
+    "aliases": ["agincourt", "azincourt", "battle of agincourt"],
+    "clues": [
+      "Located near Azincourt in northern France, fought on Saint Crispin's Day, 25 October 1415.",
+      "King Henry V's exhausted, dysentery-weakened English and Welsh army was trying to march from Harfleur to Calais.",
+      "Newly ploughed fields soaked by heavy autumn rain turned into deep mud between two dense woods.",
+      "Heavy French knights bogged down in the mud while English and Welsh longbowmen fired thousands of arrows.",
+      "Immortalised in a famous Shakespeare play, this 1415 battle was a stunning Hundred Years' War victory for Henry V."
+    ],
+    "funFact": "Wooden stakes driven into the mud at an angle protected the archers from French cavalry charges."
+  },
+  {
+    "id": "where-hist-hard-10",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Runnymede",
+    "aliases": ["runnymede"],
+    "clues": [
+      "A water-meadow alongside the River Thames near Windsor in Surrey, southern England.",
+      "Chosen in June 1215 as neutral ground between King John's castle at Windsor and the rebel barons' camp at Staines.",
+      "After days of tense negotiations, King John affixed his Great Seal to a landmark royal charter here on 15 June 1215.",
+      "The document established the principle that even the monarch was subject to the law of the land.",
+      "This Thames-side meadow is famous as the birthplace of Magna Carta."
+    ],
+    "funFact": "Magna Carta was actually written in Latin on sheepskin parchment, and King John did not sign it with a pen—he stamped it with his wax Great Seal."
+  }
+]

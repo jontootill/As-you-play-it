@@ -478,5 +478,965 @@
       "I won 30 major trophies as a towering defender for Barcelona and won the 2010 World Cup with Spain."
     ],
     "funFact": "His grandfather, Amador Bernabéu, was a former vice-president of FC Barcelona who enrolled Gerard as a club member on the day he was born."
+  },
+  {
+    "id": "who-hist-easy-1",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "easy",
+    "answer": "Henry VIII",
+    "aliases": ["henry viii", "henry 8", "king henry viii", "henry the eighth"],
+    "clues": [
+      "I was never meant to inherit the English throne until the death of my elder brother, Arthur, in 1502.",
+      "Early in my reign, the Pope granted me the title 'Defender of the Faith' for writing a defence of the seven sacraments.",
+      "I built or expanded grand palaces such as Hampton Court and loved jousting, hunting, and music.",
+      "Desperate for a male heir and a papal annulment, I broke away from Rome and made myself head of the Church of England.",
+      "I am famous for having six wives—divorced, beheaded, died, divorced, beheaded, survived."
+    ],
+    "funFact": "He also founded the modern Royal Navy as a permanent standing force and built major dockyards at Deptford and Woolwich."
+  },
+  {
+    "id": "who-hist-easy-2",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "easy",
+    "answer": "William the Conqueror",
+    "aliases": ["william the conqueror", "william of normandy", "william i", "william 1"],
+    "clues": [
+      "Born around 1028 in Falaise, I became Duke of Normandy as a young boy and survived violent power struggles in northern France.",
+      "I claimed that my cousin Edward the Confessor had promised me the English throne before his death in January 1066.",
+      "I gathered a fleet and army across the Channel and landed on the south coast of England in late September 1066.",
+      "I ordered the Domesday survey in 1086 to record landholdings and wealth across England for taxation.",
+      "I defeated King Harold Godwinson at the Battle of Hastings in 1066 and was crowned King of England on Christmas Day."
+    ],
+    "funFact": "The Bayeux Tapestry—nearly 70 metres long—tells the story of his invasion and victory in embroidered scenes."
+  },
+  {
+    "id": "who-hist-easy-3",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "Winston Churchill",
+    "aliases": ["churchill", "winston churchill", "sir winston churchill"],
+    "clues": [
+      "As a young man, I served as a cavalry officer and war correspondent in British India, Sudan, and South Africa during the Boer War.",
+      "Before 1940, I held several senior cabinet posts—including First Lord of the Admiralty and Chancellor of the Exchequer—and warned about Nazi Germany in the 1930s.",
+      "I was a prolific writer and painter who later won the Nobel Prize in Literature in 1953.",
+      "During 1940, my wartime radio speeches rallied Britain through the Dunkirk evacuation and the Battle of Britain ('we shall fight on the beaches').",
+      "I served as Britain's Prime Minister during World War II and again from 1951 to 1955."
+    ],
+    "funFact": "He was an honorary bricklayer and loved building garden walls at his country home, Chartwell, in Kent."
+  },
+  {
+    "id": "who-hist-easy-4",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "easy",
+    "answer": "Cleopatra",
+    "aliases": ["cleopatra", "cleopatra vii"],
+    "clues": [
+      "Born in Alexandria, I belonged to the Ptolemaic dynasty—a Macedonian Greek royal family that ruled Egypt after Alexander the Great.",
+      "Unlike most of my royal relatives, I actually learned to speak Egyptian alongside several other languages.",
+      "I formed political and personal alliances with powerful Roman leaders, first Julius Caesar and later Mark Antony.",
+      "My reign came to an end in 30 BC after defeat by Octavian's forces and my death in Alexandria.",
+      "I am the last active ruler of the Ptolemaic Kingdom of Egypt, famous for my royal barges, pearls, and dramatic end."
+    ],
+    "funFact": "She was actually of primarily Greek heritage rather than native Egyptian descent, despite ruling Egypt."
+  },
+  {
+    "id": "who-hist-easy-5",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "Queen Victoria",
+    "aliases": ["queen victoria", "victoria"],
+    "clues": [
+      "I grew up under strict rules at Kensington Palace and came to the throne in 1837 at the age of 18.",
+      "I married my German cousin Prince Albert in 1840 and had nine children together.",
+      "Following Albert's death in 1861, I wore black mourning clothes for much of the rest of my life.",
+      "My reign saw rapid railway expansion, industrial growth, and the peak of the British Empire.",
+      "Reigning for more than 63 years until 1901, the Victorian era is named after me."
+    ],
+    "funFact": "She survived at least seven assassination attempts during her reign, often remaining calm and riding out in public again soon after."
+  },
+  {
+    "id": "who-hist-med-1",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "Harold Godwinson",
+    "aliases": ["harold godwinson", "king harold", "harold ii", "harold 2"],
+    "clues": [
+      "Before becoming king, I was Earl of Wessex—the wealthiest and most powerful nobleman in late Anglo-Saxon England.",
+      "According to Norman accounts, I visited Normandy around 1064 and swore a sacred oath over relics regarding the English throne.",
+      "I was crowned king on 6 January 1066 immediately after the death of Edward the Confessor.",
+      "In September 1066, I marched north rapidly and defeated Harald Hardrada and Tostig at the Battle of Stamford Bridge.",
+      "Less than three weeks after winning in Yorkshire, I was killed fighting William of Normandy at the Battle of Hastings."
+    ],
+    "funFact": "His army marched roughly 185 miles north to Yorkshire in days before turning around to march back south to face the Normans."
+  },
+  {
+    "id": "who-hist-med-2",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "Elizabeth I",
+    "aliases": ["elizabeth i", "elizabeth 1", "queen elizabeth i", "good queen bess"],
+    "clues": [
+      "Declared illegitimate twice during childhood power shifts, I spent time under house arrest in the Tower of London and Hatfield before becoming queen in 1558.",
+      "I chose never to marry, using my unmarried status as a political tool in foreign diplomacy.",
+      "My reign established the Elizabethan Religious Settlement, aiming for a middle way in English Protestantism.",
+      "In 1588, English ships and weather helped defeat the Spanish Armada sent by King Philip II.",
+      "Known as the 'Virgin Queen' and 'Gloriana', I ruled England for nearly 45 years during a golden age of theatre and exploration."
+    ],
+    "funFact": "She had a sweet tooth that damaged her teeth badly as she grew older, leading her to blacken them to match court fashion."
+  },
+  {
+    "id": "who-hist-med-3",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "Francis Drake",
+    "aliases": ["francis drake", "sir francis drake"],
+    "clues": [
+      "Born in Devon, I gained early seafaring experience in merchant and privateering voyages in the Caribbean during the 1560s and 1570s.",
+      "I became notorious among Spanish authorities for raiding treasure ships and ports in the Americas.",
+      "I set out from Plymouth in 1577 aboard the Pelican, which I later renamed the Golden Hind.",
+      "I became the first captain to complete a circumnavigation of the globe from start to finish in a single expedition (1577–1580).",
+      "Knighted by Elizabeth I on the deck of the Golden Hind, I also helped turn back the Spanish Armada in 1588."
+    ],
+    "funFact": "Legend says he insisted on finishing a game of bowls on Plymouth Hoe before sailing out to meet the Spanish Armada."
+  },
+  {
+    "id": "who-hist-med-4",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "medium",
+    "answer": "Alan Turing",
+    "aliases": ["alan turing", "turing"],
+    "clues": [
+      "Before World War II, I published a landmark 1936 paper describing a theoretical mathematical machine that laid foundations for modern computer science.",
+      "I studied mathematics at King's College, Cambridge and Princeton University.",
+      "During the war, I worked at Bletchley Park in Buckinghamshire helping crack encrypted German military messages.",
+      "I played a key role in developing the 'bombe' machine used against Enigma cipher settings and later worked on computer design in Manchester.",
+      "A codebreaker at Bletchley Park and pioneer of computing, I was treated unfairly by British law in 1952 before receiving a posthumous royal pardon."
+    ],
+    "funFact": "He was also a serious distance runner who achieved a time that would have put him close to Olympic qualifying standards at the time."
+  },
+  {
+    "id": "who-hist-med-5",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "medium",
+    "answer": "Julius Caesar",
+    "aliases": ["julius caesar", "caesar", "gaius julius caesar"],
+    "clues": [
+      "Coming from an aristocratic Roman family, I rose through political office and military command rather than being born a monarch.",
+      "I led Roman campaigns in Gaul for years, writing detailed commentaries about the wars and even making two expeditions to Britain.",
+      "Ordered by the Roman Senate to disband my army and return to Rome, I crossed a small northern Italian river with my legions in 49 BC.",
+      "I became dictator in Rome and introduced a calendar reform that became the basis of the Julian calendar.",
+      "Assassinated on the Ides of March (15 March) in 44 BC by a group of senators including Brutus, my name became a title for rulers."
+    ],
+    "funFact": "Crossing the Rubicon with an army broke Roman law and became a lasting phrase ('crossing the Rubicon') for an irreversible decision."
+  },
+  {
+    "id": "who-hist-hard-1",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Harald Hardrada",
+    "aliases": ["harald hardrada", "harald iii", "harald 3", "harald sigurdsson"],
+    "clues": [
+      "As a teenager, I fought at the Battle of Stiklestad in 1030 before spending years in exile in Kievan Rus' and Constantinople.",
+      "In the Byzantine Empire, I served in and commanded the elite Varangian Guard, fighting across the Mediterranean and Balkans.",
+      "I returned north with immense wealth and became King of Norway in the mid-11th century.",
+      "In September 1066, I teamed up with Harold Godwinson's exiled brother Tostig and won at Fulford before seizing York.",
+      "I was killed in battle at Stamford Bridge in September 1066 just weeks before the Battle of Hastings—often called the end of the Viking Age."
+    ],
+    "funFact": "Accounts say he stood nearly seven feet tall and fought fiercely at Stamford Bridge before taking an arrow to the throat."
+  },
+  {
+    "id": "who-hist-hard-2",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Thomas Cromwell",
+    "aliases": ["thomas cromwell", "cromwell"],
+    "clues": [
+      "Born in Putney, the son of a blacksmith, brewer, and fuller, I worked as a merchant, soldier, lawyer, and moneylender before entering royal service.",
+      "I rose to prominence in the service of Cardinal Thomas Wolsey before winning the favour of King Henry VIII.",
+      "I helped steer legislation through Parliament that broke England's ties with Rome and made Henry Supreme Head of the Church.",
+      "I oversaw the Dissolution of the Monasteries between 1536 and 1540, transferring vast church wealth and lands to the Crown.",
+      "Architect of Henry VIII's royal supremacy and the Anne of Cleves marriage alliance, I was executed on charges of treason in 1540."
+    ],
+    "funFact": "He kept careful household accounts and lists of tasks—many surviving at The National Archives—showing how tightly he managed state business."
+  },
+  {
+    "id": "who-hist-hard-3",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Oliver Cromwell",
+    "aliases": ["oliver cromwell", "cromwell"],
+    "clues": [
+      "Born in Huntingdon in 1599, I was a relatively obscure country gentleman and MP for Cambridge when political tensions with King Charles I escalated in 1640.",
+      "During the English Civil War, I helped raise cavalry forces and rose rapidly to become a leading commander in the New Model Army.",
+      "I was a key figure in the trial and 1649 execution of King Charles I, after which England became a republic.",
+      "I led brutal military campaigns in Ireland and Scotland to crush royalist resistance and impose Commonwealth rule.",
+      "Refusing the title of king, I ruled Britain as Lord Protector from 1653 until my death in 1658."
+    ],
+    "funFact": "After the Restoration of the monarchy in 1660, his body was exhumed from Westminster Abbey and subjected to a posthumous execution at Tyburn."
+  },
+  {
+    "id": "who-hist-hard-4",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "hard",
+    "answer": "Florence Nightingale",
+    "aliases": ["florence nightingale", "nightingale"],
+    "clues": [
+      "Born into a wealthy British family in Florence, I defied family expectations to pursue nursing and hospital reform in the 1840s and 1850s.",
+      "In 1854, I led a team of 38 nurses to the Scutari military hospital during the Crimean War.",
+      "I collected detailed data on deaths and sanitation, showing that poor hygiene and infection killed far more soldiers than battle wounds.",
+      "I pioneered clear statistical graphics—including polar-area diagrams—to persuade officials to improve hospital conditions.",
+      "Known as 'the Lady with the Lamp' for checking on wounded soldiers at night, I helped lay the foundations of modern nursing."
+    ],
+    "funFact": "She became the first female member of the Royal Statistical Society in 1859."
+  },
+  {
+    "id": "who-hist-hard-5",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "hard",
+    "answer": "Ernest Shackleton",
+    "aliases": ["ernest shackleton", "shackleton"],
+    "clues": [
+      "Born in County Kildare and raised in south London, I went to sea in the merchant navy as a teenager.",
+      "I first gained polar experience with Robert Falcon Scott on the Discovery expedition in the early 1900s and later led the Nimrod expedition.",
+      "My Imperial Trans-Antarctic Expedition set out in 1914 hoping to make the first land crossing of Antarctica via the South Pole.",
+      "My ship, Endurance, became trapped and crushed in Weddell Sea pack ice in 1915, forcing the crew onto the ice.",
+      "After camping on floes and Elephant Island, I led a perilous 800-mile open-boat voyage across the Southern Ocean to South Georgia—and every single man survived."
+    ],
+    "funFact": "The wreck of Endurance was finally located in 2022 resting upright and remarkably well preserved roughly 3,000 metres beneath the Weddell Sea."
+  },
+  {
+    "id": "who-ms-easy-1",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Shrek",
+    "aliases": ["shrek"],
+    "clues": [
+      "I live in a quiet swamp and prefer being left alone rather than dealing with villagers carrying pitchforks.",
+      "A fairy-tale lord tries to dump unwanted creatures onto my land in order to become king.",
+      "I team up with a fast-talking, nonstop-chattering sidekick on a quest to rescue a princess from a dragon-guarded tower.",
+      "People judge me by my appearance and think I'm a monster, even though I'm big-hearted underneath.",
+      "I am a green ogre from a hit 2001 animated comedy who loves onions and layers."
+    ],
+    "funFact": "The first film won the very first Academy Award ever given for Best Animated Feature."
+  },
+  {
+    "id": "who-ms-easy-2",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Elsa",
+    "aliases": ["elsa", "queen elsa"],
+    "clues": [
+      "I grew up behind closed palace doors trying to hide a secret ability from everyone—including my own sister.",
+      "An accident in childhood left my sister with a streak of white hair and taught me to fear my own power.",
+      "On the day I was meant to take the crown in Arendelle, my emotions spun out of control.",
+      "I fled up a snowy mountain, built an ice palace, and sang a massive power ballad about letting go.",
+      "I am the Snow Queen from Disney's 2013 hit 'Frozen' who can create ice and snow with my hands."
+    ],
+    "funFact": "She was originally conceived by early Disney story artists as a villain rather than a sympathetic royal heroine."
+  },
+  {
+    "id": "who-ms-easy-3",
+    "topic": "Music & Screen",
+    "subtopic": "Music",
+    "difficulty": "easy",
+    "answer": "Taylor Swift",
+    "aliases": ["taylor swift", "swift"],
+    "clues": [
+      "I began my career in country music in Nashville as a teenager writing songs about relationships and growing up.",
+      "Over the years, I reinvented my sound across pop, indie folk, and stadium anthems, re-recording earlier albums.",
+      "My live shows are famous for themed 'eras', secret surprise songs, and friendship bracelets traded by fans.",
+      "I broke massive ticket and touring records worldwide with 'The Eras Tour'.",
+      "I am a global pop megastar known for songs like 'Shake It Off', 'Cruel Summer', and 'Anti-Hero'."
+    ],
+    "funFact": "She wrote or co-wrote every single song on her 2010 album 'Speak Now' on her own."
+  },
+  {
+    "id": "who-ms-easy-4",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Moana",
+    "aliases": ["moana"],
+    "clues": [
+      "I am the daughter of the chief on the Polynesian island of Motunui, where the ocean seems to call to me.",
+      "When blight threatens crops and fish on my island, I set out beyond the reef against warnings.",
+      "I travel with a funny rooster named Heihei and track down a tattooed demigod to restore the heart of Te Fiti.",
+      "I navigate using traditional wayfinding skills and the stars rather than modern instruments.",
+      "Starring in Disney's 2016 musical adventure, I am a brave Polynesian voyager who sings 'How Far I'll Go'."
+    ],
+    "funFact": "Lin-Manuel Miranda co-wrote songs for the film alongside Opetaia Foa'i and Mark Mancina."
+  },
+  {
+    "id": "who-ms-easy-5",
+    "topic": "Music & Screen",
+    "subtopic": "Musicals & Stage",
+    "difficulty": "easy",
+    "answer": "Elphaba",
+    "aliases": ["elphaba", "the wicked witch of the west"],
+    "clues": [
+      "I was born with an unusual skin colour that made me an outsider from day one, including at Shiz University.",
+      "I formed an unlikely friendship with a popular, bubbly classmate who couldn't have been more different from me.",
+      "I hoped the Wizard of Oz would help right wrongs and protect animals who were losing their voices.",
+      "Once I realised the Wizard wasn't who I thought, I defied gravity and became an enemy of the state.",
+      "From the hit musical and film 'Wicked', I am the green-skinned witch who becomes the Wicked Witch of the West."
+    ],
+    "funFact": "Her name was inspired by the initials of L. Frank Baum, author of 'The Wonderful Wizard of Oz' (L-F-B -> Elphaba)."
+  },
+  {
+    "id": "who-ms-med-1",
+    "topic": "Music & Screen",
+    "subtopic": "Musicals & Stage",
+    "difficulty": "medium",
+    "answer": "Lin-Manuel Miranda",
+    "aliases": ["lin manuel miranda", "lin-manuel miranda", "miranda"],
+    "clues": [
+      "I grew up in upper Manhattan in New York City and first turned heads on Broadway with a show set in Washington Heights.",
+      "I have a habit of hiding theatrical Easter eggs and rapid-fire internal rhymes inside upbeat, rhythmic numbers.",
+      "I wrote music for Disney hits including 'Moana' and 'Encanto'.",
+      "I read a Ron Chernow biography on holiday and spent years writing a hip-hop-infused musical about an American Founding Father.",
+      "Creator and original star of 'In the Heights' and 'Hamilton', I am a writer, composer, and performer."
+    ],
+    "funFact": "He wrote the first song for 'Hamilton'—'Alexander Hamilton'—after reading Chernow's biography while away on a trip."
+  },
+  {
+    "id": "who-ms-med-2",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Christopher Nolan",
+    "aliases": ["christopher nolan", "nolan"],
+    "clues": [
+      "Born in London, I broke through with low-budget puzzle thrillers like 'Following' and 'Memento' around the turn of the millennium.",
+      "I frequently work with non-linear timelines, ticking clocks, and long-time collaborators like Hans Zimmer and Cillian Murphy.",
+      "I am famous for preferring practical stunts, miniatures, and IMAX cameras over heavy CGI whenever possible.",
+      "I reinvented Batman on screen with 'The Dark Knight' trilogy and directed mind-bending sci-fi films like 'Inception' and 'Interstellar'.",
+      "I am the British-American filmmaker who also directed 'Dunkirk' and 'Oppenheimer'."
+    ],
+    "funFact": "For 'Inception', his team built a rotating hallway set so actors could physically walk up the walls and ceiling while cameras rolled."
+  },
+  {
+    "id": "who-ms-med-3",
+    "topic": "Music & Screen",
+    "subtopic": "Musicals & Stage",
+    "difficulty": "medium",
+    "answer": "Alexander Hamilton",
+    "aliases": ["alexander hamilton", "hamilton"],
+    "clues": [
+      "I arrived in New York as an ambitious immigrant youth with a sharp mind, a fast pen, and a chip on my shoulder.",
+      "I served as a close aide during the American Revolutionary War and helped build the new nation's financial system.",
+      "My political rivalries and fierce debates with figures like Thomas Jefferson and Aaron Burr shaped early American politics.",
+      "In a famous stage musical, I rap, argue in cabinet battles, and write dozens of essays in 'The Federalist Papers'.",
+      "Title character of a blockbuster 2015 musical, I am a Founding Father who never threw away my shot—until a fatal duel."
+    ],
+    "funFact": "He co-wrote the vast majority of the 85 'Federalist Papers' essays in a remarkably short burst of writing."
+  },
+  {
+    "id": "who-ms-med-4",
+    "topic": "Music & Screen",
+    "subtopic": "Music",
+    "difficulty": "medium",
+    "answer": "Adele",
+    "aliases": ["adele", "adele adkins"],
+    "clues": [
+      "I trained at the BRIT School in South London alongside classmates including Leona Lewis and Jessie J.",
+      "My early rise was boosted by MySpace demos and a 2008 appearance on 'Later... with Jools Holland'.",
+      "I name my albums after the ages I was when writing them—such as '19', '21', '25', and '30'.",
+      "My second album became a massive global phenomenon filled with soaring, heartbreak ballads.",
+      "I am a Grammy- and Oscar-winning British singer known for 'Someone Like You', 'Rolling in the Deep', and 'Skyfall'."
+    ],
+    "funFact": "She won an Academy Award for Best Original Song for 'Skyfall', co-written with Paul Epworth for the 2012 James Bond film."
+  },
+  {
+    "id": "who-ms-med-5",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Paddington Bear",
+    "aliases": ["paddington", "paddington bear"],
+    "clues": [
+      "I come from 'Darkest Peru', where my Aunt Lucy taught me everything I know before I sailed across the ocean.",
+      "I arrived at a busy London railway station wearing a battered bush hat and a duffle coat with a label around my neck.",
+      "I have very good manners, though everyday tasks like taking a bath or making sandwiches can go hilariously wrong.",
+      "In two acclaimed live-action/CGI films from the 2010s, I lived with the Brown family in Windsor Gardens.",
+      "Voiced by Ben Whishaw in the modern films, I am a polite little bear who loves marmalade sandwiches."
+    ],
+    "funFact": "Michael Bond created the character in 1958 after buying a lone teddy bear sitting on a shelf at Paddington Station for his wife."
+  },
+  {
+    "id": "who-ms-hard-1",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Denis Villeneuve",
+    "aliases": ["denis villeneuve", "villeneuve"],
+    "clues": [
+      "I began my directing career in French-language Canadian cinema with tense dramas like 'Incendies' before moving into English-language thrillers.",
+      "Several of my films—including 'Prisoners' and 'Sicario'—pair brooding atmosphere with Roger Deakins's stark cinematography.",
+      "I directed a thoughtful 2016 sci-fi drama about linguists trying to communicate with arrival-ship visitors using circular symbols.",
+      "I also directed the moody 2017 sequel 'Blade Runner 2049'.",
+      "I am the French-Canadian director behind the sprawling sci-fi adaptations of Frank Herbert's 'Dune'."
+    ],
+    "funFact": "He originally turned down 'Dune' multiple times as a teenager and young adult because he felt intimidated by the scale of the book."
+  },
+  {
+    "id": "who-ms-hard-2",
+    "topic": "Music & Screen",
+    "subtopic": "Musicals & Stage",
+    "difficulty": "hard",
+    "answer": "Sweeney Todd",
+    "aliases": ["sweeney todd", "benjamin barker"],
+    "clues": [
+      "Originally a 19th-century Victorian 'penny dreadful' character, I was later transformed into a dark, operatic stage musical by Stephen Sondheim.",
+      "Wrongfully transported from London by a corrupt judge, I return years later under an alias seeking bloody vengeance.",
+      "I set up a barber shop above a struggling pie shop in Fleet Street.",
+      "My business partner uses questionable meat fillings to keep customers coming back while I shave targets with a straight razor.",
+      "I am the vengeful 'Demon Barber of Fleet Street' brought to screen in Tim Burton's 2007 film and musical adaptations."
+    ],
+    "funFact": "Sondheim's 1979 score is famous for its intricate motifs—including a recurring musical phrase mimicking the shrill whistle of a factory or train."
+  },
+  {
+    "id": "who-ms-hard-3",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Bong Joon-ho",
+    "aliases": ["bong joon ho", "bong joon-ho", "bong joonho"],
+    "clues": [
+      "I am a South Korean filmmaker whose movies frequently blend dark comedy, social class satire, and sudden shifts in genre.",
+      "My earlier films include a small-town serial killer mystery ('Memories of Murder'), a creature movie by the Han River, and 'Snowpiercer'.",
+      "I often storyboard entire films in detailed hand-drawn panels before shooting a single scene.",
+      "My 2019 dark thriller about a poor family infiltrating a wealthy household won the Palme d'Or at Cannes.",
+      "I made Oscar history when 'Parasite' became the first non-English-language film to win Best Picture."
+    ],
+    "funFact": "He drew storyboards for almost every shot of 'Parasite' himself rather than hiring a separate storyboard artist."
+  },
+  {
+    "id": "who-ms-hard-4",
+    "topic": "Music & Screen",
+    "subtopic": "Music",
+    "difficulty": "hard",
+    "answer": "Hans Zimmer",
+    "aliases": ["hans zimmer", "zimmer"],
+    "clues": [
+      "Born in Frankfurt, Germany, I started out playing keyboards in pop and new-wave bands in the late 1970s and early 1980s.",
+      "Early in my screen career, I worked alongside Stanley Myers and blended electronic synthesizers with orchestral arrangements.",
+      "I have scored an enormous range of films across genres—from 'Gladiator' and 'Pirates of the Caribbean' to 'The Dark Knight' and 'Dune'.",
+      "For 'Interstellar', I worked with a massive church pipe organ to capture the scale of space and time.",
+      "I am the German film composer who won an Oscar for 'The Lion King' (1994) and 'Dune' (2021)."
+    ],
+    "funFact": "His very first top-40 pop hit credit was playing keyboards on The Buggles's 1979 single 'Video Killed the Radio Star'."
+  },
+  {
+    "id": "who-ms-hard-5",
+    "topic": "Music & Screen",
+    "subtopic": "Musicals & Stage",
+    "difficulty": "hard",
+    "answer": "Jean Valjean",
+    "aliases": ["jean valjean", "valjean", "24601"],
+    "clues": [
+      "Imprisoned for 19 years—originally for stealing a loaf of bread to feed my sister's starving children and for trying to escape.",
+      "After being released on parole and shown unexpected mercy by a bishop, I vow to live an honest life and break my parole papers.",
+      "I change my identity, become a successful mayor and factory owner, and later care for a young girl named Cosette.",
+      "A relentless police inspector named Javert pursues me for decades across changing political upheavals in 19th-century France.",
+      "Protagonist of Victor Hugo's novel and the stage musical 'Les Misérables', I sing 'Bring Him Home'."
+    ],
+    "funFact": "In the stage musical, his character arc spans decades from a broken convict to a father figure protecting a young man at the June Rebellion barricades."
+  },
+  {
+    "id": "who-ms-easy-10",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Donkey",
+    "aliases": ["donkey"],
+    "clues": [
+      "I am a fast-talking animal who never runs out of opinions, jokes, or questions even when everyone else wants peace and quiet.",
+      "I get chased into a swamp and end up tagging along with a grumpy loner on a dangerous mission.",
+      "I somehow win the affection of a fire-breathing dragon guarding a tower.",
+      "I love waffles in the morning and refuse to stop singing or chatting during long journeys.",
+      "Voiced by Eddie Murphy, I am the wisecracking sidekick in 'Shrek'."
+    ],
+    "funFact": "Eddie Murphy's deadpan delivery alongside Mike Myers's Scottish accent helped shape the buddy-comedy tone of the first film."
+  },
+  {
+    "id": "who-ms-easy-11",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Woody",
+    "aliases": ["woody", "sheriff woody"],
+    "clues": [
+      "I have been a loyal toy for many years and take leadership of the toy box seriously when no humans are around.",
+      "A shiny new arrival with lasers and pop-out wings briefly threatens my place as favourite.",
+      "I have a pull-string on my back that speaks catchphrases whenever someone tugs it.",
+      "I wear a cowboy hat, a badge, and boots, and worry deeply about what happens when kids grow up.",
+      "Voiced by Tom Hanks, I am the pull-string cowboy toy in 'Toy Story'."
+    ],
+    "funFact": "A Space Ranger toy named Buzz Lightyear starts out as my biggest rival before becoming my closest friend."
+  },
+  {
+    "id": "who-ms-easy-12",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Simba",
+    "aliases": ["simba"],
+    "clues": [
+      "I grow up in the Pride Lands as the young heir to a proud royal family on the African savanna.",
+      "A family tragedy makes me feel guilty and drives me to run away far from home.",
+      "Two laid-back jungle friends teach me a carefree philosophy about living without worries.",
+      "Eventually I have to return home and challenge a scheming relative to claim my rightful place.",
+      "I am the young lion cub from Disney's 'The Lion King' who sings 'I Just Can't Wait to Be King'."
+    ],
+    "funFact": "Timon and Pumbaa introduce him to the motto 'Hakuna matata', meaning 'no worries' in Swahili."
+  },
+  {
+    "id": "who-ms-easy-13",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Nemo",
+    "aliases": ["nemo"],
+    "clues": [
+      "I live on a coral reef in Australian waters with an overprotective parent who worries constantly about danger.",
+      "Wanting to prove I am brave, I swim out toward an open boat despite warnings to stay close.",
+      "I get scooped up in a net and end up inside a dentist's fish tank overlooking Sydney Harbour.",
+      "One of my fins is smaller than the other—something I am a little self-conscious about.",
+      "I am the curious young clownfish at the centre of Pixar's 'Finding Nemo'."
+    ],
+    "funFact": "His father Marlin travels across the ocean with a forgetful blue tang fish named Dory to find him."
+  },
+  {
+    "id": "who-ms-easy-14",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Mirabel Madrigal",
+    "aliases": ["mirabel", "mirabel madrigal"],
+    "clues": [
+      "I grow up in a magical Colombian house where every member of my family receives a special gift at age five.",
+      "When my turn came, no glowing door appeared for me, leaving me without a magical power.",
+      "Even without a gift, I notice cracks appearing in the family's home and magic.",
+      "I wear round green glasses and search for answers about an uncle nobody likes to talk about.",
+      "From Disney's 'Encanto', I am the main character who helps heal my family's magic."
+    ],
+    "funFact": "Her family's gifts range from super strength and weather control to healing food and hearing every sound in town."
+  },
+  {
+    "id": "who-ms-easy-15",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Forrest Gump",
+    "aliases": ["forrest gump", "forrest"],
+    "clues": [
+      "Growing up in Greenbow, Alabama with leg braces as a boy, I run fast enough to outpace bullies and win a college football scholarship.",
+      "I accidentally bump into major historical moments—from rock 'n' roll and ping-pong diplomacy to a shrimping boat business.",
+      "I serve in the U.S. Army during the Vietnam War and rescue fellow soldiers under heavy fire.",
+      "Throughout my life, my heart stays loyal to my childhood sweetheart, Jenny.",
+      "Played by Tom Hanks in the 1994 film, I am famous for saying 'Life is like a box of chocolates'."
+    ],
+    "funFact": "His cross-country run across America lasts more than three years before he abruptly stops and heads home."
+  },
+  {
+    "id": "who-ms-easy-16",
+    "topic": "Music & Screen",
+    "subtopic": "Musicals & Stage",
+    "difficulty": "easy",
+    "answer": "Glinda",
+    "aliases": ["glinda", "glinda upland", "galinda", "the good witch"],
+    "clues": [
+      "I arrive at university expecting popularity, status, and attention to come naturally to me.",
+      "At first I clash with a serious, green-skinned roommate who views the world very differently.",
+      "I love fashion, bubble entrances, and getting my way, though my loyalty runs deeper than it looks.",
+      "I change the spelling of my first name to honour a professor and become a famous figure across Oz.",
+      "From 'Wicked', I am the bubbly blonde witch who sings 'Popular'."
+    ],
+    "funFact": "In the stage musical, she begins the story as 'Galinda' before shortening her name to 'Glinda'."
+  },
+  {
+    "id": "who-ms-easy-17",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Puss in Boots",
+    "aliases": ["puss in boots", "puss"],
+    "clues": [
+      "I am a swashbuckling feline swordsman with a dramatic cape, feathered hat, and leather boots.",
+      "I first appear as a hired rival sent to take out a green ogre before becoming a trusted ally.",
+      "When I get caught out or want to lower someone's guard, I rely on big, pleading eyes.",
+      "I eventually star in my own animated adventures chasing legendary golden eggs.",
+      "Voiced by Antonio Banderas, I am the charming sword-fighting cat from 'Shrek 2' and 'Puss in Boots'."
+    ],
+    "funFact": "His signature 'big eyes' look became a running gag across both the 'Shrek' sequels and his solo films."
+  },
+  {
+    "id": "who-ms-easy-18",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Olaf",
+    "aliases": ["olaf"],
+    "clues": [
+      "I was magically brought to life during a sudden winter freeze in Arendelle.",
+      "I have a carrot nose, twigs for arms, and a cheerful, innocent outlook on everything.",
+      "Despite being made of snow, I dream about experiencing summer heat and sunshine.",
+      "Sometimes my body parts literally fall off, yet I stay upbeat and helpful.",
+      "Voiced by Josh Gad in 'Frozen', I am a cheerful snowman who loves warm hugs."
+    ],
+    "funFact": "He sings the upbeat musical number 'In Summer' completely unaware that snow melts when it gets hot."
+  },
+  {
+    "id": "who-ms-easy-19",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "easy",
+    "answer": "Captain Jack Sparrow",
+    "aliases": ["jack sparrow", "captain jack sparrow", "jack"],
+    "clues": [
+      "I weave slightly unsteady footsteps, wear kohl eyeliner, and decorate my hair with beads and ribbons.",
+      "I am a clever, scheming pirate captain who prefers talking, bargaining, and escaping over straightforward sword fights.",
+      "I carry a compass that does not point north—it points toward whatever you want most in the world.",
+      "My beloved ship, the Black Pearl, is my greatest obsession.",
+      "Played by Johnny Depp in 'Pirates of the Caribbean', I am an eccentric pirate captain."
+    ],
+    "funFact": "Johnny Depp based aspects of the character's mannerisms on Rolling Stones guitarist Keith Richards."
+  },
+  {
+    "id": "who-ms-med-6",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Anna Scott",
+    "aliases": ["anna scott"],
+    "clues": [
+      "I am a famous American film star whose private life is constantly chased by paparazzi.",
+      "A chance spill of orange juice in a quiet London bookshop sparks an unlikely romance with a mild-mannered shop owner.",
+      "Fame and distance create friction between us, including a tense press conference in a hotel room.",
+      "At the end of the story, I turn down big Hollywood projects to stay with the man I love.",
+      "Played by Julia Roberts opposite Hugh Grant in the 1999 rom-com 'Notting Hill', I am a global movie star."
+    ],
+    "funFact": "Her famous line 'I'm also just a girl, standing in front of a boy, asking him to love her' is one of modern rom-com cinema's best-known quotes."
+  },
+  {
+    "id": "who-ms-med-7",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "William Thacker",
+    "aliases": ["william thacker", "will thacker"],
+    "clues": [
+      "I run a struggling travel bookshop in west London and live in a flat with a bright blue front door.",
+      "I am divorced, polite, and hopelessly out of my depth when a major film star walks into my shop.",
+      "I accidentally end up at a high-society dinner party and later a movie press junket pretending to be a magazine journalist.",
+      "My flatmate Spike causes plenty of awkward chaos around the house.",
+      "Played by Hugh Grant in 'Notting Hill', I am the gentle bookshop owner who falls for Anna Scott."
+    ],
+    "funFact": "His bookshop was inspired by real independent travel bookshops in the Notting Hill area of London."
+  },
+  {
+    "id": "who-ms-med-8",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Captain John H. Miller",
+    "aliases": ["captain miller", "john miller", "captain john miller"],
+    "clues": [
+      "I am a seasoned U.S. Army Ranger captain whose hands shake slightly from the stress of combat.",
+      "I lead a squad inland from Omaha Beach on D-Day in June 1944.",
+      "I am given a controversial mission behind enemy lines to find one paratrooper whose three brothers have already been killed in action.",
+      "My men grumble about risking eight lives to save one, yet we press deeper into occupied France.",
+      "Played by Tom Hanks in Steven Spielberg's 1998 war film 'Saving Private Ryan', I am the squad leader searching for James Ryan."
+    ],
+    "funFact": "Throughout the film, his squad keeps a running pool guessing what his civilian job was back home before the war."
+  },
+  {
+    "id": "who-ms-med-9",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Bridget Jones",
+    "aliases": ["bridget jones", "bridget"],
+    "clues": [
+      "I live in London, work in publishing, and keep a diary tracking my weight, cigarettes, alcohol units, and romantic disasters.",
+      "I often put my foot in my mouth at parties, stumble over my words, and try to reinvent myself every New Year.",
+      "I find myself torn between a charming, smooth-talking boss and a buttoned-up, seemingly aloof barrister.",
+      "I show up to a party dressed as a Playboy bunny when everyone else is in normal evening wear.",
+      "Played by Renée Zellweger in a hit 2001 British rom-com, I am the chaotic diary-writing Londoner caught between Daniel Cleaver and Mark Darcy."
+    ],
+    "funFact": "The story was loosely inspired by Jane Austen's 'Pride and Prejudice', with Mark Darcy echoing Fitzwilliam Darcy."
+  },
+  {
+    "id": "who-ms-med-10",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Evelyn Johnson",
+    "aliases": ["evelyn johnson", "evelyn"],
+    "clues": [
+      "I work as a Navy nurse caring for wounded servicemen around Hawaii in 1941.",
+      "I fall in love with a cocky fighter pilot who heads off to fly with the RAF before the U.S. enters the war.",
+      "When news arrives that my pilot has been shot down over the English Channel, I grieve alongside his loyal wingman.",
+      "As feelings grow with his best friend, the Japanese attack on Pearl Harbor turns everything upside down.",
+      "Played by Kate Beckinsale in the 2001 war romance 'Pearl Harbor', I am the nurse caught between Rafe and Danny."
+    ],
+    "funFact": "The film pairs a wartime love triangle with a large-scale depiction of the December 1941 attack on Oahu."
+  },
+  {
+    "id": "who-ms-med-11",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Harry Burns",
+    "aliases": ["harry burns", "harry"],
+    "clues": [
+      "I am a cynical, opinionated New Yorker who argues that men and women can never truly be just friends because sex always gets in the way.",
+      "A shared car ride from Chicago to New York kicks off years of bumping into the same woman at different stages of life.",
+      "Over dinners, walks in Central Park, and heartbreaks, our bantering friendship slowly deepens.",
+      "I have very specific, fussy orders when eating out with friends.",
+      "Played by Billy Crystal in the 1989 rom-com 'When Harry Met Sally...', I give a famous New Year's Eve speech about realising I want to spend the rest of my life with her."
+    ],
+    "funFact": "Rob Reiner and Nora Ephron drew on their own real-life conversations and friendships when shaping the film's banter."
+  },
+  {
+    "id": "who-ms-med-12",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Maximus Decimus Meridius",
+    "aliases": ["maximus", "maximus decimus meridius", "the spaniard"],
+    "clues": [
+      "I command the Roman Army of the North and earn deep loyalty from my troops during frontier campaigns.",
+      "A corrupt heir murders the emperor and orders my family killed, leaving me for dead.",
+      "Sold into slavery and forced to fight in provincial arenas, I rise through the ranks as a fighter.",
+      "My enemies call me 'the Spaniard', and I fight in the Colosseum wearing a distinctive helmet.",
+      "Played by Russell Crowe in the 2000 historical epic 'Gladiator', I am the general who vows vengeance in this life or the next."
+    ],
+    "funFact": "His famous speech begins: 'My name is Maximus Decimus Meridius, commander of the Armies of the North...'"
+  },
+  {
+    "id": "who-ms-med-13",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Kat Stratford",
+    "aliases": ["kat stratford", "kat"],
+    "clues": [
+      "I am a sharp-tongued, fiercely independent high-school student who plays punk music and refuses to follow popularity rules.",
+      "Because of a strict house rule, my younger sister cannot date unless I date first.",
+      "A moody outsider is paid to try to win me over, though I quickly see through games.",
+      "I write a blunt, honest poem reading aloud in front of my English class.",
+      "Played by Julia Stiles in the 1999 teen rom-com '10 Things I Hate About You', I clash with Patrick Verona."
+    ],
+    "funFact": "The film adapts Shakespeare's 'The Taming of the Shrew' into a late-1990s high-school setting."
+  },
+  {
+    "id": "who-ms-med-14",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Lieutenant Aldo Raine",
+    "aliases": ["aldo raine", "lt aldo raine", "aldo"],
+    "clues": [
+      "I speak with a thick Tennessee drawl and carry a faint scar around my neck.",
+      "I recruit a tight-knit unit of soldiers for behind-the-lines missions in Nazi-occupied France.",
+      "My squad is famous for taking German scalps and leaving a distinct mark on surviving enemies.",
+      "I have a habit of stretching out foreign words—like 'arrivederci'—with theatrical emphasis.",
+      "Played by Brad Pitt in Quentin Tarantino's 2009 World War II film 'Inglourious Basterds', I lead 'The Basterds'."
+    ],
+    "funFact": "Quentin Tarantino wrote the role with Brad Pitt's comedic timing and southern drawl in mind."
+  },
+  {
+    "id": "who-ms-med-15",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "medium",
+    "answer": "Mia Dolan",
+    "aliases": ["mia dolan", "mia"],
+    "clues": [
+      "I work in a coffee shop on the Warner Bros. lot in Los Angeles while auditioning endlessly for acting roles.",
+      "I keep getting rejected at auditions—sometimes interrupted mid-monologue by a casting director taking a phone call.",
+      "I cross paths repeatedly with a passionate jazz pianist who dreams of opening his own club.",
+      "Encouraged to write and perform my own one-woman show, I take a leap of faith in Hollywood.",
+      "Played by Emma Stone in the 2016 musical rom-com 'La La Land', I fall for Sebastian in Los Angeles."
+    ],
+    "funFact": "Emma Stone won the Academy Award for Best Actress for playing the role."
+  },
+  {
+    "id": "who-ms-hard-6",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Marianne Beauséjour",
+    "aliases": ["marianne beausejour", "marianne beauséjour", "marianne"],
+    "clues": [
+      "Operating under cover in Casablanca in 1942, I pose as the wife of an Allied intelligence officer to help carry out a high-stakes assassination.",
+      "Working side by side under intense pressure sparks a genuine romance that leads to marriage and a child in London.",
+      "During the Blitz, life feels deceptively domestic until intelligence officials raise a chilling question about my past.",
+      "I face a painful test of loyalty and survival when suspicion falls on my true wartime identity.",
+      "Played by Marion Cotillard opposite Brad Pitt in the 2016 World War II espionage romance 'Allied', I am a French Resistance operative."
+    ],
+    "funFact": "The story was inspired by real-world World War II counter-espionage tension and double-agent paranoia."
+  },
+  {
+    "id": "who-ms-hard-7",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Cecilia Tallis",
+    "aliases": ["cecilia tallis", "cecilia"],
+    "clues": [
+      "Growing up in a wealthy English country house in the hot summer of 1935, I clash with my younger sister over a misunderstanding.",
+      "I share a deep, secret romance with the housekeeper's son, Robbie Turner, which is torn apart by a false accusation.",
+      "Refusing to abandon him, I cut ties with my family and work as a nurse in London during World War II.",
+      "We write letters holding onto hope of a future together once the war ends.",
+      "Played by Keira Knightley in the 2007 adaptation of 'Atonement', my tragic romance unfolds across the 1935 estate and Dunkirk."
+    ],
+    "funFact": "The film's famous unbroken tracking shot along the beaches at Dunkirk mirrors the scale of the evacuation in the background of her story."
+  },
+  {
+    "id": "who-ms-hard-8",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Colonel Hans Landa",
+    "aliases": ["hans landa", "colonel hans landa", "landa"],
+    "clues": [
+      "I am a polished, multilingual SS officer who speaks fluent English, French, and German and prides myself on my intellect.",
+      "I prefer polite conversation, milk, and pastries over bluster—even during tense interrogations in rural farmhouses.",
+      "I earn a reputation as a relentless tracker capable of uncovering hidden people in occupied Europe.",
+      "Later in the war, I strike a cold, self-serving deal to trade cooperation for immunity and a new life.",
+      "Played by Christoph Waltz in 'Inglourious Basterds', I am the suave, menacing antagonist nicknamed 'The Jew Hunter'."
+    ],
+    "funFact": "Christoph Waltz won the Academy Award for Best Supporting Actor for his performance as the character."
+  },
+  {
+    "id": "who-ms-hard-9",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Mark Darcy",
+    "aliases": ["mark darcy", "darcy"],
+    "clues": [
+      "I am a reserved, successful human-rights barrister who comes across as stiff, prickly, and unimpressed by party small talk.",
+      "Early on, I make a cutting remark about someone's weight and appearance without realising she is standing right behind me.",
+      "Beneath a formal exterior, I quietly step in behind the scenes—even getting into a chaotic street brawl—to help someone I care about.",
+      "I wear a reindeer jumper that makes me look even more awkward at a festive gathering.",
+      "Played by Colin Firth in 'Bridget Jones's Diary', I am the lawyer who wins Bridget over in the end."
+    ],
+    "funFact": "Colin Firth had previously played Mr. Darcy in the 1995 BBC adaptation of 'Pride and Prejudice', making the nod in 'Bridget Jones's Diary' an instant wink to fans."
+  },
+  {
+    "id": "who-ms-hard-10",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Sergeant First Class Tommy Lee",
+    "aliases": ["tommy lee", "sgt tommy lee", "sergeant tommy lee"],
+    "clues": [
+      "In a 1996 military comedy set at Fort Baxter, I am a fast-talking senior non-commissioned officer who runs an unofficial casino and racketeering operation right under the base's nose.",
+      "Whenever an uptight inspector arrives to audit or catch me out, I pull elaborate schemes and smooth-talk my way through.",
+      "Alongside a romantic subplot with a base psychologist, I try to keep my crew's lucrative side hustle afloat.",
+      "I wear crisp uniforms while bending every regulation in the book.",
+      "Played by Steve Martin in 'Sgt. Bilko', I am the scheming title character."
+    ],
+    "funFact": "The film was based on Phil Silvers's classic 1950s television sitcom 'The Phil Silvers Show' ('You'll Never Get Rich')."
+  },
+  {
+    "id": "who-ms-hard-11",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Hana",
+    "aliases": ["hana", "sister hana"],
+    "clues": [
+      "Working as a nurse at the end of World War II in Italy, I am deeply worn down by loss and war.",
+      "I stay behind with a severely burned patient inside a damaged, abandoned Tuscan villa rather than moving him with the retreating hospital unit.",
+      "As I tend to his pain and read to him, pieces of his mysterious past in the North African desert slowly emerge.",
+      "I form a quiet bond with a Sikh sapper clearing unexploded bombs and landmines around the property.",
+      "Played by Juliette Binoche in the 1996 drama 'The English Patient', I care for the burned pilot in an Italian monastery."
+    ],
+    "funFact": "Juliette Binoche won the Academy Award for Best Supporting Actress for playing the role."
+  },
+  {
+    "id": "who-ms-hard-12",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Codd",
+    "aliases": ["codd", "private codd"],
+    "clues": [
+      "I am a young, anxious soldier thrown into the chaotic reality of World War I trench warfare rather than romanticised glory.",
+      "Surrounded by mud, exhaustion, and sudden danger, I struggle to keep my nerve alongside more hardened men.",
+      "My story captures the fear and vulnerability of ordinary young recruits far from home.",
+      "I appear in a sharp black-and-white British war film directed by Terence Davies.",
+      "Played by Jack Lowden in 'Benediction', I am the shell-shocked soldier whose presence contrasts with war poet Siegfried Sassoon."
+    ],
+    "funFact": "The film weaves together Siegfried Sassoon's World War I poetry, hospital treatment, and later life in post-war Britain."
+  },
+  {
+    "id": "who-ms-hard-13",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Nick Goldman",
+    "aliases": ["nick goldman", "nick"],
+    "clues": [
+      "I am a sharp, fast-talking New York advertising executive who treats romance like a high-stakes pitch.",
+      "I end up in a prickly, witty battle of wits with a woman whose sharp comebacks match my own.",
+      "Set against a sparkling 1990s Manhattan backdrop, our banter masks genuine vulnerability.",
+      "I have to drop my slick salesmanship to admit what I actually feel.",
+      "Played by Kevin Kline opposite Meg Ryan in the 1997 romantic comedy 'Addicted to Love', I am the scheming ad executive."
+    ],
+    "funFact": "The film pairs classic screwball-style banter with a darker, more mischievous streak than standard 1990s rom-coms."
+  },
+  {
+    "id": "who-ms-hard-14",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Zack Mayo",
+    "aliases": ["zack mayo", "zack"],
+    "clues": [
+      "I grow up with a rough, unstable background and arrive at officer candidate school carrying a heavy chip on my shoulder.",
+      "A tough drill instructor pushes me relentlessly to drop my selfishness and learn loyalty to my fellow candidates.",
+      "Away from the base, I fall for a local paper-mill worker, though trust and class differences test us.",
+      "A crisis involving a fellow trainee forces me to decide what kind of man I truly want to be.",
+      "Played by Richard Gere in the 1982 romantic drama 'An Officer and a Gentleman', I am the naval aviation candidate who carries Paula out of the factory."
+    ],
+    "funFact": "The film's climax became one of the most parodied and remembered romantic scenes of the 1980s."
+  },
+  {
+    "id": "who-ms-hard-15",
+    "topic": "Music & Screen",
+    "subtopic": "Film & TV",
+    "difficulty": "hard",
+    "answer": "Lucile Angellier",
+    "aliases": ["lucile angellier", "lucile"],
+    "clues": [
+      "Living in a German-occupied French village during World War II alongside a strict mother-in-law while my husband is a prisoner of war.",
+      "My quiet, controlled life is upended when a cultured German officer is billeted in our house.",
+      "Despite war, occupation, and dangerous social risks, a forbidden attraction grows between us.",
+      "Moral choices and wartime danger force us to confront the cost of connection across enemy lines.",
+      "Played by Michelle Williams in 'Suite Française', I am the young Frenchwoman caught in a wartime romance during the occupation."
+    ],
+    "funFact": "The story is based on Irène Némirovsky's unfinished manuscript written in occupied France shortly before her arrest in 1942."
   }
 ]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "what-easy-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "VAR",
+    "aliases": ["var", "video assistant referee", "video assistant referees"],
+    "clues": [
+      "Introduced into the Laws of the Game in 2018 and used for the first time at a FIFA World Cup in Russia.",
+      "Officials operating it sit in a remote broadcast hub watching multiple camera angles rather than running on the pitch.",
+      "It is only supposed to intervene for four 'clear and obvious' match-changing situations: goals, penalties, straight red cards, and mistaken identity.",
+      "Referees draw a rectangular television screen shape in the air with their fingers before jogging to a pitch-side monitor.",
+      "Standing for Video Assistant Referee, it is famous in football for ultra-tight offside lines."
+    ],
+    "funFact": "Semi-automated offside technology uses limb-tracking cameras and a sensor inside the match ball to speed up offside checks."
+  },
+  {
+    "id": "what-easy-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Ballon d'Or",
+    "aliases": ["ballon dor", "ballon d'or", "golden ball"],
+    "clues": [
+      "Created in 1956 by French sports magazine France Football, with Stanley Matthews winning the inaugural edition.",
+      "Until 1995, only European players were eligible to win it, which is why Pelé and Diego Maradona never received one at the time.",
+      "A jury of international football journalists votes on a shortlist based on the previous season's performances.",
+      "Lionel Messi has won it a record eight times, ahead of Cristiano Ronaldo's five.",
+      "Translating from French as 'Golden Ball', it is the most prestigious individual annual award in world football."
+    ],
+    "funFact": "In 2024, Spanish midfielder Rodri became the first Manchester City player—and first defensive midfielder since Lothar Matthäus—to win it."
+  },
+  {
+    "id": "what-easy-3",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "easy",
+    "answer": "Bayeux Tapestry",
+    "aliases": ["bayeux tapestry", "the bayeux tapestry"],
+    "clues": [
+      "Despite its common name, this artefact is actually an embroidery stitched with dyed wool thread onto linen cloth rather than a woven tapestry.",
+      "Likely commissioned in the 1070s by Bishop Odo, half-brother of William the Conqueror.",
+      "Stretching nearly 70 metres long and around 50 centimetres tall, it unfolds like a medieval comic strip across more than 50 scenes.",
+      "It depicts Halley's Comet, ships crossing the English Channel, and King Harold Godwinson's death.",
+      "Preserved in Normandy, France, this famous embroidery tells the story of the 1066 Norman Conquest of England."
+    ],
+    "funFact": "Because the final section of the linen cloth was damaged or lost centuries ago, its ending stops just as the English flee from Hastings."
+  },
+  {
+    "id": "what-easy-4",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "easy",
+    "answer": "Magna Carta",
+    "aliases": ["magna carta", "the magna carta", "great charter"],
+    "clues": [
+      "Drafted during a rebellion by angry English barons tired of heavy taxes and arbitrary royal rule.",
+      "Written in medieval Latin on sheepskin parchment and sealed at Runnymede beside the River Thames in June 1215.",
+      "King John did not sign it with a pen—he authenticated it using his royal wax Great Seal.",
+      "It established the principle that nobody, not even the king, is above the law.",
+      "Translating from Latin as 'Great Charter', this 1215 document laid foundations for modern human rights and trial by jury."
+    ],
+    "funFact": "Only four original 1215 copies survive today—two at the British Library, one at Lincoln Cathedral, and one at Salisbury Cathedral."
+  },
+  {
+    "id": "what-easy-5",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "Enigma Machine",
+    "aliases": ["enigma", "enigma machine", "the enigma machine"],
+    "clues": [
+      "Originally patented in Germany after World War I as a commercial device to protect banking and business secrets.",
+      "It looked like a portable wooden-boxed typewriter fitted with a lampboard, plugboard, and rotating scrambler wheels.",
+      "Every time a key was pressed, its internal rotors stepped forward, changing the electrical circuit and scrambling the letter differently.",
+      "Polish mathematicians made crucial early breakthroughs before British codebreakers at Bletchley Park built 'bombe' machines to crack daily keys.",
+      "This German cipher machine was used to encrypt secret military messages during World War II."
+    ],
+    "funFact": "A major flaw in the machine's design meant a letter could never be encrypted as itself—a weakness Alan Turing's team exploited."
+  },
+  {
+    "id": "what-easy-6",
+    "topic": "Science & Inventions",
+    "subtopic": "Transport & Space",
+    "difficulty": "easy",
+    "answer": "Concorde",
+    "aliases": ["concorde"],
+    "clues": [
+      "Developed jointly by British and French aerospace engineers during the 1960s, taking its maiden test flight in 1969.",
+      "Its distinctive drooping nose lowered during takeoff and landing so pilots could see the runway clearly.",
+      "It cruised at around 60,000 feet—high enough for passengers to see the curvature of the Earth—and generated a sonic boom.",
+      "Flying at more than twice the speed of sound (Mach 2), it crossed the Atlantic from London to New York in under three and a half hours.",
+      "Operated by British Airways and Air France until 2003, it is the world's most famous supersonic passenger airliner."
+    ],
+    "funFact": "Friction with the air at Mach 2 heated the aircraft's skin enough to stretch the fuselage by roughly 15 to 25 centimetres during flight."
+  },
+  {
+    "id": "what-easy-7",
+    "topic": "Science & Inventions",
+    "subtopic": "Medicine & Biology",
+    "difficulty": "easy",
+    "answer": "Penicillin",
+    "aliases": ["penicillin"],
+    "clues": [
+      "Discovered accidentally in September 1928 at St Mary's Hospital in London when a petri dish was left uncovered while a scientist went on holiday.",
+      "Alexander Fleming noticed a blue-green mould growing on the dish had created a clear bacteria-free ring around itself.",
+      "In the early 1940s, Howard Florey and Ernst Chain in Oxford figured out how to purify and mass-produce it.",
+      "It saved countless wounded soldiers' lives during World War II by treating previously deadly bacterial infections.",
+      "Derived from Penicillium mould, it was the world's first widely used antibiotic."
+    ],
+    "funFact": "Fleming originally called the mysterious antibacterial substance 'mould juice' before naming it after the fungus."
+  },
+  {
+    "id": "what-easy-8",
+    "topic": "Science & Inventions",
+    "subtopic": "Computing & Comms",
+    "difficulty": "easy",
+    "answer": "World Wide Web",
+    "aliases": ["world wide web", "the world wide web", "www", "the web"],
+    "clues": [
+      "Proposed in March 1989 by British computer scientist Tim Berners-Lee while working at CERN in Switzerland.",
+      "It was originally designed so physicists around the world could share research documents easily across linked computers.",
+      "Its three core building blocks were HTML, URLs, and HTTP.",
+      "CERN made its underlying software freely available to the public in 1993 rather than charging royalties.",
+      "Abbreviated as 'www', this system of hyperlinked pages runs on top of the internet."
+    ],
+    "funFact": "The very first website ever created went live in August 1991 and explained how the system worked and how to set up a server."
+  },
+  {
+    "id": "what-easy-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Red Card",
+    "aliases": ["red card", "a red card"],
+    "clues": [
+      "Inspired by traffic lights, this football refereeing tool was invented by English referee Ken Aston.",
+      "He came up with the idea while stopped at a London traffic light after language barriers caused confusion at the 1966 World Cup.",
+      "It was used for the first time at the 1970 FIFA World Cup in Mexico.",
+      "When shown by the referee, the player must leave the pitch immediately and cannot be replaced by a substitute.",
+      "Showing two yellow cards in one match—or committing serious foul play—earns a player this dismissal."
+    ],
+    "funFact": "Aston realised a simple colour-coded system needed no translation across different languages on the pitch."
+  },
+  {
+    "id": "what-easy-10",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "easy",
+    "answer": "Rosetta Stone",
+    "aliases": ["rosetta stone", "the rosetta stone"],
+    "clues": [
+      "Carved in 196 BC during the reign of young Egyptian king Ptolemy V, it is a dark granodiorite stele.",
+      "French soldiers discovered it in 1799 built into an old fort wall near the Nile Delta town of Rashid.",
+      "It carries the exact same royal decree written in three scripts: Ancient Greek, Demotic, and Egyptian hieroglyphs.",
+      "French scholar Jean-François Champollion used it in 1822 to unlock the meaning of hieroglyphs.",
+      "Displayed in the British Museum since 1802, this inscribed slab was the key to deciphering ancient Egyptian writing."
+    ],
+    "funFact": "The stone is only a broken fragment of a much larger slab that originally stood inside a temple."
+  },
+  {
+    "id": "what-med-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Jules Rimet Trophy",
+    "aliases": ["jules rimet trophy", "jules rimet", "original world cup trophy"],
+    "clues": [
+      "Sculpted by Frenchman Abel Lafleur out of gold-plated sterling silver on a blue lapis lazuli base.",
+      "Named after the long-serving FIFA president who helped launch the first tournament in 1930.",
+      "During World War II, Italian FIFA vice-president Ottorino Barassi hid it in a shoebox under his bed to keep it safe.",
+      "In March 1966, it was stolen in London before the tournament and famously sniffed out under a hedge by a dog named Pickles.",
+      "Awarded permanently to Brazil after their third World Cup triumph in 1970, it was the original FIFA World Cup trophy."
+    ],
+    "funFact": "Sadly, the trophy was stolen again in Rio de Janeiro in 1983 and has never been recovered."
+  },
+  {
+    "id": "what-med-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Panenka",
+    "aliases": ["panenka", "panenka penalty", "a panenka"],
+    "clues": [
+      "This football skill takes its name from a Czechoslovak attacking midfielder who stunned West Germany in the Euro 1976 final.",
+      "Instead of blasting the ball toward either corner, the taker shapes up as if striking hard before gently chipping it down the middle.",
+      "It relies entirely on the goalkeeper diving early to one side.",
+      "Zinedine Zidane famously used one off the crossbar in the 2006 World Cup final.",
+      "It is a cheeky, softly chipped penalty kick straight down the centre of the goal."
+    ],
+    "funFact": "Antonín Panenka practised the shot for two years after training by wagering beer and chocolate with his club goalkeeper."
+  },
+  {
+    "id": "what-med-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Bosman Ruling",
+    "aliases": ["bosman ruling", "the bosman ruling", "bosman"],
+    "clues": [
+      "Named after a Belgian midfielder from RFC Liège whose contract expired in 1990.",
+      "Under old European football rules, his club demanded a transfer fee even though his contract had already ended, blocking his move to France.",
+      "He took his case to the European Court of Justice, resulting in a landmark legal decision in December 1995.",
+      "It also struck down limits on how many foreign EU players a European club could field in a match.",
+      "This 1995 ruling allowed professional footballers in the EU to move to another club for free once their contract expired."
+    ],
+    "funFact": "Because of this ruling, players in the final six months of their contracts can sign pre-contract agreements with overseas clubs."
+  },
+  {
+    "id": "what-med-4",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "Domesday Book",
+    "aliases": ["domesday book", "the domesday book", "domesday"],
+    "clues": [
+      "Commissioned at Christmas 1085 in Gloucester by King William the Conqueror so he could assess taxes and landholdings across England.",
+      "Royal commissioners toured the country asking local juries who owned every manor, plough, mill, and pig both before 1066 and in 1086.",
+      "Written in abbreviated Latin by scribes on sheepskin parchment, it covered England south of the River Tees.",
+      "Ordinary English people nicknamed it after the Christian Day of Judgement because there was no appeal against its verdicts.",
+      "Preserved at The National Archives in Kew, this 1086 survey is Britain's oldest surviving public record."
+    ],
+    "funFact": "London and Winchester were omitted from the survey, likely because they were too large and complex to assess quickly."
+  },
+  {
+    "id": "what-med-5",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "Longbow",
+    "aliases": ["longbow", "english longbow", "welsh longbow"],
+    "clues": [
+      "Traditionally crafted from a single stave of yew wood standing roughly six feet tall—about the height of the archer using it.",
+      "Mastery required years of regular practice from childhood, leaving identifiable bone changes on medieval skeletons.",
+      "Skilled archers could loose 10 to 12 arrows a minute over distances exceeding 250 yards.",
+      "Bodkin-headed arrows fired from it proved devastating against massed knights at Crécy, Poitiers, and Agincourt.",
+      "This tall medieval wooden bow gave English and Welsh armies a decisive edge during the Hundred Years' War."
+    ],
+    "funFact": "Medieval English kings passed laws requiring able-bodied men to practise archery on Sundays and holidays instead of playing games like football."
+  },
+  {
+    "id": "what-med-6",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "medium",
+    "answer": "Anderson Shelter",
+    "aliases": ["anderson shelter", "an anderson shelter"],
+    "clues": [
+      "Designed in 1938 by engineers William Paterson and Oscar Kerrison and named after Sir John Anderson, the minister in charge of air raid precautions.",
+      "Delivered in kits of six curved corrugated galvanised steel panels bolted together.",
+      "Families dug a four-foot-deep pit in their back garden and covered the arched steel roof with soil and turf.",
+      "Many households planted vegetables and flowers on top of the earth mound to disguise them and grow extra food.",
+      "Designed to hold up to six people during the Blitz, this backyard air-raid shelter protected British families from bomb blasts."
+    ],
+    "funFact": "While effective against blast shockwaves, they were notoriously damp, cold, and prone to flooding in rainy British weather."
+  },
+  {
+    "id": "what-med-7",
+    "topic": "Science & Inventions",
+    "subtopic": "Transport & Space",
+    "difficulty": "medium",
+    "answer": "Hubble Space Telescope",
+    "aliases": ["hubble", "hubble space telescope"],
+    "clues": [
+      "Launched into low Earth orbit aboard Space Shuttle Discovery in April 1990.",
+      "Named after an American astronomer who proved that galaxies exist beyond our Milky Way.",
+      "Shortly after launch, scientists discovered its primary mirror had a tiny manufacturing flaw that blurred images.",
+      "Astronauts carried out five servicing missions in space, starting in 1993, to fit corrective optics and upgrade instruments.",
+      "Orbiting high above Earth's distorting atmosphere, this famous space telescope captured iconic images like the Pillars of Creation."
+    ],
+    "funFact": "Its mirror defect was smaller than one-fiftieth the width of a human hair, yet enough to blur distant starlight."
+  },
+  {
+    "id": "what-med-8",
+    "topic": "Science & Inventions",
+    "subtopic": "Computing & Comms",
+    "difficulty": "medium",
+    "answer": "Printing Press",
+    "aliases": ["printing press", "gutenberg press", "movable type printing press"],
+    "clues": [
+      "Developed in Mainz, Germany around 1440 by a goldsmith named Johannes Gutenberg.",
+      "Adapted from screw presses used for making wine and olive oil, combined with durable metal movable type and oil-based ink.",
+      "Before this invention, European books had to be copied painstakingly by hand by scribes.",
+      "Its first major printed work in Europe was a 42-line Latin Bible produced in the 1450s.",
+      "This machine sparked an information revolution across Renaissance Europe by mass-producing books."
+    ],
+    "funFact": "Movable type had already been invented centuries earlier in China by Bi Sheng using ceramic and wooden characters."
+  },
+  {
+    "id": "what-med-9",
+    "topic": "Science & Inventions",
+    "subtopic": "Medicine & Biology",
+    "difficulty": "medium",
+    "answer": "Smallpox Vaccine",
+    "aliases": ["smallpox vaccine", "vaccine", "vaccination"],
+    "clues": [
+      "Developed in 1796 by Gloucestershire country doctor Edward Jenner.",
+      "He noticed that dairymaids who caught mild cowpox blisters from cattle never seemed to catch a far deadlier disease.",
+      "He tested his idea by inoculating eight-year-old James Phipps with fluid from Sarah Nelmes's cowpox blister.",
+      "Its name comes from 'vacca', the Latin word for cow.",
+      "This medical breakthrough eventually led to the complete global eradication of smallpox in 1980."
+    ],
+    "funFact": "Smallpox remains the only human infectious disease ever completely wiped out worldwide."
+  },
+  {
+    "id": "what-med-10",
+    "topic": "Science & Inventions",
+    "subtopic": "Transport & Space",
+    "difficulty": "medium",
+    "answer": "Stephenson's Rocket",
+    "aliases": ["rocket", "stephensons rocket", "stephenson's rocket"],
+    "clues": [
+      "Designed and built in Newcastle upon Tyne in 1829 by Robert Stephenson with input from his father George.",
+      "Constructed specifically to compete in the Rainhill Trials to choose a locomotive for the Liverpool and Manchester Railway.",
+      "Its multi-tubular boiler and blastpipe design generated far more steam and power than rival engines.",
+      "Painted bright yellow and black, it reached a then-astonishing top speed of around 30 mph.",
+      "This early steam locomotive set the blueprint for almost all future steam engines."
+    ],
+    "funFact": "Despite its fame for speed, its opening day in 1830 was marred when it fatally struck MP William Huskisson—the first widely reported railway passenger fatality."
+  },
+  {
+    "id": "what-hard-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Tiki-Taka",
+    "aliases": ["tiki taka", "tiki-taka"],
+    "clues": [
+      "Rooted in Johan Cruyff's positional play philosophy at Barcelona and popularised in Spain during the 2000s.",
+      "Spanish broadcaster Andrés Montes helped coin its rhythmic, onomatopoeic name during commentary at the 2006 World Cup.",
+      "It relies on constant movement, short one-touch triangles, and starving opponents of the ball rather than relying on physical height.",
+      "When possession is lost, players swarm immediately to win it back within seconds.",
+      "Perfected by Xavi, Andrés Iniesta, and Sergio Busquets, this passing style powered Spain and Pep Guardiola's Barcelona to dominance."
+    ],
+    "funFact": "During Spain's Euro 2012 final win over Italy, Spain completed more than 750 passes with nearly 90% accuracy."
+  },
+  {
+    "id": "what-hard-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Gegenpressing",
+    "aliases": ["gegenpressing", "counter pressing", "counter-pressing"],
+    "clues": [
+      "Developed in German football by coaches such as Ralf Rangnick and perfected at Borussia Dortmund and Liverpool.",
+      "Its German name literally translates into English as 'counter-pressing'.",
+      "The core principle is that the best time to win the ball back is immediately after losing it, while the opponent is still disorganised.",
+      "Rather than retreating into a defensive block, attackers and midfielders sprint as a pack to trap the ball carrier.",
+      "Jürgen Klopp famously called his high-intensity version of this tactic 'heavy metal football'."
+    ],
+    "funFact": "Klopp famously remarked that a good counter-press is better than any traditional number 10 playmaker because it wins the ball right next to goal."
+  },
+  {
+    "id": "what-hard-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Jabulani",
+    "aliases": ["jabulani", "the jabulani"],
+    "clues": [
+      "Manufactured by Adidas and unveiled in Cape Town in December 2009.",
+      "Its name means 'rejoice' in isiZulu, one of South Africa's official languages.",
+      "Made from eight thermally bonded 3D panels, it was engineered to be rounder and smoother than previous balls.",
+      "Goalkeepers and strikers complained fiercely that it swerved unpredictably in mid-air like a beach ball at altitude.",
+      "Used at the 2010 FIFA World Cup in South Africa, Diego Forlán mastered its knuckleball flight better than almost anyone."
+    ],
+    "funFact": "A gold-coloured version called the 'Jo'bulani' was produced exclusively for the final in Johannesburg."
+  },
+  {
+    "id": "what-hard-4",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Greek Fire",
+    "aliases": ["greek fire"],
+    "clues": [
+      "Developed in the Eastern Roman (Byzantine) Empire around the 7th century, credited to an engineer named Kallinikos.",
+      "Fired through pressurised bronze siphons mounted on the prows of Byzantine warships.",
+      "Its exact chemical recipe was a closely guarded state secret passed down only to emperors and select specialists.",
+      "Crucially, pouring water onto it failed to put it out—and often made it burn even more fiercely on the sea.",
+      "This terrifying incendiary weapon saved Constantinople from Arab naval sieges."
+    ],
+    "funFact": "Because the secret formula was guarded so tightly, the exact recipe was eventually lost to history after the Byzantine Empire declined."
+  },
+  {
+    "id": "what-hard-5",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "hard",
+    "answer": "Antikythera Mechanism",
+    "aliases": ["antikythera mechanism", "the antikythera mechanism"],
+    "clues": [
+      "Recovered in 1901 by sponge divers from an ancient Roman-era shipwreck off a small Greek island.",
+      "Dating to around the 2nd or 1st century BC, it consists of dozens of interlocking bronze gears housed in a wooden case.",
+      "X-ray and CT scans revealed inscriptions and dials on the front and back.",
+      "Turning a hand crank calculated lunar phases, solar and lunar eclipses, and the four-year cycle of the ancient Olympic Games.",
+      "Often described as the world's oldest known analogue computer, this ancient Greek geared device was found in a shipwreck."
+    ],
+    "funFact": "Clockwork gearwork of comparable mechanical complexity did not reappear in Europe for more than a thousand years."
+  },
+  {
+    "id": "what-hard-6",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "Caravel",
+    "aliases": ["caravel", "a caravel"],
+    "clues": [
+      "Developed by Portuguese shipbuilders in the 15th century under the sponsorship of Prince Henry the Navigator.",
+      "Lighter and more agile than bulky medieval cargo ships, with a shallow keel suited for exploring unfamiliar coastlines.",
+      "Often rigged with triangular lateen sails that allowed sailors to tack efficiently against headwinds.",
+      "Bartolomeu Dias, Vasco da Gama, and Christopher Columbus all relied on vessels of this type.",
+      "Two of Columbus's 1492 ships—the Niña and the Pinta—were fast exploration ships of this design."
+    ],
+    "funFact": "Before this ship design made sailing back north against Atlantic trade winds practical, European sailors feared passing Cape Bojador in West Africa."
+  },
+  {
+    "id": "what-hard-7",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "hard",
+    "answer": "Mulberry Harbour",
+    "aliases": ["mulberry harbour", "mulberry harbours", "mulberry"],
+    "clues": [
+      "Code-named artificial portable ports built in secret in Britain ahead of Operation Overlord in 1944.",
+      "Because heavily fortified French ports like Cherbourg could not be captured immediately, Allied engineers brought their own harbours across the Channel.",
+      "Constructed from massive hollow concrete caissons ('Phoenix' units), floating steel roadways ('Whales'), and sunken blockships.",
+      "Two were towed across the English Channel after 6 June 1944, though a severe storm wrecked the American one at Omaha Beach.",
+      "The British unit at Arromanches ('Port Winston') unloaded hundreds of thousands of troops and vehicles after D-Day."
+    ],
+    "funFact": "Parts of the concrete Phoenix caissons can still be seen resting offshore at Arromanches in Normandy today."
+  },
+  {
+    "id": "what-hard-8",
+    "topic": "Science & Inventions",
+    "subtopic": "Computing & Comms",
+    "difficulty": "hard",
+    "answer": "Difference Engine",
+    "aliases": ["difference engine", "the difference engine"],
+    "clues": [
+      "Designed in the 1820s by English mathematician Charles Babbage to eliminate human errors in mathematical and navigation tables.",
+      "Powered by a hand crank rather than electricity, it used thousands of precision brass and steel gear wheels.",
+      "It calculated polynomial functions automatically using the mathematical method of finite differences.",
+      "Funding disputes and machining costs meant Babbage never completed a full-scale working version during his lifetime.",
+      "Built to Babbage's original plans in 1991 for the Science Museum in London, it is a Victorian mechanical calculator."
+    ],
+    "funFact": "Babbage went on to design the even more ambitious Analytical Engine, for which Ada Lovelace wrote the first published computer algorithm."
+  },
+  {
+    "id": "what-hard-9",
+    "topic": "Science & Inventions",
+    "subtopic": "Transport & Space",
+    "difficulty": "hard",
+    "answer": "Marine Chronometer",
+    "aliases": ["marine chronometer", "chronometer", "h4"],
+    "clues": [
+      "Created to solve the deadly 18th-century navigation problem of calculating a ship's east-west longitude at sea.",
+      "Yorkshire carpenter and self-taught clockmaker John Harrison spent decades perfecting versions designated H1 through H4.",
+      "Unlike pendulum clocks, which went haywire on rolling ships, it kept accurate time across temperature swings and rough seas.",
+      "By comparing exact home-port time with local noon by the sun, navigators could calculate their exact longitude.",
+      "Harrison's pocket-watch-sized H4 design won recognition under the British Longitude Act."
+    ],
+    "funFact": "Captain James Cook carried a copy of Harrison's H4 (called K1) on his second Pacific voyage and praised it as 'our never-failing guide'."
+  },
+  {
+    "id": "what-hard-10",
+    "topic": "Science & Inventions",
+    "subtopic": "Medicine & Biology",
+    "difficulty": "hard",
+    "answer": "CRISPR",
+    "aliases": ["crispr", "crispr cas9", "crispr-cas9"],
+    "clues": [
+      "Originally discovered as a natural immune defence system that bacteria use to slice up invading viral DNA.",
+      "Its acronym stands for Clustered Regularly Interspaced Short Palindromic Repeats.",
+      "In 2012, Jennifer Doudna and Emmanuelle Charpentier showed how to programme it with a guide RNA and the Cas9 enzyme.",
+      "It acts like a pair of molecular scissors capable of cutting and editing specific sequences of DNA.",
+      "This revolutionary gene-editing tool won the 2020 Nobel Prize in Chemistry."
+    ],
+    "funFact": "In 2023, the UK became the first country in the world to approve a therapy based on this gene-editing tool to treat sickle-cell disease."
+  }
+]

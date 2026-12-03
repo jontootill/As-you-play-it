@@ -478,5 +478,485 @@
       "Spain lifted the trophy to become the first nation to simultaneously hold both the men's and women's World Cup titles."
     ],
     "funFact": "Spain had previously won the FIFA Women's World Cup in 2023 before adding the men's crown three years later."
+  },
+  {
+    "id": "when-hist-easy-1",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "easy",
+    "answer": "1066",
+    "aliases": ["1066"],
+    "clues": [
+      "This year began with the death of King Edward the Confessor in January, leaving England with a disputed succession.",
+      "Halley's Comet appeared in the spring sky and was widely seen as an ominous sign of coming upheaval.",
+      "Two major battles were fought on English soil within three weeks of each other in September and October.",
+      "King Harold Godwinson defeated Harald Hardrada in Yorkshire before marching south to face a Norman invasion.",
+      "William the Conqueror won the Battle of Hastings and was crowned King of England on Christmas Day."
+    ],
+    "funFact": "England actually had three different kings in this single calendar year: Edward the Confessor, Harold Godwinson, and William I."
+  },
+  {
+    "id": "when-hist-easy-2",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "easy",
+    "answer": "The Tudors",
+    "aliases": ["tudors", "the tudors", "tudor", "tudor era", "tudor period"],
+    "clues": [
+      "This royal dynasty came to power in England after the Wars of the Roses ended at Bosworth Field in 1485.",
+      "During this era, sea explorers like Francis Drake and Walter Raleigh sailed across the globe.",
+      "Religious upheaval saw England break away from the Catholic Church in Rome and dissolve its monasteries.",
+      "Five monarchs—Henry VII, Henry VIII, Edward VI, Mary I, and Elizabeth I—ruled during this 118-year period.",
+      "Famous for timber-framed houses, ruff collars, Henry VIII's six wives, and the defeat of the Spanish Armada."
+    ],
+    "funFact": "The Tudor rose combined the white rose of York and the red rose of Lancaster to symbolise peace between the rival houses."
+  },
+  {
+    "id": "when-hist-easy-3",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "The Victorian Era",
+    "aliases": ["victorian", "victorian era", "victorian period", "victorians", "the victorians"],
+    "clues": [
+      "This British period spanned from 1837 until the opening year of the 20th century in 1901.",
+      "Rapid railway expansion, steam-powered factories, and public health reforms transformed daily life in Britain.",
+      "Education became compulsory for children, replacing the harsh workhouses and factory shifts that many poor children endured.",
+      "The Great Exhibition of 1851 at the Crystal Palace showcased inventions from across the British Empire.",
+      "Named after the monarch who reigned for over 63 years alongside Prince Albert."
+    ],
+    "funFact": "Sending Christmas cards, decorating indoor Christmas trees, and eating fish and chips all became widespread British traditions during this era."
+  },
+  {
+    "id": "when-hist-easy-4",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "easy",
+    "answer": "1666",
+    "aliases": ["1666"],
+    "clues": [
+      "This year followed immediately after London's devastating Great Plague of 1665.",
+      "A long, hot, dry summer left London's tightly packed wooden houses dangerously vulnerable.",
+      "In the early hours of Sunday 2 September, a blaze broke out in Thomas Farriner's bakery on Pudding Lane.",
+      "Strong easterly winds fanned the flames for four days, destroying St Paul's Cathedral and over 13,000 houses.",
+      "This is the year of the Great Fire of London."
+    ],
+    "funFact": "Despite the massive destruction of property across the City of London, the officially recorded death toll from the fire was remarkably low."
+  },
+  {
+    "id": "when-hist-easy-5",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "1969",
+    "aliases": ["1969"],
+    "clues": [
+      "In March of this year, the supersonic airliner Concorde made its maiden test flight in Toulouse.",
+      "In August, hundreds of thousands of music fans gathered on a dairy farm in New York State for the Woodstock festival.",
+      "The Beatles performed their famous impromptu final public concert on the rooftop of Apple Corps in London.",
+      "On 20 July, millions of people around the world watched grainy black-and-white television pictures from the Sea of Tranquillity.",
+      "Neil Armstrong and Buzz Aldrin became the first humans to walk on the Moon during the Apollo 11 mission."
+    ],
+    "funFact": "The Apollo guidance computer that helped land astronauts on the Moon had far less processing power than a modern smartphone."
+  },
+  {
+    "id": "when-hist-easy-6",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "1945",
+    "aliases": ["1945"],
+    "clues": [
+      "In February of this year, Allied leaders Churchill, Roosevelt, and Stalin met at Yalta to plan post-war Europe.",
+      "In May, huge crowds celebrated Victory in Europe (VE) Day in London and across Allied nations.",
+      "In July, Clement Attlee's Labour Party won a landslide British general election, replacing Winston Churchill as Prime Minister.",
+      "Atomic bombs were dropped on Hiroshima and Nagasaki in August, leading to Japan's surrender.",
+      "This is the year World War II finally came to an end and the United Nations was founded."
+    ],
+    "funFact": "Future Queen Elizabeth II, then Princess Elizabeth, slipped out of Buckingham Palace in disguise with her sister Margaret to join the VE Day crowds."
+  },
+  {
+    "id": "when-hist-easy-7",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "easy",
+    "answer": "The Stone Age",
+    "aliases": ["stone age", "the stone age"],
+    "clues": [
+      "This vast prehistoric period lasted for millions of years before humans learned how to smelt metals.",
+      "It is divided by archaeologists into three stages: Palaeolithic, Mesolithic, and Neolithic.",
+      "Early humans lived largely as hunter-gatherers before farming and permanent villages began to appear near the end.",
+      "Cave paintings at Lascaux and early monuments like Skara Brae and Stonehenge date from this period.",
+      "Named because tools and weapons were crafted mainly from flint, chert, bone, and wood rather than metal."
+    ],
+    "funFact": "Britain was still connected to mainland Europe by a land bridge called Doggerland during much of this era."
+  },
+  {
+    "id": "when-hist-easy-8",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "easy",
+    "answer": "The Viking Age",
+    "aliases": ["viking age", "the viking age", "vikings", "the vikings"],
+    "clues": [
+      "In British and European history, this period is traditionally dated from a 793 raid on the monastery of Lindisfarne.",
+      "Seafaring warriors, traders, and settlers sailed from Scandinavia in fast, shallow-draft longships.",
+      "In England, they conquered northern and eastern territories known as the Danelaw, with York (Jorvik) as a major hub.",
+      "Explorers from this culture reached Iceland, Greenland, and even Newfoundland in North America centuries before Columbus.",
+      "Traditionally seen as ending in England in 1066 after the Battle of Stamford Bridge, this is the era of the Norse raiders."
+    ],
+    "funFact": "Despite popular cartoons and films, there is no historical evidence that warriors from this era ever wore horns on their battle helmets."
+  },
+  {
+    "id": "when-hist-easy-9",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "1914",
+    "aliases": ["1914"],
+    "clues": [
+      "On 28 June of this year, Archduke Franz Ferdinand of Austria was assassinated in Sarajevo.",
+      "A web of European alliances rapidly pulled major powers into conflict during July and early August.",
+      "Britain declared war on Germany on 4 August after German troops invaded neutral Belgium.",
+      "By autumn, armies had dug vast networks of trenches stretching from the Swiss border to the North Sea.",
+      "This is the year World War I began—and when the famous Christmas Truce took place in No Man's Land."
+    ],
+    "funFact": "Many soldiers and politicians in August of this year genuinely believed the war would be 'over by Christmas'."
+  },
+  {
+    "id": "when-hist-easy-10",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "easy",
+    "answer": "1912",
+    "aliases": ["1912"],
+    "clues": [
+      "In January of this year, British explorer Robert Falcon Scott reached the South Pole, only to find Roald Amundsen had beaten him there.",
+      "In China, the Qing dynasty formally ended, bringing over 2,000 years of imperial rule to a close.",
+      "On 10 April, a massive White Star Line ocean liner set out from Southampton on its maiden voyage.",
+      "Four nights later, the ship struck an iceberg in the North Atlantic and sank in the early hours of 15 April.",
+      "This is the year the RMS Titanic sank."
+    ],
+    "funFact": "Following this disaster, international maritime rules were overhauled to require enough lifeboats for every person on board and 24-hour radio watches."
+  },
+  {
+    "id": "when-hist-med-1",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "The Stuarts",
+    "aliases": ["stuarts", "the stuarts", "stuart", "stuart era", "stuart period"],
+    "clues": [
+      "This royal era in England began in 1603 when the Union of the Crowns brought a Scottish monarch south to London.",
+      "Early in this period, a group of Catholic conspirators tried to blow up Parliament in the Gunpowder Plot of 1605.",
+      "Clashes between the monarchy and Parliament led to the English Civil War, the execution of Charles I, and a brief republic.",
+      "After the monarchy was restored in 1660, London endured both the Great Plague and the Great Fire.",
+      "Spanning monarchs from James I to Queen Anne (1603–1714), this is the royal house that followed the Tudors."
+    ],
+    "funFact": "The modern British Union Flag design originated at the start of this era to combine the crosses of St George and St Andrew."
+  },
+  {
+    "id": "when-hist-med-2",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "medium",
+    "answer": "The Bronze Age",
+    "aliases": ["bronze age", "the bronze age"],
+    "clues": [
+      "This ancient era began when metalworkers discovered how to smelt copper and alloy it with tin.",
+      "Long-distance trade networks flourished across Europe and the Mediterranean to supply scarce tin deposits like those in Cornwall.",
+      "The Mycenaean civilisation in Greece, the Hittite Empire, and Egypt's New Kingdom all thrived during this period.",
+      "In Britain, round barrow burials, gold lunulae, and later phases of Stonehenge date from this era.",
+      "Sitting between the Stone Age and the Iron Age, this era is named after a tough copper-tin alloy."
+    ],
+    "funFact": "Around 1200 BC, several major eastern Mediterranean civilisations collapsed within a few decades in what historians call the Late Bronze Age Collapse."
+  },
+  {
+    "id": "when-hist-med-3",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "1215",
+    "aliases": ["1215"],
+    "clues": [
+      "Heavy taxes, lost lands in France, and quarrels with the Pope left England's king deeply unpopular with his barons.",
+      "Rebel barons seized London in May of this year, forcing the king to negotiate.",
+      "In June, royal officials and rebel leaders met at Runnymede, a water-meadow beside the River Thames.",
+      "King John pressed his Great Seal onto a landmark charter limiting royal power.",
+      "This is the year Magna Carta was sealed."
+    ],
+    "funFact": "Pope Innocent III actually annulled the charter just ten weeks later, sparking a civil war, though later kings reissued it."
+  },
+  {
+    "id": "when-hist-med-4",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "medium",
+    "answer": "The Industrial Revolution",
+    "aliases": ["industrial revolution", "the industrial revolution"],
+    "clues": [
+      "Beginning in Britain in the mid-to-late 18th century, this transformation shifted work from hand tools to powered machines.",
+      "James Watt's improved steam engine and Richard Arkwright's water frame revolutionised textile mills in Lancashire and the Midlands.",
+      "Canals, macadam roads, and later steam railways linked coal mines, factories, and ports.",
+      "Millions of people moved from rural farming villages into rapidly growing mill towns and cities.",
+      "This major economic and technological shift turned Britain into the 'workshop of the world'."
+    ],
+    "funFact": "Standardised railway time had to be introduced across Britain during this period because local towns previously set their clocks by their own local sunrise."
+  },
+  {
+    "id": "when-hist-med-5",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "medium",
+    "answer": "1989",
+    "aliases": ["1989"],
+    "clues": [
+      "In March of this year, British computer scientist Tim Berners-Lee submitted his initial proposal for the World Wide Web at CERN.",
+      "Peaceful revolutions swept across Poland, Hungary, Czechoslovakia, and Romania during the autumn.",
+      "In October, East Germany's long-time leader Erich Honecker resigned amid mass protests.",
+      "On 9 November, confused border announcements led thousands of jubilant citizens to gather at checkpoints in Berlin.",
+      "This is the year the Berlin Wall fell."
+    ],
+    "funFact": "People chipped away chunks of concrete with hammers and chisels—nicknamed 'Mauerspechte' (wall woodpeckers)—as souvenirs."
+  },
+  {
+    "id": "when-hist-med-6",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "The Renaissance",
+    "aliases": ["renaissance", "the renaissance"],
+    "clues": [
+      "Originating in wealthy Italian city-states such as Florence in the 14th century before spreading across Europe.",
+      "Scholars and artists rediscovered classical Greek and Roman literature, philosophy, and proportion.",
+      "Johannes Gutenberg's movable-type printing press helped spread new ideas rapidly across the continent.",
+      "Artists developed linear perspective, realistic human anatomy, and oil painting techniques.",
+      "Meaning 'rebirth' in French, this cultural movement produced Leonardo da Vinci, Michelangelo, and Raphael."
+    ],
+    "funFact": "Wealthy banking families like the Medici in Florence acted as major patrons, funding many of its greatest artworks and buildings."
+  },
+  {
+    "id": "when-hist-med-7",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "medium",
+    "answer": "1944",
+    "aliases": ["1944"],
+    "clues": [
+      "In January of this year, Soviet forces finally ended the devastating 872-day Siege of Leningrad.",
+      "In May, Allied forces broke through the Gustav Line in Italy after the Battle of Monte Cassino.",
+      "On 6 June, General Dwight D. Eisenhower launched Operation Overlord across the English Channel.",
+      "Allied troops landed on five Normandy beaches—Utah, Omaha, Gold, Juno, and Sword.",
+      "This is the year of the D-Day landings and the liberation of Paris."
+    ],
+    "funFact": "Deception plans using inflatable dummy tanks and fake radio traffic convinced German commanders the main invasion would hit Calais instead."
+  },
+  {
+    "id": "when-hist-med-8",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "medium",
+    "answer": "Roman Britain",
+    "aliases": ["roman britain", "romans", "the romans", "roman era", "roman period"],
+    "clues": [
+      "This period in British history began in earnest with Emperor Claudius's invasion in AD 43 and lasted nearly four centuries.",
+      "Straight paved roads, walled towns like Londinium and Eboracum, underfloor heating (hypocausts), and bathhouses appeared.",
+      "Queen Boudica of the Iceni led a fierce rebellion in AD 60–61 that burned Colchester, London, and St Albans.",
+      "Two northern frontier barriers—Hadrian's Wall and the Antonine Wall—were constructed during this era.",
+      "Ending around AD 410 when legions withdrew to defend the crumbling empire, this is the era of Roman rule in Britain."
+    ],
+    "funFact": "Roman soldiers stationed at Vindolanda wrote letters home asking for warm socks and underpants to cope with the northern British weather."
+  },
+  {
+    "id": "when-hist-med-9",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "medium",
+    "answer": "1588",
+    "aliases": ["1588"],
+    "clues": [
+      "Tensions between Protestant England and Catholic Spain boiled over following privateering raids and the execution of Mary, Queen of Scots.",
+      "King Philip II assembled a massive fleet of around 130 ships commanded by the Duke of Medina Sidonia.",
+      "English commanders including Lord Howard of Effingham and Sir Francis Drake harried the crescent formation in the Channel.",
+      "Fireships sent into the anchored fleet at Calais scattered the Spanish formation before the Battle of Gravelines.",
+      "Severe Atlantic storms wrecked dozens of retreating ships around Scotland and Ireland as England defeated the Spanish Armada."
+    ],
+    "funFact": "Queen Elizabeth I delivered her famous Tilbury speech ('I know I have the body of a weak and feeble woman...') to troops expecting an invasion."
+  },
+  {
+    "id": "when-hist-med-10",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "medium",
+    "answer": "The Georgian Era",
+    "aliases": ["georgian", "georgian era", "georgian period", "georgians", "the georgians"],
+    "clues": [
+      "Spanning from 1714 to 1830 (or 1837 including William IV), this British era began when the House of Hanover inherited the throne.",
+      "Britain lost its thirteen American colonies during this period, while expanding power in India and Australia.",
+      "It saw the Jacobite risings of 1715 and 1745, the Napoleonic Wars, and the Battles of Trafalgar and Waterloo.",
+      "Elegant symmetrical townhouses, crescents in Bath, and novels by Jane Austen defined its upper-class culture.",
+      "Named after four successive British kings sharing the same first name."
+    ],
+    "funFact": "During the final decade of this era, the future King George IV ruled as Prince Regent while his father George III was too ill to govern."
+  },
+  {
+    "id": "when-hist-hard-1",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "The Wars of the Roses",
+    "aliases": ["wars of the roses", "war of the roses", "the war of the roses"],
+    "clues": [
+      "Fought intermittently between 1455 and 1487, this English dynastic conflict grew out of weak kingship under Henry VI and noble rivalries.",
+      "Two rival branches of the royal House of Plantagenet battled for control of the English throne.",
+      "Key clashes included St Albans, Towton—the bloodiest battle ever fought on English soil—Tewkesbury, and Bosworth.",
+      "Richard Neville, Earl of Warwick, earned the nickname 'the Kingmaker' for switching sides and deposing two kings.",
+      "Symbolised by rival white and red floral badges, this civil war pitted the Houses of York and Lancaster against each other."
+    ],
+    "funFact": "The name 'Wars of the Roses' was not used at the time—it was popularised centuries later by writers like William Shakespeare and Sir Walter Scott."
+  },
+  {
+    "id": "when-hist-hard-2",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "1348",
+    "aliases": ["1348", "1349"],
+    "clues": [
+      "Having arrived in Mediterranean ports aboard merchant ships from Asia the previous year, a devastating epidemic swept north across Europe.",
+      "In the summer of this year, it reached the Dorset port of Melcombe Regis (Weymouth) in southern England.",
+      "Carried largely by fleas living on black rats and through airborne spread, it wiped out roughly a third to half of England's population.",
+      "Severe labour shortages afterwards helped weaken feudal serfdom and gave surviving peasants higher wages.",
+      "This is the year the Black Death arrived in England."
+    ],
+    "funFact": "Parliament passed the Statute of Labourers in 1351 trying—unsuccessfully—to freeze peasant wages at pre-plague levels."
+  },
+  {
+    "id": "when-hist-hard-3",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "hard",
+    "answer": "The Iron Age",
+    "aliases": ["iron age", "the iron age"],
+    "clues": [
+      "In Britain, this prehistoric era lasted from roughly 800 BC until the Roman conquest in AD 43.",
+      "Because ore for this metal was far more common than tin, stronger tools, ploughshares, and weapons became widely available.",
+      "Communities built massive earthen hillforts such as Maiden Castle in Dorset for defence, trade, and gathering.",
+      "People lived in thatched roundhouses and belonged to Celtic-speaking tribal groups like the Iceni and Brigantes.",
+      "The final prehistoric age before written Roman records in Britain, named after the metal that replaced bronze."
+    ],
+    "funFact": "Gold coins began to be minted in Britain for the first time during the later part of this era."
+  },
+  {
+    "id": "when-hist-hard-4",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "hard",
+    "answer": "The Edwardian Era",
+    "aliases": ["edwardian", "edwardian era", "edwardian period", "edwardians", "the edwardians"],
+    "clues": [
+      "This brief British period spanned the first decade of the 20th century, from 1901 to 1910.",
+      "Early motor cars, electric trams, telephones, and silent cinemas began changing everyday street life.",
+      "Emmeline Pankhurst founded the Women's Social and Political Union (the Suffragettes) in 1903 to campaign for votes for women.",
+      "David Lloyd George's 'People's Budget' of 1909 introduced old-age pensions and sparked a constitutional clash with the House of Lords.",
+      "Sandwiched between the Victorian age and World War I, this era is named after Queen Victoria's eldest son, King Edward VII."
+    ],
+    "funFact": "Because Edward VII had waited until age 59 to become king, he brought a much more sociable, fashion-conscious mood to court than his mother's long mourning."
+  },
+  {
+    "id": "when-hist-hard-5",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "1649",
+    "aliases": ["1649"],
+    "clues": [
+      "Following the Second English Civil War, Parliament's New Model Army purged moderate MPs in 'Pride's Purge'.",
+      "A special High Court of Justice put the reigning monarch on trial in Westminster Hall for treason against his own people.",
+      "On a freezing 30 January, the king wore two shirts so he would not shiver and appear afraid before the crowd outside Banqueting House.",
+      "King Charles I was beheaded in Whitehall, and the monarchy and House of Lords were abolished.",
+      "This is the year England became a republic (the Commonwealth) after the execution of Charles I."
+    ],
+    "funFact": "For eleven years following this execution—known as the Interregnum—England had no king until Charles II was restored in 1660."
+  },
+  {
+    "id": "when-hist-hard-6",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "hard",
+    "answer": "The Cold War",
+    "aliases": ["cold war", "the cold war"],
+    "clues": [
+      "Lasting roughly from 1947 until 1991, this global standoff never erupted into direct full-scale military combat between its two main rivals.",
+      "Winston Churchill warned early on that an 'Iron Curtain' had descended across Europe.",
+      "It drove the Space Race, nuclear arms stockpiling, espionage, and proxy conflicts in Korea, Vietnam, and Afghanistan.",
+      "Tensions peaked during the 13-day Cuban Missile Crisis in October 1962.",
+      "Ending with the collapse of the Soviet Union in 1991, this was the ideological struggle between the United States and the USSR."
+    ],
+    "funFact": "The term was popularised in 1945 by British writer George Orwell in an essay reflecting on the atomic bomb."
+  },
+  {
+    "id": "when-hist-hard-7",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "1492",
+    "aliases": ["1492"],
+    "clues": [
+      "In January of this year, Granada—the last Muslim emirate on the Iberian Peninsula—surrendered to Ferdinand and Isabella.",
+      "Spanish monarchs ordered the Alhambra Decree, expelling practising Jews from Spain.",
+      "In August, three ships—the Niña, the Pinta, and the Santa María—sailed west from Palos de la Frontera.",
+      "On 12 October, sailors sighted an island in the Bahamas, mistaking it for the East Indies.",
+      "This is the year Christopher Columbus made his first voyage across the Atlantic to the Americas."
+    ],
+    "funFact": "Columbus never actually set foot on the mainland of modern-day United States, landing instead in the Caribbean and later Central and South America."
+  },
+  {
+    "id": "when-hist-hard-8",
+    "topic": "History",
+    "subtopic": "Ancient History",
+    "difficulty": "hard",
+    "answer": "44 BC",
+    "aliases": ["44 bc", "44bce", "44 bce"],
+    "clues": [
+      "Earlier in this year, Rome's most powerful general was named 'dictator in perpetuity', alarming traditional republicans.",
+      "He introduced major reforms including the 365-day Julian calendar with a leap year every four years.",
+      "A group of around 60 Roman senators, led by Gaius Cassius Longinus and Marcus Junius Brutus, conspired against him.",
+      "Ignoring warnings from a soothsayer and his wife Calpurnia, he attended a Senate meeting at the Theatre of Pompey on 15 March.",
+      "This is the year Julius Caesar was assassinated on the Ides of March."
+    ],
+    "funFact": "Contrary to Shakespeare's famous line 'Et tu, Brute?', ancient Roman historians recorded that Caesar either died silently or spoke in Greek."
+  },
+  {
+    "id": "when-hist-hard-9",
+    "topic": "History",
+    "subtopic": "Modern History",
+    "difficulty": "hard",
+    "answer": "1928",
+    "aliases": ["1928"],
+    "clues": [
+      "In Britain, the Representation of the People (Equal Franchise) Act finally granted women the vote on the exact same terms as men at age 21.",
+      "In November, Disney released 'Steamboat Willie', introducing Mickey Mouse with synchronised sound.",
+      "In September, a Scottish bacteriologist returned from holiday to his cluttered laboratory at St Mary's Hospital in London.",
+      "He noticed a mould (Penicillium notatum) growing on a petri dish that had killed surrounding Staphylococcus bacteria.",
+      "This is the year Alexander Fleming discovered penicillin."
+    ],
+    "funFact": "Penicillin was difficult to purify in large quantities until Howard Florey and Ernst Chain developed mass-production methods during World War II."
+  },
+  {
+    "id": "when-hist-hard-10",
+    "topic": "History",
+    "subtopic": "Medieval & Early Modern",
+    "difficulty": "hard",
+    "answer": "1707",
+    "aliases": ["1707"],
+    "clues": [
+      "Scotland's disastrous financial losses from the Darien scheme in Panama left the Scottish economy under severe strain.",
+      "Although England and Scotland had shared a monarch since 1603, they still had separate parliaments.",
+      "Negotiators agreed on the Acts of Union, merging the English and Scottish parliaments into a single Parliament at Westminster.",
+      "Scotland kept its own distinct legal system, education system, and Presbyterian Church.",
+      "Under Queen Anne, this is the year England and Scotland formally united to create the Kingdom of Great Britain."
+    ],
+    "funFact": "Daniel Defoe, author of Robinson Crusoe, actually worked in Edinburgh as a secret English government agent promoting the union."
   }
 ]
