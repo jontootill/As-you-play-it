@@ -1918,5 +1918,325 @@
       "This Thames-side meadow is famous as the birthplace of Magna Carta."
     ],
     "funFact": "Magna Carta was actually written in Latin on sheepskin parchment, and King John did not sign it with a pen—he stamped it with his wax Great Seal."
+  },
+  {
+    "id": "where-stad-med-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Deepdale",
+    "aliases": ["deepdale"],
+    "clues": [
+      "Used for football continuously since 1875–1878, it is widely recognised as the oldest continuously used major football stadium in the world.",
+      "Located in Preston, Lancashire, its three modern stands bear the names of club legends Sir Tom Finney, Bill Shankly, and Alan Kelly.",
+      "Giant portraits of Finney, Shankly, and Kelly are woven directly into the coloured seating across the stands.",
+      "With a capacity of 23,408, it previously housed the National Football Museum before its move to Manchester.",
+      "It is the home stadium of Preston North End."
+    ],
+    "funFact": "The famous Splash statue of Sir Tom Finney sliding through a puddle at Stamford Bridge stands directly outside the stadium."
+  },
+  {
+    "id": "where-stad-med-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Craven Cottage",
+    "aliases": ["craven cottage"],
+    "clues": [
+      "Sitting right beside the banks of the River Thames in west London, this ground has been its club's home since 1896.",
+      "Its historic brick Johnny Haynes Stand and pavilion—designed by renowned stadium architect Archibald Leitch—are Grade II listed.",
+      "Players emerge from a traditional corner pavilion featuring a famous balcony overlooking the pitch.",
+      "Its modernised Riverside Stand looks directly out over the Thames towards Putney.",
+      "With a capacity of around 28,000, it is the home ground of Fulham FC."
+    ],
+    "funFact": "The site originally housed a royal hunting lodge built in 1780 by William Craven, the 6th Baron Craven."
+  },
+  {
+    "id": "where-stad-med-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Elland Road",
+    "aliases": ["elland road"],
+    "clues": [
+      "Opened in 1897, it was originally home to a rugby club before its current football tenants moved in during 1919.",
+      "Statues of legendary manager Don Revie and captain Billy Bremner stand outside the ground.",
+      "Known for fierce, deafening atmospheres where supporters belt out 'Marching On Together' before kick-off.",
+      "With a capacity of 37,633, it is the largest football stadium in Yorkshire.",
+      "It is the home stadium of Leeds United."
+    ],
+    "funFact": "Before moving here in 1919, the newly formed Leeds United initially played briefly at Midland Road before taking over this venue."
+  },
+  {
+    "id": "where-stad-med-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Hill Dickinson Stadium",
+    "aliases": ["hill dickinson stadium", "bramley-moore dock", "everton stadium"],
+    "clues": [
+      "Constructed on a historic former dockland site beside the River Mersey in Liverpool, opening for the 2025–26 season.",
+      "With a capacity of 52,769, it replaced its club's beloved home of 133 years, Goodison Park.",
+      "Its dramatic brick-and-steel roof blends Victorian dockland heritage with a steep 13,000-seat South Stand.",
+      "Selected as a host venue for UEFA Euro 2028, it is the sixth-largest ground in the 2026–27 Premier League.",
+      "Located at Bramley-Moore Dock, it is the waterfront home stadium of Everton FC."
+    ],
+    "funFact": "Engineers carefully preserved the historic Grade II listed hydraulic tower and cobbled dock walls inside the stadium plaza."
+  },
+  {
+    "id": "where-stad-med-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Selhurst Park",
+    "aliases": ["selhurst park"],
+    "clues": [
+      "Opened in 1924 in south London and designed by Archibald Leitch, it holds just over 25,000 spectators.",
+      "Charlton Athletic shared the ground from 1985 to 1991, followed by Wimbledon from 1991 to 2003.",
+      "Its vocal supporters gather in the Holmesdale Road End, while a bald eagle traditionally flies across the pitch before matches.",
+      "It doubled as AFC Richmond's home ground, Nelson Road, in the hit TV series 'Ted Lasso'.",
+      "It is the home stadium of Crystal Palace."
+    ],
+    "funFact": "Until modern renovations, a Sainsbury's supermarket was famously built directly into the back of one of its stands."
+  },
+  {
+    "id": "where-stad-med-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Bramall Lane",
+    "aliases": ["bramall lane"],
+    "clues": [
+      "Opened in 1855, it is the oldest major stadium in the world still hosting professional association football matches.",
+      "Originally built as a cricket ground, it hosted an England vs Australia Test match in 1902 as well as the world's first floodlit football match in 1878.",
+      "Located in Sheffield with a capacity of around 32,050, its home end is known as The Kop.",
+      "Fans sing 'The Greasy Chip Butty Song' before every home match.",
+      "It is the home stadium of Sheffield United."
+    ],
+    "funFact": "It is one of only two grounds in England—alongside The Oval—to have hosted England football internationals, an FA Cup final, and an England Test cricket match."
+  },
+  {
+    "id": "where-stad-med-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "City Ground",
+    "aliases": ["city ground", "the city ground"],
+    "clues": [
+      "Opened in 1898 on the banks of the River Trent in West Bridgford, Nottinghamshire.",
+      "It sits less than 300 yards across the river from Meadow Lane, home of Notts County—making them the two closest professional grounds in England.",
+      "Its stands include the Brian Clough Stand and the Trent End, with a capacity of 31,212.",
+      "Supporters sing 'Mull of Kintyre' before home fixtures.",
+      "It is the home stadium of Nottingham Forest."
+    ],
+    "funFact": "Despite its name, the stadium actually sits just outside Nottingham's official city boundary inside the borough of Rushcliffe."
+  },
+  {
+    "id": "where-stad-med-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Stadium of Light",
+    "aliases": ["stadium of light"],
+    "clues": [
+      "Opened in 1997 on the former site of the Wearmouth Colliery along the banks of the River Wear.",
+      "Its name pays tribute to the Davy safety lamps carried underground by north-east coal miners.",
+      "Holding 48,095 fans, it replaced Roker Park as its club's home.",
+      "A giant replica miner's lamp stands outside the ground.",
+      "It is the home stadium of Sunderland AFC."
+    ],
+    "funFact": "When it opened in 1997 with 42,000 seats, it was the largest new club stadium built in England since Maine Road in 1923."
+  },
+  {
+    "id": "where-stad-med-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Ewood Park",
+    "aliases": ["ewood park"],
+    "clues": [
+      "Opened in 1882 beside the River Darwen in east Lancashire, it is one of the oldest grounds in the English Football League.",
+      "Rebuilt heavily in the 1990s with funding from local steelworks benefactor Jack Walker, whose name adorns the main stand.",
+      "With a capacity of 31,367, it hosted Premier League title celebrations in 1995.",
+      "Its stands include the Ronnie Clayton Blackburn End and the Darwen End.",
+      "It is the home stadium of Blackburn Rovers."
+    ],
+    "funFact": "Despite being located in a town rather than a city, its capacity of over 31,000 is larger than several Premier League stadiums."
+  },
+  {
+    "id": "where-stad-med-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Portman Road",
+    "aliases": ["portman road"],
+    "clues": [
+      "Football has been played on this Suffolk ground since 1884, making it one of England's longest-serving venues.",
+      "Statues of legendary World Cup-winning England managers Sir Alf Ramsey and Sir Bobby Robson stand outside the stadium.",
+      "Famous for its steep Sir Bobby Robson Stand (North Stand) and Sir Alf Ramsey Stand (South Stand).",
+      "With a capacity of just over 30,000, it never saw a home defeat in European competition across 31 UEFA matches.",
+      "It is the home stadium of Ipswich Town."
+    ],
+    "funFact": "Ipswich Town's 31-match unbeaten home record in European competitions remains one of the longest in UEFA history."
+  },
+  {
+    "id": "where-stad-hard-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Racecourse Ground",
+    "aliases": ["racecourse ground", "stok cae ras", "the racecourse"],
+    "clues": [
+      "Located in north-east Wales, sports have been played on this site since 1807 and football since 1864—making it the world's oldest international football stadium still in use.",
+      "It hosted Wales's very first home international football match against Scotland in 1877.",
+      "Owned by a local university for years before being bought back by the football club under Hollywood ownership.",
+      "Currently undergoing major redevelopment with a new Kop Stand to boost its roughly 10,771 capacity.",
+      "Located in north Wales, it is the home stadium of Wrexham AFC."
+    ],
+    "funFact": "It holds the Guinness World Record as the oldest international stadium in the world still hosting international matches."
+  },
+  {
+    "id": "where-stad-hard-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Highbury",
+    "aliases": ["highbury", "arsenal stadium"],
+    "clues": [
+      "Opened in 1913 in north London on land leased from St John's College of Divinity, before closing its doors as a football stadium in 2006.",
+      "Its famous Art Deco East and West Stands were Grade II listed and preserved when the site was converted into residential apartments.",
+      "Renowned for its immaculate bowling-green pitch—narrower than most Premier League surfaces—and a famous marble hall entrance.",
+      "Its Clock End gave its name to the southern terrace.",
+      "It was the historic home of Arsenal for 93 years before their move to the Emirates Stadium."
+    ],
+    "funFact": "When converted into luxury flats ('Highbury Square'), the former pitch area was transformed into a landscaped communal garden."
+  },
+  {
+    "id": "where-stad-hard-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Kenilworth Road",
+    "aliases": ["kenilworth road"],
+    "clues": [
+      "Opened in 1905 in Bedfordshire, this tightly packed 12,000-seat ground is wedged right among rows of Victorian terraced houses.",
+      "Visiting supporters famously enter the Oak Road End via a narrow staircase tucked directly between neighbouring residential houses.",
+      "Between 1985 and 1991, it operated a controversial artificial plastic pitch and banned away supporters.",
+      "Its compact size and old-school executive boxes went viral worldwide when its club reached the Premier League in 2023.",
+      "It is the famous compact home stadium of Luton Town."
+    ],
+    "funFact": "When Luton Town played in the 2023–24 Premier League, it became the smallest stadium ever to host a Premier League match."
+  },
+  {
+    "id": "where-stad-hard-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Fratton Park",
+    "aliases": ["fratton park"],
+    "clues": [
+      "Opened in 1899 on Portsea Island, it is the only ground in English professional football not located on the mainland of Great Britain.",
+      "Its mock-Tudor gabled entrance facade—designed by Archibald Leitch—is one of the most distinctive exteriors in British football.",
+      "With a capacity of around 20,867, it is famous for its raucous atmosphere and the 'Pompey Chimes'.",
+      "It hosted football matches during the 1948 London Olympic Games.",
+      "It is the south-coast home stadium of Portsmouth FC."
+    ],
+    "funFact": "Because Portsea Island is separated from the Hampshire mainland by a narrow tidal channel, away fans literally cross onto an island to watch matches there."
+  },
+  {
+    "id": "where-stad-hard-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "The Hawthorns",
+    "aliases": ["the hawthorns", "hawthorns"],
+    "clues": [
+      "Opened in September 1900 in the West Midlands, it was the first Football League ground built in the 20th century.",
+      "Sitting 551 feet (168 metres) above sea level, it is the highest stadium above sea level of all 92 Premier League and EFL clubs.",
+      "Its name comes from the hawthorn bushes that had to be cleared from the site before construction.",
+      "With a capacity of 26,850, it features the Astle Gates honouring striker Jeff Astle.",
+      "It is the home stadium of West Bromwich Albion."
+    ],
+    "funFact": "In 2002, it became the very first ground to host a Premier League match on a Sunday in August—and the first to use goal-line technology in 2013."
+  },
+  {
+    "id": "where-stad-hard-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Molineux",
+    "aliases": ["molineux", "molineux stadium"],
+    "clues": [
+      "Opened in 1889 in the West Midlands on land once occupied by Molineux House, holding 31,750 spectators.",
+      "In the 1950s, it pioneered European club football by hosting famous floodlit friendly victories against Honvéd and Spartak Moscow.",
+      "Its stands include the Billy Wright Stand, Stan Cullis Stand, Jack Harris Stand, and Steve Bull Stand.",
+      "A statue of Billy Wright—the first footballer in the world to earn 100 international caps—stands outside.",
+      "It is the gold-and-black home stadium of Wolverhampton Wanderers."
+    ],
+    "funFact": "Those famous 1950s floodlit friendlies at this ground directly inspired French newspaper L'Équipe to help launch the European Cup in 1955."
+  },
+  {
+    "id": "where-stad-hard-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Goodison Park",
+    "aliases": ["goodison park"],
+    "clues": [
+      "Opened in 1892 in Walton, Liverpool, it was the first purpose-built major football stadium in England.",
+      "Nicknamed 'The Grand Old Lady', it was the only English club ground to host a semi-final at the 1966 FIFA World Cup.",
+      "St Luke's Church sits tucked famously into the corner between the Main Stand and the Gwladys Street End.",
+      "It hosted more top-flight league matches than any other stadium in England before its men's team relocated to Bramley-Moore Dock in 2025.",
+      "It was Everton's beloved home stadium for 133 years."
+    ],
+    "funFact": "Rather than being demolished after Everton's men moved to the waterfront, the ground was retained as the permanent home of Everton Women."
+  },
+  {
+    "id": "where-stad-hard-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Vitality Stadium",
+    "aliases": ["vitality stadium", "dean court"],
+    "clues": [
+      "Originally opened in 1910 in Boscombe on land donated by the Cooper-Dean family, and long known as Dean Court.",
+      "In 2001, the entire pitch was rotated by 90 degrees during a major rebuild.",
+      "Two of its stands are named after club legends Steve Fletcher and Ted MacDougall.",
+      "With a capacity of around 11,300 to 12,350, it is the smallest stadium in the 2026–27 Premier League.",
+      "It is the home stadium of AFC Bournemouth."
+    ],
+    "funFact": "Before moving to this site in 1910, the club played on a nearby pitch that was dug up every summer for market gardening."
+  },
+  {
+    "id": "where-stad-hard-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Coventry Building Society Arena",
+    "aliases": ["coventry building society arena", "cbs arena", "ricoh arena"],
+    "clues": [
+      "Opened in August 2005 in the West Midlands to replace Highfield Road, holding 32,609 spectators.",
+      "Formerly known as the Ricoh Arena, it hosted Olympic football matches during London 2012 as well as Premiership rugby.",
+      "Statues of Jimmy Hill and 1987 FA Cup-winning co-managers George Curtis and John Sillett stand outside.",
+      "In 2026–27, it hosted Premier League football for the very first time following its club's return to the top flight after 25 years.",
+      "Known locally as the CBS Arena, it is the home stadium of Coventry City."
+    ],
+    "funFact": "Because the club initially did not own the stadium, rent disputes temporarily forced them into groundshares at Northampton Town and Birmingham City before owner Doug King bought the venue in 2025."
+  },
+  {
+    "id": "where-stad-hard-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Loftus Road",
+    "aliases": ["loftus road", "matrade loftus road"],
+    "clues": [
+      "Opened in 1904 in Shepherd's Bush, west London, holding 18,439 spectators in a tight, steep four-sided bowl.",
+      "Rugby union club London Wasps and Premier League club Fulham both temporarily shared the ground in the early 2000s.",
+      "Known for placing fans remarkably close to the touchline, creating an intimidating atmosphere on night games.",
+      "Its four stands are the South Africa Road Stand, Ellerslie Road Stand, Loftus Road Stand, and School End.",
+      "It is the west London home stadium of Queens Park Rangers."
+    ],
+    "funFact": "In 1981, it became the first stadium in British professional football to install an artificial Omniturf plastic pitch."
   }
 ]

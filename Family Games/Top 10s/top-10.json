@@ -1,0 +1,1578 @@
+[
+  {
+    "id": "top10-us-states-area-easy-1",
+    "category": "Geography",
+    "title": "Top 10 largest US states by total area",
+    "difficulty": "easy",
+    "source": "US Census Bureau",
+    "year": 2010,
+    "metricLabel": "square miles",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Alaska",
+        "aliases": [
+          "alaska"
+        ],
+        "value": 665384
+      },
+      {
+        "rank": 2,
+        "answer": "Texas",
+        "aliases": [
+          "texas"
+        ],
+        "value": 268596
+      },
+      {
+        "rank": 3,
+        "answer": "California",
+        "aliases": [
+          "california"
+        ],
+        "value": 163695
+      },
+      {
+        "rank": 4,
+        "answer": "Montana",
+        "aliases": [
+          "montana"
+        ],
+        "value": 147040
+      },
+      {
+        "rank": 5,
+        "answer": "New Mexico",
+        "aliases": [
+          "new mexico"
+        ],
+        "value": 121590
+      },
+      {
+        "rank": 6,
+        "answer": "Arizona",
+        "aliases": [
+          "arizona"
+        ],
+        "value": 113990
+      },
+      {
+        "rank": 7,
+        "answer": "Nevada",
+        "aliases": [
+          "nevada"
+        ],
+        "value": 110572
+      },
+      {
+        "rank": 8,
+        "answer": "Colorado",
+        "aliases": [
+          "colorado"
+        ],
+        "value": 104094
+      },
+      {
+        "rank": 9,
+        "answer": "Oregon",
+        "aliases": [
+          "oregon"
+        ],
+        "value": 98379
+      },
+      {
+        "rank": 10,
+        "answer": "Wyoming",
+        "aliases": [
+          "wyoming"
+        ],
+        "value": 97813
+      }
+    ],
+    "funFact": "Alaska is more than twice the size of Texas, and bigger than the next three largest states combined."
+  },
+  {
+    "id": "top10-largest-islands-medium-1",
+    "category": "Geography",
+    "title": "Top 10 largest islands in the world by area",
+    "difficulty": "medium",
+    "source": "Britannica / UN island data",
+    "year": 2024,
+    "metricLabel": "square kilometres",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Greenland",
+        "aliases": [
+          "greenland"
+        ],
+        "value": 2130800
+      },
+      {
+        "rank": 2,
+        "answer": "New Guinea",
+        "aliases": [
+          "new guinea",
+          "papua new guinea island",
+          "papua"
+        ],
+        "value": 785753
+      },
+      {
+        "rank": 3,
+        "answer": "Borneo",
+        "aliases": [
+          "borneo",
+          "kalimantan"
+        ],
+        "value": 748168
+      },
+      {
+        "rank": 4,
+        "answer": "Madagascar",
+        "aliases": [
+          "madagascar"
+        ],
+        "value": 587713
+      },
+      {
+        "rank": 5,
+        "answer": "Baffin Island",
+        "aliases": [
+          "baffin island",
+          "baffin"
+        ],
+        "value": 507451
+      },
+      {
+        "rank": 6,
+        "answer": "Sumatra",
+        "aliases": [
+          "sumatra"
+        ],
+        "value": 443066
+      },
+      {
+        "rank": 7,
+        "answer": "Honshu",
+        "aliases": [
+          "honshu",
+          "honshū"
+        ],
+        "value": 225800
+      },
+      {
+        "rank": 8,
+        "answer": "Victoria Island",
+        "aliases": [
+          "victoria island",
+          "victoria"
+        ],
+        "value": 217291
+      },
+      {
+        "rank": 9,
+        "answer": "Great Britain",
+        "aliases": [
+          "great britain",
+          "britain",
+          "gb",
+          "uk mainland"
+        ],
+        "value": 209331
+      },
+      {
+        "rank": 10,
+        "answer": "Ellesmere Island",
+        "aliases": [
+          "ellesmere island",
+          "ellesmere"
+        ],
+        "value": 196236
+      }
+    ],
+    "funFact": "Australia is not on the list because it is classed as a continent rather than an island."
+  },
+  {
+    "id": "top10-highest-mountains-hard-1",
+    "category": "Geography",
+    "title": "Top 10 highest mountains above sea level",
+    "difficulty": "hard",
+    "source": "Himalayan Database / national surveys",
+    "year": 2024,
+    "metricLabel": "metres",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Mount Everest",
+        "aliases": [
+          "mount everest",
+          "everest",
+          "sagarmatha",
+          "chomolungma"
+        ],
+        "value": 8849
+      },
+      {
+        "rank": 2,
+        "answer": "K2",
+        "aliases": [
+          "k2",
+          "godwin-austen",
+          "chogori"
+        ],
+        "value": 8611
+      },
+      {
+        "rank": 3,
+        "answer": "Kangchenjunga",
+        "aliases": [
+          "kangchenjunga",
+          "kanchenjunga",
+          "kangchenjunga main"
+        ],
+        "value": 8586
+      },
+      {
+        "rank": 4,
+        "answer": "Lhotse",
+        "aliases": [
+          "lhotse"
+        ],
+        "value": 8516
+      },
+      {
+        "rank": 5,
+        "answer": "Makalu",
+        "aliases": [
+          "makalu"
+        ],
+        "value": 8485
+      },
+      {
+        "rank": 6,
+        "answer": "Cho Oyu",
+        "aliases": [
+          "cho oyu",
+          "choyu"
+        ],
+        "value": 8188
+      },
+      {
+        "rank": 7,
+        "answer": "Dhaulagiri I",
+        "aliases": [
+          "dhaulagiri i",
+          "dhaulagiri",
+          "dhaulagiri 1"
+        ],
+        "value": 8167
+      },
+      {
+        "rank": 8,
+        "answer": "Manaslu",
+        "aliases": [
+          "manaslu"
+        ],
+        "value": 8163
+      },
+      {
+        "rank": 9,
+        "answer": "Nanga Parbat",
+        "aliases": [
+          "nanga parbat"
+        ],
+        "value": 8126
+      },
+      {
+        "rank": 10,
+        "answer": "Annapurna I",
+        "aliases": [
+          "annapurna i",
+          "annapurna",
+          "annapurna 1"
+        ],
+        "value": 8091
+      }
+    ],
+    "funFact": "Only 14 mountains on Earth rise above 8,000 metres, and all of them are in the Himalaya and Karakoram ranges."
+  },
+  {
+    "id": "top10-world-cup-hosts-easy-1",
+    "category": "Football",
+    "title": "Top 10 World Cup host nations, 1986 to 2022 (in order)",
+    "difficulty": "easy",
+    "source": "FIFA",
+    "year": 2022,
+    "metricLabel": "year hosted",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Mexico",
+        "aliases": [
+          "mexico"
+        ],
+        "value": 1986
+      },
+      {
+        "rank": 2,
+        "answer": "Italy",
+        "aliases": [
+          "italy"
+        ],
+        "value": 1990
+      },
+      {
+        "rank": 3,
+        "answer": "USA",
+        "aliases": [
+          "usa",
+          "united states",
+          "united states of america",
+          "us",
+          "america"
+        ],
+        "value": 1994
+      },
+      {
+        "rank": 4,
+        "answer": "France",
+        "aliases": [
+          "france"
+        ],
+        "value": 1998
+      },
+      {
+        "rank": 5,
+        "answer": "Japan and South Korea",
+        "aliases": [
+          "japan and south korea",
+          "south korea and japan",
+          "japan",
+          "south korea",
+          "korea",
+          "japan south korea"
+        ],
+        "value": 2002
+      },
+      {
+        "rank": 6,
+        "answer": "Germany",
+        "aliases": [
+          "germany"
+        ],
+        "value": 2006
+      },
+      {
+        "rank": 7,
+        "answer": "South Africa",
+        "aliases": [
+          "south africa"
+        ],
+        "value": 2010
+      },
+      {
+        "rank": 8,
+        "answer": "Brazil",
+        "aliases": [
+          "brazil"
+        ],
+        "value": 2014
+      },
+      {
+        "rank": 9,
+        "answer": "Russia",
+        "aliases": [
+          "russia"
+        ],
+        "value": 2018
+      },
+      {
+        "rank": 10,
+        "answer": "Qatar",
+        "aliases": [
+          "qatar"
+        ],
+        "value": 2022
+      }
+    ],
+    "funFact": "The 2002 tournament was the first World Cup to be hosted by two countries at once."
+  },
+  {
+    "id": "top10-england-most-capped-medium-1",
+    "category": "Football",
+    "title": "Top 10 most-capped England men's players (as of November 2026)",
+    "difficulty": "medium",
+    "source": "The FA / England Football",
+    "year": 2026,
+    "metricLabel": "caps",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "value": 127
+      },
+      {
+        "rank": 2,
+        "answer": "Peter Shilton",
+        "aliases": [
+          "peter shilton",
+          "shilton"
+        ],
+        "value": 125
+      },
+      {
+        "rank": 3,
+        "answer": "Wayne Rooney",
+        "aliases": [
+          "wayne rooney",
+          "rooney"
+        ],
+        "value": 120
+      },
+      {
+        "rank": 4,
+        "answer": "David Beckham",
+        "aliases": [
+          "david beckham",
+          "beckham"
+        ],
+        "value": 115
+      },
+      {
+        "rank": 5,
+        "answer": "Steven Gerrard",
+        "aliases": [
+          "steven gerrard",
+          "steve gerrard",
+          "gerrard"
+        ],
+        "value": 114
+      },
+      {
+        "rank": 6,
+        "answer": "Bobby Moore",
+        "aliases": [
+          "bobby moore",
+          "moore"
+        ],
+        "value": 108
+      },
+      {
+        "rank": 7,
+        "answer": "Ashley Cole",
+        "aliases": [
+          "ashley cole",
+          "cole"
+        ],
+        "value": 107
+      },
+      {
+        "rank": 8,
+        "answer": "Bobby Charlton",
+        "aliases": [
+          "bobby charlton",
+          "sir bobby charlton",
+          "charlton"
+        ],
+        "value": 106
+      },
+      {
+        "rank": 9,
+        "answer": "Frank Lampard",
+        "aliases": [
+          "frank lampard",
+          "lampard"
+        ],
+        "value": 106
+      },
+      {
+        "rank": 10,
+        "answer": "Billy Wright",
+        "aliases": [
+          "billy wright",
+          "wright"
+        ],
+        "value": 105
+      }
+    ],
+    "funFact": "Harry Kane passed Peter Shilton's record, which had stood for more than 37 years, in November 2026. Bobby Charlton and Frank Lampard are level on 106 caps."
+  },
+  {
+    "id": "top10-summer-olympic-hosts-easy-1",
+    "category": "Sport",
+    "title": "Top 10 Summer Olympic host cities, 1988 to 2024 (in order)",
+    "difficulty": "easy",
+    "source": "International Olympic Committee",
+    "year": 2024,
+    "metricLabel": "year hosted",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Seoul",
+        "aliases": [
+          "seoul"
+        ],
+        "value": 1988
+      },
+      {
+        "rank": 2,
+        "answer": "Barcelona",
+        "aliases": [
+          "barcelona"
+        ],
+        "value": 1992
+      },
+      {
+        "rank": 3,
+        "answer": "Atlanta",
+        "aliases": [
+          "atlanta"
+        ],
+        "value": 1996
+      },
+      {
+        "rank": 4,
+        "answer": "Sydney",
+        "aliases": [
+          "sydney"
+        ],
+        "value": 2000
+      },
+      {
+        "rank": 5,
+        "answer": "Athens",
+        "aliases": [
+          "athens"
+        ],
+        "value": 2004
+      },
+      {
+        "rank": 6,
+        "answer": "Beijing",
+        "aliases": [
+          "beijing",
+          "peking"
+        ],
+        "value": 2008
+      },
+      {
+        "rank": 7,
+        "answer": "London",
+        "aliases": [
+          "london"
+        ],
+        "value": 2012
+      },
+      {
+        "rank": 8,
+        "answer": "Rio de Janeiro",
+        "aliases": [
+          "rio de janeiro",
+          "rio"
+        ],
+        "value": 2016
+      },
+      {
+        "rank": 9,
+        "answer": "Tokyo",
+        "aliases": [
+          "tokyo"
+        ],
+        "value": 2020
+      },
+      {
+        "rank": 10,
+        "answer": "Paris",
+        "aliases": [
+          "paris"
+        ],
+        "value": 2024
+      }
+    ],
+    "funFact": "The Tokyo Games were held in 2021 after a one-year delay, but they kept the name Tokyo 2020."
+  },
+  {
+    "id": "top10-winter-olympic-hosts-hard-1",
+    "category": "Sport",
+    "title": "Top 10 Winter Olympic host cities, 1988 to 2022 (in order)",
+    "difficulty": "hard",
+    "source": "International Olympic Committee",
+    "year": 2022,
+    "metricLabel": "year hosted",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Calgary",
+        "aliases": [
+          "calgary"
+        ],
+        "value": 1988
+      },
+      {
+        "rank": 2,
+        "answer": "Albertville",
+        "aliases": [
+          "albertville"
+        ],
+        "value": 1992
+      },
+      {
+        "rank": 3,
+        "answer": "Lillehammer",
+        "aliases": [
+          "lillehammer"
+        ],
+        "value": 1994
+      },
+      {
+        "rank": 4,
+        "answer": "Nagano",
+        "aliases": [
+          "nagano"
+        ],
+        "value": 1998
+      },
+      {
+        "rank": 5,
+        "answer": "Salt Lake City",
+        "aliases": [
+          "salt lake city",
+          "salt lake"
+        ],
+        "value": 2002
+      },
+      {
+        "rank": 6,
+        "answer": "Turin",
+        "aliases": [
+          "turin",
+          "torino"
+        ],
+        "value": 2006
+      },
+      {
+        "rank": 7,
+        "answer": "Vancouver",
+        "aliases": [
+          "vancouver"
+        ],
+        "value": 2010
+      },
+      {
+        "rank": 8,
+        "answer": "Sochi",
+        "aliases": [
+          "sochi"
+        ],
+        "value": 2014
+      },
+      {
+        "rank": 9,
+        "answer": "Pyeongchang",
+        "aliases": [
+          "pyeongchang",
+          "pyongchang",
+          "pyeongchang county"
+        ],
+        "value": 2018
+      },
+      {
+        "rank": 10,
+        "answer": "Beijing",
+        "aliases": [
+          "beijing",
+          "peking"
+        ],
+        "value": 2022
+      }
+    ],
+    "funFact": "Beijing became the first city to host both the Summer Olympics (2008) and the Winter Olympics (2022)."
+  },
+  {
+    "id": "top10-first-pixar-films-easy-1",
+    "category": "Disney",
+    "title": "Top 10 first Pixar films (in release order)",
+    "difficulty": "easy",
+    "source": "Pixar Animation Studios",
+    "year": 2009,
+    "metricLabel": "year released",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Toy Story",
+        "aliases": [
+          "toy story",
+          "toy story 1"
+        ],
+        "value": 1995
+      },
+      {
+        "rank": 2,
+        "answer": "A Bug's Life",
+        "aliases": [
+          "a bugs life",
+          "bugs life",
+          "a bug s life"
+        ],
+        "value": 1998
+      },
+      {
+        "rank": 3,
+        "answer": "Toy Story 2",
+        "aliases": [
+          "toy story 2"
+        ],
+        "value": 1999
+      },
+      {
+        "rank": 4,
+        "answer": "Monsters, Inc.",
+        "aliases": [
+          "monsters inc",
+          "monsters incorporated",
+          "monsters, inc"
+        ],
+        "value": 2001
+      },
+      {
+        "rank": 5,
+        "answer": "Finding Nemo",
+        "aliases": [
+          "finding nemo",
+          "nemo"
+        ],
+        "value": 2003
+      },
+      {
+        "rank": 6,
+        "answer": "The Incredibles",
+        "aliases": [
+          "the incredibles",
+          "incredibles"
+        ],
+        "value": 2004
+      },
+      {
+        "rank": 7,
+        "answer": "Cars",
+        "aliases": [
+          "cars"
+        ],
+        "value": 2006
+      },
+      {
+        "rank": 8,
+        "answer": "Ratatouille",
+        "aliases": [
+          "ratatouille"
+        ],
+        "value": 2007
+      },
+      {
+        "rank": 9,
+        "answer": "WALL-E",
+        "aliases": [
+          "wall e",
+          "walle",
+          "wall-e"
+        ],
+        "value": 2008
+      },
+      {
+        "rank": 10,
+        "answer": "Up",
+        "aliases": [
+          "up"
+        ],
+        "value": 2009
+      }
+    ],
+    "funFact": "Toy Story (1995) was the first entirely computer-animated feature film."
+  },
+  {
+    "id": "top10-disney-renaissance-medium-1",
+    "category": "Disney",
+    "title": "Top 10 Disney Renaissance films, 1989 to 1999 (in release order)",
+    "difficulty": "medium",
+    "source": "Walt Disney Animation Studios",
+    "year": 1999,
+    "metricLabel": "year released",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "The Little Mermaid",
+        "aliases": [
+          "the little mermaid",
+          "little mermaid"
+        ],
+        "value": 1989
+      },
+      {
+        "rank": 2,
+        "answer": "The Rescuers Down Under",
+        "aliases": [
+          "the rescuers down under",
+          "rescuers down under"
+        ],
+        "value": 1990
+      },
+      {
+        "rank": 3,
+        "answer": "Beauty and the Beast",
+        "aliases": [
+          "beauty and the beast",
+          "beauty and beast"
+        ],
+        "value": 1991
+      },
+      {
+        "rank": 4,
+        "answer": "Aladdin",
+        "aliases": [
+          "aladdin"
+        ],
+        "value": 1992
+      },
+      {
+        "rank": 5,
+        "answer": "The Lion King",
+        "aliases": [
+          "the lion king",
+          "lion king"
+        ],
+        "value": 1994
+      },
+      {
+        "rank": 6,
+        "answer": "Pocahontas",
+        "aliases": [
+          "pocahontas"
+        ],
+        "value": 1995
+      },
+      {
+        "rank": 7,
+        "answer": "The Hunchback of Notre Dame",
+        "aliases": [
+          "the hunchback of notre dame",
+          "hunchback of notre dame",
+          "hunchback"
+        ],
+        "value": 1996
+      },
+      {
+        "rank": 8,
+        "answer": "Hercules",
+        "aliases": [
+          "hercules"
+        ],
+        "value": 1997
+      },
+      {
+        "rank": 9,
+        "answer": "Mulan",
+        "aliases": [
+          "mulan"
+        ],
+        "value": 1998
+      },
+      {
+        "rank": 10,
+        "answer": "Tarzan",
+        "aliases": [
+          "tarzan"
+        ],
+        "value": 1999
+      }
+    ],
+    "funFact": "The Rescuers Down Under is the odd one out: some lists leave it out of the Renaissance, but it was the first Disney sequel in cinemas."
+  },
+  {
+    "id": "top10-first-disney-features-hard-1",
+    "category": "Disney",
+    "title": "Top 10 first Disney animated features (in US release order)",
+    "difficulty": "hard",
+    "source": "Walt Disney Animation Studios",
+    "year": 1948,
+    "metricLabel": "US release year",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Snow White and the Seven Dwarfs",
+        "aliases": [
+          "snow white and the seven dwarfs",
+          "snow white"
+        ],
+        "value": 1937
+      },
+      {
+        "rank": 2,
+        "answer": "Pinocchio",
+        "aliases": [
+          "pinocchio"
+        ],
+        "value": 1940
+      },
+      {
+        "rank": 3,
+        "answer": "Fantasia",
+        "aliases": [
+          "fantasia"
+        ],
+        "value": 1940
+      },
+      {
+        "rank": 4,
+        "answer": "Dumbo",
+        "aliases": [
+          "dumbo"
+        ],
+        "value": 1941
+      },
+      {
+        "rank": 5,
+        "answer": "Bambi",
+        "aliases": [
+          "bambi"
+        ],
+        "value": 1942
+      },
+      {
+        "rank": 6,
+        "answer": "Saludos Amigos",
+        "aliases": [
+          "saludos amigos"
+        ],
+        "value": 1943
+      },
+      {
+        "rank": 7,
+        "answer": "The Three Caballeros",
+        "aliases": [
+          "the three caballeros",
+          "three caballeros"
+        ],
+        "value": 1945
+      },
+      {
+        "rank": 8,
+        "answer": "Make Mine Music",
+        "aliases": [
+          "make mine music"
+        ],
+        "value": 1946
+      },
+      {
+        "rank": 9,
+        "answer": "Fun and Fancy Free",
+        "aliases": [
+          "fun and fancy free"
+        ],
+        "value": 1947
+      },
+      {
+        "rank": 10,
+        "answer": "Melody Time",
+        "aliases": [
+          "melody time"
+        ],
+        "value": 1948
+      }
+    ],
+    "funFact": "Snow White was the first full-length cel-animated feature film. Saludos Amigos premiered in Brazil in 1942, but reached US cinemas in 1943."
+  },
+  {
+    "id": "top10-most-spoken-languages-medium-1",
+    "category": "Languages",
+    "title": "Top 10 most spoken languages in the world (total speakers)",
+    "difficulty": "medium",
+    "source": "Ethnologue",
+    "year": 2026,
+    "metricLabel": "million speakers",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "English",
+        "aliases": [
+          "english"
+        ],
+        "value": 1490
+      },
+      {
+        "rank": 2,
+        "answer": "Mandarin Chinese",
+        "aliases": [
+          "mandarin chinese",
+          "mandarin",
+          "chinese"
+        ],
+        "value": 1183
+      },
+      {
+        "rank": 3,
+        "answer": "Hindi",
+        "aliases": [
+          "hindi"
+        ],
+        "value": 611
+      },
+      {
+        "rank": 4,
+        "answer": "Spanish",
+        "aliases": [
+          "spanish",
+          "castellano"
+        ],
+        "value": 561
+      },
+      {
+        "rank": 5,
+        "answer": "Standard Arabic",
+        "aliases": [
+          "standard arabic",
+          "modern standard arabic",
+          "arabic",
+          "msa"
+        ],
+        "value": 335
+      },
+      {
+        "rank": 6,
+        "answer": "French",
+        "aliases": [
+          "french"
+        ],
+        "value": 334
+      },
+      {
+        "rank": 7,
+        "answer": "Bengali",
+        "aliases": [
+          "bengali",
+          "bangla"
+        ],
+        "value": 274
+      },
+      {
+        "rank": 8,
+        "answer": "Portuguese",
+        "aliases": [
+          "portuguese"
+        ],
+        "value": 269
+      },
+      {
+        "rank": 9,
+        "answer": "Indonesian",
+        "aliases": [
+          "indonesian",
+          "bahasa indonesia"
+        ],
+        "value": 255
+      },
+      {
+        "rank": 10,
+        "answer": "Urdu",
+        "aliases": [
+          "urdu"
+        ],
+        "value": 246
+      }
+    ],
+    "funFact": "Mandarin has the most native speakers, but English tops this list because so many people speak it as a second language."
+  },
+  {
+    "id": "top10-india-languages-hard-1",
+    "category": "Languages",
+    "title": "Top 10 most spoken languages in India (native speakers)",
+    "difficulty": "hard",
+    "source": "Census of India",
+    "year": 2011,
+    "metricLabel": "million native speakers",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Hindi",
+        "aliases": [
+          "hindi"
+        ],
+        "value": 528.3
+      },
+      {
+        "rank": 2,
+        "answer": "Bengali",
+        "aliases": [
+          "bengali",
+          "bangla"
+        ],
+        "value": 97.2
+      },
+      {
+        "rank": 3,
+        "answer": "Marathi",
+        "aliases": [
+          "marathi"
+        ],
+        "value": 83.0
+      },
+      {
+        "rank": 4,
+        "answer": "Telugu",
+        "aliases": [
+          "telugu"
+        ],
+        "value": 81.1
+      },
+      {
+        "rank": 5,
+        "answer": "Tamil",
+        "aliases": [
+          "tamil"
+        ],
+        "value": 69.0
+      },
+      {
+        "rank": 6,
+        "answer": "Gujarati",
+        "aliases": [
+          "gujarati"
+        ],
+        "value": 55.5
+      },
+      {
+        "rank": 7,
+        "answer": "Urdu",
+        "aliases": [
+          "urdu"
+        ],
+        "value": 50.8
+      },
+      {
+        "rank": 8,
+        "answer": "Kannada",
+        "aliases": [
+          "kannada"
+        ],
+        "value": 43.7
+      },
+      {
+        "rank": 9,
+        "answer": "Odia",
+        "aliases": [
+          "odia",
+          "oriya"
+        ],
+        "value": 37.5
+      },
+      {
+        "rank": 10,
+        "answer": "Malayalam",
+        "aliases": [
+          "malayalam"
+        ],
+        "value": 34.8
+      }
+    ],
+    "funFact": "India's constitution recognises 22 scheduled languages, and the census records hundreds more mother tongues."
+  },
+  {
+    "id": "top10-earth-crust-elements-medium-1",
+    "category": "Science",
+    "title": "Top 10 most abundant elements in Earth's crust",
+    "difficulty": "medium",
+    "source": "CRC Handbook of Chemistry and Physics",
+    "year": 2023,
+    "metricLabel": "% by mass",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Oxygen",
+        "aliases": [
+          "oxygen",
+          "o"
+        ],
+        "value": 46.1
+      },
+      {
+        "rank": 2,
+        "answer": "Silicon",
+        "aliases": [
+          "silicon",
+          "si"
+        ],
+        "value": 28.2
+      },
+      {
+        "rank": 3,
+        "answer": "Aluminium",
+        "aliases": [
+          "aluminium",
+          "aluminum",
+          "al"
+        ],
+        "value": 8.23
+      },
+      {
+        "rank": 4,
+        "answer": "Iron",
+        "aliases": [
+          "iron",
+          "fe"
+        ],
+        "value": 5.63
+      },
+      {
+        "rank": 5,
+        "answer": "Calcium",
+        "aliases": [
+          "calcium",
+          "ca"
+        ],
+        "value": 4.15
+      },
+      {
+        "rank": 6,
+        "answer": "Sodium",
+        "aliases": [
+          "sodium",
+          "na"
+        ],
+        "value": 2.36
+      },
+      {
+        "rank": 7,
+        "answer": "Magnesium",
+        "aliases": [
+          "magnesium",
+          "mg"
+        ],
+        "value": 2.33
+      },
+      {
+        "rank": 8,
+        "answer": "Potassium",
+        "aliases": [
+          "potassium",
+          "k"
+        ],
+        "value": 2.09
+      },
+      {
+        "rank": 9,
+        "answer": "Titanium",
+        "aliases": [
+          "titanium",
+          "ti"
+        ],
+        "value": 0.565
+      },
+      {
+        "rank": 10,
+        "answer": "Hydrogen",
+        "aliases": [
+          "hydrogen",
+          "h"
+        ],
+        "value": 0.14
+      }
+    ],
+    "funFact": "Oxygen and silicon together make up about three quarters of the crust, mostly locked up in silicate minerals."
+  },
+  {
+    "id": "top10-largest-moons-hard-1",
+    "category": "Science",
+    "title": "Top 10 largest moons in the solar system (by diameter)",
+    "difficulty": "hard",
+    "source": "NASA",
+    "year": 2024,
+    "metricLabel": "km across",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Ganymede",
+        "aliases": [
+          "ganymede"
+        ],
+        "value": 5268
+      },
+      {
+        "rank": 2,
+        "answer": "Titan",
+        "aliases": [
+          "titan"
+        ],
+        "value": 5150
+      },
+      {
+        "rank": 3,
+        "answer": "Callisto",
+        "aliases": [
+          "callisto"
+        ],
+        "value": 4821
+      },
+      {
+        "rank": 4,
+        "answer": "Io",
+        "aliases": [
+          "io"
+        ],
+        "value": 3643
+      },
+      {
+        "rank": 5,
+        "answer": "The Moon",
+        "aliases": [
+          "the moon",
+          "moon",
+          "luna",
+          "earth s moon",
+          "earths moon"
+        ],
+        "value": 3475
+      },
+      {
+        "rank": 6,
+        "answer": "Europa",
+        "aliases": [
+          "europa"
+        ],
+        "value": 3122
+      },
+      {
+        "rank": 7,
+        "answer": "Triton",
+        "aliases": [
+          "triton"
+        ],
+        "value": 2707
+      },
+      {
+        "rank": 8,
+        "answer": "Titania",
+        "aliases": [
+          "titania"
+        ],
+        "value": 1578
+      },
+      {
+        "rank": 9,
+        "answer": "Rhea",
+        "aliases": [
+          "rhea"
+        ],
+        "value": 1528
+      },
+      {
+        "rank": 10,
+        "answer": "Oberon",
+        "aliases": [
+          "oberon"
+        ],
+        "value": 1523
+      }
+    ],
+    "funFact": "Ganymede, a moon of Jupiter, is bigger than the planet Mercury."
+  },
+  {
+    "id": "top10-us-states-population-easy-1",
+    "category": "Geography",
+    "title": "Top 10 most populated US states",
+    "difficulty": "easy",
+    "source": "US Census Bureau",
+    "year": 2020,
+    "metricLabel": "people",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "California",
+        "aliases": [
+          "california"
+        ],
+        "value": 39538223
+      },
+      {
+        "rank": 2,
+        "answer": "Texas",
+        "aliases": [
+          "texas"
+        ],
+        "value": 29145505
+      },
+      {
+        "rank": 3,
+        "answer": "Florida",
+        "aliases": [
+          "florida"
+        ],
+        "value": 21538187
+      },
+      {
+        "rank": 4,
+        "answer": "New York",
+        "aliases": [
+          "new york"
+        ],
+        "value": 20201249
+      },
+      {
+        "rank": 5,
+        "answer": "Pennsylvania",
+        "aliases": [
+          "pennsylvania"
+        ],
+        "value": 13002700
+      },
+      {
+        "rank": 6,
+        "answer": "Illinois",
+        "aliases": [
+          "illinois"
+        ],
+        "value": 12812508
+      },
+      {
+        "rank": 7,
+        "answer": "Ohio",
+        "aliases": [
+          "ohio"
+        ],
+        "value": 11799448
+      },
+      {
+        "rank": 8,
+        "answer": "Georgia",
+        "aliases": [
+          "georgia"
+        ],
+        "value": 10711908
+      },
+      {
+        "rank": 9,
+        "answer": "North Carolina",
+        "aliases": [
+          "north carolina"
+        ],
+        "value": 10439388
+      },
+      {
+        "rank": 10,
+        "answer": "Michigan",
+        "aliases": [
+          "michigan"
+        ],
+        "value": 10077331
+      }
+    ],
+    "funFact": "More than half of all Americans live in these ten states."
+  },
+  {
+    "id": "top10-largest-lakes-medium-1",
+    "category": "Geography",
+    "title": "Top 10 largest lakes in the world by surface area",
+    "difficulty": "medium",
+    "source": "Britannica / USGS",
+    "year": 2024,
+    "metricLabel": "square kilometres (approx.)",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Caspian Sea",
+        "aliases": [
+          "caspian sea",
+          "caspian"
+        ],
+        "value": 371000
+      },
+      {
+        "rank": 2,
+        "answer": "Lake Superior",
+        "aliases": [
+          "lake superior",
+          "superior"
+        ],
+        "value": 82100
+      },
+      {
+        "rank": 3,
+        "answer": "Lake Victoria",
+        "aliases": [
+          "lake victoria",
+          "victoria"
+        ],
+        "value": 68800
+      },
+      {
+        "rank": 4,
+        "answer": "Lake Huron",
+        "aliases": [
+          "lake huron",
+          "huron"
+        ],
+        "value": 59600
+      },
+      {
+        "rank": 5,
+        "answer": "Lake Michigan",
+        "aliases": [
+          "lake michigan",
+          "michigan"
+        ],
+        "value": 58000
+      },
+      {
+        "rank": 6,
+        "answer": "Lake Tanganyika",
+        "aliases": [
+          "lake tanganyika",
+          "tanganyika"
+        ],
+        "value": 32900
+      },
+      {
+        "rank": 7,
+        "answer": "Lake Baikal",
+        "aliases": [
+          "lake baikal",
+          "baikal"
+        ],
+        "value": 31700
+      },
+      {
+        "rank": 8,
+        "answer": "Great Bear Lake",
+        "aliases": [
+          "great bear lake",
+          "great bear"
+        ],
+        "value": 31200
+      },
+      {
+        "rank": 9,
+        "answer": "Lake Malawi",
+        "aliases": [
+          "lake malawi",
+          "malawi",
+          "lake nyasa",
+          "nyasa"
+        ],
+        "value": 29600
+      },
+      {
+        "rank": 10,
+        "answer": "Great Slave Lake",
+        "aliases": [
+          "great slave lake",
+          "great slave"
+        ],
+        "value": 28600
+      }
+    ],
+    "funFact": "Lake Baikal is the deepest lake on Earth, and holds roughly a fifth of the world's unfrozen surface fresh water."
+  }
+]

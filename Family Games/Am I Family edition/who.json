@@ -775,7 +775,7 @@
     "answer": "Moana",
     "aliases": ["moana"],
     "clues": [
-      "I am the daughter of the chief on the Polynesian island of Motunui, where the ocean seems to call to me.",
+      "I am the daughter of the chief on the Polynesian island.",
       "When blight threatens crops and fish on my island, I set out beyond the reef against warnings.",
       "I travel with a funny rooster named Heihei and track down a tattooed demigod to restore the heart of Te Fiti.",
       "I navigate using traditional wayfinding skills and the stars rather than modern instruments.",
@@ -871,29 +871,13 @@
     "answer": "Paddington Bear",
     "aliases": ["paddington", "paddington bear"],
     "clues": [
-      "I come from 'Darkest Peru', where my Aunt Lucy taught me everything I know before I sailed across the ocean.",
+      "I come from where my Aunt Lucy taught me everything I know before I sailed across the ocean.",
       "I arrived at a busy London railway station wearing a battered bush hat and a duffle coat with a label around my neck.",
       "I have very good manners, though everyday tasks like taking a bath or making sandwiches can go hilariously wrong.",
       "In two acclaimed live-action/CGI films from the 2010s, I lived with the Brown family in Windsor Gardens.",
       "Voiced by Ben Whishaw in the modern films, I am a polite little bear who loves marmalade sandwiches."
     ],
     "funFact": "Michael Bond created the character in 1958 after buying a lone teddy bear sitting on a shelf at Paddington Station for his wife."
-  },
-  {
-    "id": "who-ms-hard-1",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Denis Villeneuve",
-    "aliases": ["denis villeneuve", "villeneuve"],
-    "clues": [
-      "I began my directing career in French-language Canadian cinema with tense dramas like 'Incendies' before moving into English-language thrillers.",
-      "Several of my films—including 'Prisoners' and 'Sicario'—pair brooding atmosphere with Roger Deakins's stark cinematography.",
-      "I directed a thoughtful 2016 sci-fi drama about linguists trying to communicate with arrival-ship visitors using circular symbols.",
-      "I also directed the moody 2017 sequel 'Blade Runner 2049'.",
-      "I am the French-Canadian director behind the sprawling sci-fi adaptations of Frank Herbert's 'Dune'."
-    ],
-    "funFact": "He originally turned down 'Dune' multiple times as a teenager and young adult because he felt intimidated by the scale of the book."
   },
   {
     "id": "who-ms-hard-2",
@@ -910,22 +894,6 @@
       "I am the vengeful 'Demon Barber of Fleet Street' brought to screen in Tim Burton's 2007 film and musical adaptations."
     ],
     "funFact": "Sondheim's 1979 score is famous for its intricate motifs—including a recurring musical phrase mimicking the shrill whistle of a factory or train."
-  },
-  {
-    "id": "who-ms-hard-3",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Bong Joon-ho",
-    "aliases": ["bong joon ho", "bong joon-ho", "bong joonho"],
-    "clues": [
-      "I am a South Korean filmmaker whose movies frequently blend dark comedy, social class satire, and sudden shifts in genre.",
-      "My earlier films include a small-town serial killer mystery ('Memories of Murder'), a creature movie by the Han River, and 'Snowpiercer'.",
-      "I often storyboard entire films in detailed hand-drawn panels before shooting a single scene.",
-      "My 2019 dark thriller about a poor family infiltrating a wealthy household won the Palme d'Or at Cannes.",
-      "I made Oscar history when 'Parasite' became the first non-English-language film to win Best Picture."
-    ],
-    "funFact": "He drew storyboards for almost every shot of 'Parasite' himself rather than hiring a separate storyboard artist."
   },
   {
     "id": "who-ms-hard-4",
@@ -1072,22 +1040,6 @@
     "funFact": "In the stage musical, she begins the story as 'Galinda' before shortening her name to 'Glinda'."
   },
   {
-    "id": "who-ms-easy-17",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "easy",
-    "answer": "Puss in Boots",
-    "aliases": ["puss in boots", "puss"],
-    "clues": [
-      "I am a swashbuckling feline swordsman with a dramatic cape, feathered hat, and leather boots.",
-      "I first appear as a hired rival sent to take out a green ogre before becoming a trusted ally.",
-      "When I get caught out or want to lower someone's guard, I rely on big, pleading eyes.",
-      "I eventually star in my own animated adventures chasing legendary golden eggs.",
-      "Voiced by Antonio Banderas, I am the charming sword-fighting cat from 'Shrek 2' and 'Puss in Boots'."
-    ],
-    "funFact": "His signature 'big eyes' look became a running gag across both the 'Shrek' sequels and his solo films."
-  },
-  {
     "id": "who-ms-easy-18",
     "topic": "Music & Screen",
     "subtopic": "Film & TV",
@@ -1095,7 +1047,7 @@
     "answer": "Olaf",
     "aliases": ["olaf"],
     "clues": [
-      "I was magically brought to life during a sudden winter freeze in Arendelle.",
+      "I was magically brought to life during a sudden winter freeze.",
       "I have a carrot nose, twigs for arms, and a cheerful, innocent outlook on everything.",
       "Despite being made of snow, I dream about experiencing summer heat and sunshine.",
       "Sometimes my body parts literally fall off, yet I stay upbeat and helpful.",
@@ -1221,7 +1173,7 @@
     "subtopic": "Film & TV",
     "difficulty": "medium",
     "answer": "Maximus Decimus Meridius",
-    "aliases": ["maximus", "maximus decimus meridius", "the spaniard"],
+    "aliases": ["maximus", "maximus decimus meridius", "the spaniard", "gladiator"],
     "clues": [
       "I command the Roman Army of the North and earn deep loyalty from my troops during frontier campaigns.",
       "A corrupt heir murders the emperor and orders my family killed, leaving me for dead.",
@@ -1248,86 +1200,6 @@
     "funFact": "The film adapts Shakespeare's 'The Taming of the Shrew' into a late-1990s high-school setting."
   },
   {
-    "id": "who-ms-med-14",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "medium",
-    "answer": "Lieutenant Aldo Raine",
-    "aliases": ["aldo raine", "lt aldo raine", "aldo"],
-    "clues": [
-      "I speak with a thick Tennessee drawl and carry a faint scar around my neck.",
-      "I recruit a tight-knit unit of soldiers for behind-the-lines missions in Nazi-occupied France.",
-      "My squad is famous for taking German scalps and leaving a distinct mark on surviving enemies.",
-      "I have a habit of stretching out foreign words—like 'arrivederci'—with theatrical emphasis.",
-      "Played by Brad Pitt in Quentin Tarantino's 2009 World War II film 'Inglourious Basterds', I lead 'The Basterds'."
-    ],
-    "funFact": "Quentin Tarantino wrote the role with Brad Pitt's comedic timing and southern drawl in mind."
-  },
-  {
-    "id": "who-ms-med-15",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "medium",
-    "answer": "Mia Dolan",
-    "aliases": ["mia dolan", "mia"],
-    "clues": [
-      "I work in a coffee shop on the Warner Bros. lot in Los Angeles while auditioning endlessly for acting roles.",
-      "I keep getting rejected at auditions—sometimes interrupted mid-monologue by a casting director taking a phone call.",
-      "I cross paths repeatedly with a passionate jazz pianist who dreams of opening his own club.",
-      "Encouraged to write and perform my own one-woman show, I take a leap of faith in Hollywood.",
-      "Played by Emma Stone in the 2016 musical rom-com 'La La Land', I fall for Sebastian in Los Angeles."
-    ],
-    "funFact": "Emma Stone won the Academy Award for Best Actress for playing the role."
-  },
-  {
-    "id": "who-ms-hard-6",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Marianne Beauséjour",
-    "aliases": ["marianne beausejour", "marianne beauséjour", "marianne"],
-    "clues": [
-      "Operating under cover in Casablanca in 1942, I pose as the wife of an Allied intelligence officer to help carry out a high-stakes assassination.",
-      "Working side by side under intense pressure sparks a genuine romance that leads to marriage and a child in London.",
-      "During the Blitz, life feels deceptively domestic until intelligence officials raise a chilling question about my past.",
-      "I face a painful test of loyalty and survival when suspicion falls on my true wartime identity.",
-      "Played by Marion Cotillard opposite Brad Pitt in the 2016 World War II espionage romance 'Allied', I am a French Resistance operative."
-    ],
-    "funFact": "The story was inspired by real-world World War II counter-espionage tension and double-agent paranoia."
-  },
-  {
-    "id": "who-ms-hard-7",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Cecilia Tallis",
-    "aliases": ["cecilia tallis", "cecilia"],
-    "clues": [
-      "Growing up in a wealthy English country house in the hot summer of 1935, I clash with my younger sister over a misunderstanding.",
-      "I share a deep, secret romance with the housekeeper's son, Robbie Turner, which is torn apart by a false accusation.",
-      "Refusing to abandon him, I cut ties with my family and work as a nurse in London during World War II.",
-      "We write letters holding onto hope of a future together once the war ends.",
-      "Played by Keira Knightley in the 2007 adaptation of 'Atonement', my tragic romance unfolds across the 1935 estate and Dunkirk."
-    ],
-    "funFact": "The film's famous unbroken tracking shot along the beaches at Dunkirk mirrors the scale of the evacuation in the background of her story."
-  },
-  {
-    "id": "who-ms-hard-8",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Colonel Hans Landa",
-    "aliases": ["hans landa", "colonel hans landa", "landa"],
-    "clues": [
-      "I am a polished, multilingual SS officer who speaks fluent English, French, and German and prides myself on my intellect.",
-      "I prefer polite conversation, milk, and pastries over bluster—even during tense interrogations in rural farmhouses.",
-      "I earn a reputation as a relentless tracker capable of uncovering hidden people in occupied Europe.",
-      "Later in the war, I strike a cold, self-serving deal to trade cooperation for immunity and a new life.",
-      "Played by Christoph Waltz in 'Inglourious Basterds', I am the suave, menacing antagonist nicknamed 'The Jew Hunter'."
-    ],
-    "funFact": "Christoph Waltz won the Academy Award for Best Supporting Actor for his performance as the character."
-  },
-  {
     "id": "who-ms-hard-9",
     "topic": "Music & Screen",
     "subtopic": "Film & TV",
@@ -1344,99 +1216,483 @@
     "funFact": "Colin Firth had previously played Mr. Darcy in the 1995 BBC adaptation of 'Pride and Prejudice', making the nod in 'Bridget Jones's Diary' an instant wink to fans."
   },
   {
-    "id": "who-ms-hard-10",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Sergeant First Class Tommy Lee",
-    "aliases": ["tommy lee", "sgt tommy lee", "sergeant tommy lee"],
+    "id": "who-mgr-easy-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Sir Alex Ferguson",
+    "aliases": ["alex ferguson", "sir alex ferguson", "ferguson", "fergie"],
     "clues": [
-      "In a 1996 military comedy set at Fort Baxter, I am a fast-talking senior non-commissioned officer who runs an unofficial casino and racketeering operation right under the base's nose.",
-      "Whenever an uptight inspector arrives to audit or catch me out, I pull elaborate schemes and smooth-talk my way through.",
-      "Alongside a romantic subplot with a base psychologist, I try to keep my crew's lucrative side hustle afloat.",
-      "I wear crisp uniforms while bending every regulation in the book.",
-      "Played by Steve Martin in 'Sgt. Bilko', I am the scheming title character."
+      "Born in Govan, Glasgow, I managed Aberdeen in Scotland and famously broke the Old Firm stranglehold while winning the 1983 European Cup Winners' Cup.",
+      "I arrived in England in November 1986 and waited nearly four years for my first trophy, an FA Cup replay win over Crystal Palace.",
+      "Famous for hairdryer team talks, late 'Fergie Time' winners, and continually rebuilding title-winning squads across decades.",
+      "In 1998–99, I guided my side to an unprecedented English continental Treble of Premier League, FA Cup, and Champions League.",
+      "I won 13 Premier League titles during 26 years in charge of Manchester United."
     ],
-    "funFact": "The film was based on Phil Silvers's classic 1950s television sitcom 'The Phil Silvers Show' ('You'll Never Get Rich')."
+    "funFact": "His 13 Premier League titles are more than triple the tally of any other manager in the competition's history."
   },
   {
-    "id": "who-ms-hard-11",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Hana",
-    "aliases": ["hana", "sister hana"],
+    "id": "who-mgr-easy-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Pep Guardiola",
+    "aliases": ["pep guardiola", "guardiola", "pep"],
     "clues": [
-      "Working as a nurse at the end of World War II in Italy, I am deeply worn down by loss and war.",
-      "I stay behind with a severely burned patient inside a damaged, abandoned Tuscan villa rather than moving him with the retreating hospital unit.",
-      "As I tend to his pain and read to him, pieces of his mysterious past in the North African desert slowly emerge.",
-      "I form a quiet bond with a Sikh sapper clearing unexploded bombs and landmines around the property.",
-      "Played by Juliette Binoche in the 1996 drama 'The English Patient', I care for the burned pilot in an Italian monastery."
+      "As a defensive midfielder, I captained Johan Cruyff's Barcelona 'Dream Team' before beginning my senior coaching career with Barcelona B.",
+      "In my debut 2008–09 senior season in Spain, I won a historic Sextuple built around 'tiki-taka' possession football.",
+      "I later won three consecutive Bundesliga titles with Bayern Munich before moving to England in 2016.",
+      "In 2017–18, my team became the first in English top-flight history to reach 100 points in a single season.",
+      "I won six Premier League titles and the 2022–23 Treble as manager of Manchester City."
     ],
-    "funFact": "Juliette Binoche won the Academy Award for Best Supporting Actress for playing the role."
+    "funFact": "In 2023–24, he became the first manager in English men's football history to win four consecutive top-flight league titles."
   },
   {
-    "id": "who-ms-hard-12",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Codd",
-    "aliases": ["codd", "private codd"],
+    "id": "who-mgr-easy-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Jürgen Klopp",
+    "aliases": ["jurgen klopp", "jürgen klopp", "klopp"],
     "clues": [
-      "I am a young, anxious soldier thrown into the chaotic reality of World War I trench warfare rather than romanticised glory.",
-      "Surrounded by mud, exhaustion, and sudden danger, I struggle to keep my nerve alongside more hardened men.",
-      "My story captures the fear and vulnerability of ordinary young recruits far from home.",
-      "I appear in a sharp black-and-white British war film directed by Terence Davies.",
-      "Played by Jack Lowden in 'Benediction', I am the shell-shocked soldier whose presence contrasts with war poet Siegfried Sassoon."
+      "I spent almost my entire playing career as a defender and striker at Mainz 05 before becoming their manager in 2001.",
+      "I rose to European prominence at Borussia Dortmund, winning back-to-back Bundesliga titles and reaching the 2013 Champions League final.",
+      "Known for beaming smiles, touchline fist-pumps, and high-intensity 'heavy metal football' counter-pressing.",
+      "In 2019, I guided my English side to Champions League glory in Madrid after a famous 4–0 semi-final comeback against Barcelona.",
+      "In 2019–20, I ended Liverpool's 30-year wait for a league title."
     ],
-    "funFact": "The film weaves together Siegfried Sassoon's World War I poetry, hospital treatment, and later life in post-war Britain."
+    "funFact": "When appointed at Anfield in October 2015, he famously described himself as 'The Normal One' in contrast to José Mourinho."
   },
   {
-    "id": "who-ms-hard-13",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Nick Goldman",
-    "aliases": ["nick goldman", "nick"],
+    "id": "who-mgr-easy-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Arsène Wenger",
+    "aliases": ["arsene wenger", "arsène wenger", "wenger"],
     "clues": [
-      "I am a sharp, fast-talking New York advertising executive who treats romance like a high-stakes pitch.",
-      "I end up in a prickly, witty battle of wits with a woman whose sharp comebacks match my own.",
-      "Set against a sparkling 1990s Manhattan backdrop, our banter masks genuine vulnerability.",
-      "I have to drop my slick salesmanship to admit what I actually feel.",
-      "Played by Kevin Kline opposite Meg Ryan in the 1997 romantic comedy 'Addicted to Love', I am the scheming ad executive."
+      "Before moving to England in 1996, I managed Nancy and Monaco in France and Nagoya Grampus Eight in Japan.",
+      "Nickname 'Le Professeur', I overhauled player diets, training methods, and overseas scouting in English football.",
+      "I won three Premier League titles and a record seven FA Cups during a 22-year reign in north London.",
+      "My teams were famous for silky, one-touch attacking football led by Thierry Henry, Dennis Bergkamp, and Patrick Vieira.",
+      "I managed Arsenal's 'Invincibles' through an entire 38-game 2003–04 Premier League season unbeaten."
     ],
-    "funFact": "The film pairs classic screwball-style banter with a darker, more mischievous streak than standard 1990s rom-coms."
+    "funFact": "He holds the all-time Premier League record for most matches managed, taking charge of 828 games."
   },
   {
-    "id": "who-ms-hard-14",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Zack Mayo",
-    "aliases": ["zack mayo", "zack"],
+    "id": "who-mgr-easy-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "José Mourinho",
+    "aliases": ["jose mourinho", "josé mourinho", "mourinho"],
     "clues": [
-      "I grow up with a rough, unstable background and arrive at officer candidate school carrying a heavy chip on my shoulder.",
-      "A tough drill instructor pushes me relentlessly to drop my selfishness and learn loyalty to my fellow candidates.",
-      "Away from the base, I fall for a local paper-mill worker, though trust and class differences test us.",
-      "A crisis involving a fellow trainee forces me to decide what kind of man I truly want to be.",
-      "Played by Richard Gere in the 1982 romantic drama 'An Officer and a Gentleman', I am the naval aviation candidate who carries Paula out of the factory."
+      "I began my top-level career working as an interpreter and assistant coach under Sir Bobby Robson and Louis van Gaal.",
+      "In 2004, I shocked European football by winning the UEFA Champions League with FC Porto.",
+      "Upon arriving in west London in 2004, I famously called myself 'a special one' at my opening press conference.",
+      "I went on to manage Inter Milan, Real Madrid, Manchester United, Tottenham Hotspur, and Roma.",
+      "Across two spells at Chelsea, I won three Premier League titles—including a record-low 15 goals conceded in 2004–05."
     ],
-    "funFact": "The film's climax became one of the most parodied and remembered romantic scenes of the 1980s."
+    "funFact": "He went an astonishing nine years (150 consecutive home league matches) unbeaten across Porto, Chelsea, Inter, and Real Madrid between 2002 and 2011."
   },
   {
-    "id": "who-ms-hard-15",
-    "topic": "Music & Screen",
-    "subtopic": "Film & TV",
-    "difficulty": "hard",
-    "answer": "Lucile Angellier",
-    "aliases": ["lucile angellier", "lucile"],
+    "id": "who-mgr-easy-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Sean Dyche",
+    "aliases": ["sean dyche", "dyche"],
     "clues": [
-      "Living in a German-occupied French village during World War II alongside a strict mother-in-law while my husband is a prisoner of war.",
-      "My quiet, controlled life is upended when a cultured German officer is billeted in our house.",
-      "Despite war, occupation, and dangerous social risks, a forbidden attraction grows between us.",
-      "Moral choices and wartime danger force us to confront the cost of connection across enemy lines.",
-      "Played by Michelle Williams in 'Suite Française', I am the young Frenchwoman caught in a wartime romance during the occupation."
+      "As a centre-back, I captained Chesterfield to the 1997 FA Cup semi-finals and later began my senior management career at Watford.",
+      "Known for a gravelly voice, crisp white shirts on the touchline, and fiercely organised, hard-working teams.",
+      "I spent nearly a decade at Turf Moor between 2012 and 2022, winning two promotions to the Premier League.",
+      "In 2017–18, I guided my Lancashire side to seventh place in the Premier League and European qualification for the first time in 51 years.",
+      "I am Burnley's iconic modern-era manager who also went on to manage Everton."
     ],
-    "funFact": "The story is based on Irène Némirovsky's unfinished manuscript written in occupied France shortly before her arrest in 1942."
+    "funFact": "During his Turf Moor reign, a local pub near the ground was temporarily renamed 'The Royal Dyche' in his honour."
+  },
+  {
+    "id": "who-mgr-easy-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Mikel Arteta",
+    "aliases": ["mikel arteta", "arteta"],
+    "clues": [
+      "Coming through Barcelona's La Masia academy, I played midfield in Britain for Rangers, Everton, and Arsenal.",
+      "After retiring in 2016, I spent three years learning my coaching craft as Pep Guardiola's assistant at Manchester City.",
+      "I returned to my former north London club as head coach in December 2019 and won the FA Cup within eight months.",
+      "After three consecutive runners-up finishes, I led my side to the 2025–26 Premier League title.",
+      "I am the Spanish manager of Arsenal."
+    ],
+    "funFact": "He won the FA Cup with Arsenal both as club captain (2014) and as manager (2020)."
+  },
+  {
+    "id": "who-mgr-easy-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Vincent Kompany",
+    "aliases": ["vincent kompany", "kompany"],
+    "clues": [
+      "As a commanding Belgian centre-back, I captained Manchester City to four Premier League titles and scored a famous long-range thunderbolt against Leicester in 2019.",
+      "I started my managerial career back in Belgium with my boyhood club Anderlecht.",
+      "In 2022–23, I completely transformed Burnley's playing style into free-flowing possession football, storming to the Championship title with 101 points.",
+      "Following relegation from the Premier League in 2024, I made a surprise move to one of Germany's biggest clubs.",
+      "Former Burnley manager who went on to manage Bayern Munich."
+    ],
+    "funFact": "His 2022–23 Burnley side wrapped up promotion from the Championship with seven matches still remaining—an equal division record."
+  },
+  {
+    "id": "who-mgr-easy-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Frank Lampard",
+    "aliases": ["frank lampard", "lampard"],
+    "clues": [
+      "During a glittering playing career, I became Chelsea's all-time record goalscorer from midfield and won 106 England caps.",
+      "I began my managerial career in the Championship with Derby County, guiding them to the 2019 play-off final at Wembley.",
+      "I managed Chelsea across two spells as well as Everton in the Premier League.",
+      "In November 2024, I returned to Championship management with Coventry City before leading them back to the Premier League.",
+      "Former Chelsea midfield legend who manages Coventry City in the Premier League."
+    ],
+    "funFact": "He scored 177 Premier League goals as a player—still the highest tally by any midfielder in the competition's history."
+  },
+  {
+    "id": "who-mgr-easy-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "David Moyes",
+    "aliases": ["david moyes", "moyes"],
+    "clues": [
+      "A Scottish former centre-back, I launched my managerial career at Preston North End, taking them from the third tier to the Division One play-off final.",
+      "I spent 11 successful years at Everton between 2002 and 2013, regularly competing for European places on a modest budget.",
+      "In 2013, I was hand-picked to succeed Sir Alex Ferguson at Manchester United.",
+      "In 2023, I guided West Ham United to victory in the UEFA Europa Conference League final in Prague.",
+      "In January 2025, I returned for a second spell as manager of Everton."
+    ],
+    "funFact": "He has been named League Managers Association (LMA) Manager of the Year three times across his career."
+  },
+  {
+    "id": "who-mgr-med-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Owen Coyle",
+    "aliases": ["owen coyle", "coyle"],
+    "clues": [
+      "A Scottish-born Republic of Ireland international striker, I managed St Johnstone before moving south to Turf Moor in November 2007.",
+      "In 2008–09, my attacking Burnley side knocked Chelsea, Fulham, and Arsenal out of the League Cup to reach the semi-finals.",
+      "In May 2009, Wade Elliott's curling goal against Sheffield United at Wembley saw my team end Burnley's 33-year exile from the top flight.",
+      "Later in my career, I managed Bolton Wanderers, Wigan Athletic, Blackburn Rovers, and Queen's Park.",
+      "I was the manager who led Burnley to their first-ever Premier League promotion in 2009."
+    ],
+    "funFact": "In August 2009, his newly promoted Burnley side beat reigning champions Manchester United 1–0 at Turf Moor on their first home Premier League night."
+  },
+  {
+    "id": "who-mgr-med-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Scott Parker",
+    "aliases": ["scott parker", "parker"],
+    "clues": [
+      "A tenacious England international midfielder, I played for Charlton, Chelsea, Newcastle, West Ham, Tottenham, and Fulham.",
+      "I began my managerial career by guiding both Fulham (2020) and Bournemouth (2022) to Premier League promotion.",
+      "In July 2024, I took over as head coach at Burnley following Vincent Kompany's departure.",
+      "In 2024–25, my Burnley side conceded just 16 goals in 46 Championship matches to earn automatic promotion with 100 points.",
+      "After leaving Turf Moor in 2026, I took charge of West Ham United in the Championship."
+    ],
+    "funFact": "His 2024–25 Burnley defence set an all-time English Football League record for fewest goals conceded per game across a 46-match season."
+  },
+  {
+    "id": "who-mgr-med-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Unai Emery",
+    "aliases": ["unai emery", "emery"],
+    "clues": [
+      "Born in the Basque Country, I made my name in Spain managing Almería and Valencia before becoming a European knockout specialist.",
+      "I won an extraordinary four UEFA Europa League titles across spells with Sevilla and Villarreal.",
+      "I managed Paris Saint-Germain and succeeded Arsène Wenger at Arsenal in 2018.",
+      "Appointed at Villa Park in October 2022, I transformed Aston Villa from relegation danger into Champions League contenders.",
+      "I am the Spanish manager of Aston Villa."
+    ],
+    "funFact": "He won three consecutive Europa League trophies with Sevilla between 2014 and 2016."
+  },
+  {
+    "id": "who-mgr-med-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Xabi Alonso",
+    "aliases": ["xabi alonso", "alonso"],
+    "clues": [
+      "As a world-class deep-lying playmaker, I won the Champions League with both Liverpool and Real Madrid, plus two Euros and a World Cup with Spain.",
+      "I began my senior coaching career in Germany at Bayer Leverkusen in 2022.",
+      "In 2023–24, I led Leverkusen to their first-ever Bundesliga title—going the entire domestic league and cup season unbeaten.",
+      "After managing Real Madrid, I arrived at Stamford Bridge in July 2026.",
+      "I am the Spanish head coach of Chelsea."
+    ],
+    "funFact": "His 2023–24 Bayer Leverkusen side went 51 consecutive matches unbeaten across all competitions before losing the Europa League final."
+  },
+  {
+    "id": "who-mgr-med-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Chris Wilder",
+    "aliases": ["chris wilder", "wilder"],
+    "clues": [
+      "Born in Stocksbridge, I managed Alfreton Town, Halifax Town, Oxford United, and Northampton Town before returning to my boyhood club.",
+      "Famous for pioneering 'overlapping centre-backs' in a 3-5-2 system that puzzled Premier League opponents.",
+      "I guided Sheffield United from League One all the way to a ninth-place Premier League finish in 2019–20.",
+      "I also had spells managing Middlesbrough and Watford before returning to Bramall Lane.",
+      "I am the straight-talking manager synonymous with Sheffield United."
+    ],
+    "funFact": "He won promotions with Oxford United, Northampton Town, and twice with Sheffield United across his managerial career."
+  },
+  {
+    "id": "who-mgr-med-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Daniel Farke",
+    "aliases": ["daniel farke", "farke"],
+    "clues": [
+      "A German former striker, I coached SV Lippstadt 08 and Borussia Dortmund II before moving to England in 2017.",
+      "Known for expansive, attacking possession football, I twice won the EFL Championship title with Norwich City (2019 and 2021).",
+      "After spells in Russia and with Borussia Mönchengladbach, I took charge at Elland Road in 2023.",
+      "I guided Leeds United back to the Premier League as Championship champions in 2025.",
+      "I am the German manager of Leeds United."
+    ],
+    "funFact": "He has won three separate EFL Championship titles as a manager across his spells with Norwich City and Leeds United."
+  },
+  {
+    "id": "who-mgr-med-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Nick Pope",
+    "aliases": ["nick pope", "pope"],
+    "clues": [
+      "Released by Ipswich Town as a teenager, I worked as a milkman and studied business marketing while playing non-league football for Bury Town.",
+      "I joined Burnley from Charlton Athletic in 2016 and seized my chance when Tom Heaton suffered a shoulder injury in 2017.",
+      "My towering 6ft 6in frame and reflex saves helped Burnley finish seventh in 2017–18 and reach Europe.",
+      "I kept 15 Premier League clean sheets in 2019–20—missing out on the Golden Glove by just one shutout—before later joining Newcastle United.",
+      "Former Burnley and England goalkeeper who rose from non-league football to Turf Moor stardom."
+    ],
+    "funFact": "Before signing for Charlton in 2011, he played in the seventh and eighth tiers of English non-league football."
+  },
+  {
+    "id": "who-mgr-med-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Ashley Barnes",
+    "aliases": ["ashley barnes", "barnes"],
+    "clues": [
+      "Born in Bath, I played for Plymouth Argyle and Brighton & Hove Albion before joining Burnley in January 2014.",
+      "Renowned at Turf Moor for relentless physicality, pressing defenders, and winding up opposition centre-backs.",
+      "In January 2021, my penalty at Anfield ended Liverpool's 68-game unbeaten home league run.",
+      "After a spell at Norwich City, I returned to Turf Moor for a second stint with the Clarets.",
+      "Cult-hero Burnley striker who scored over 50 goals for the club across multiple spells."
+    ],
+    "funFact": "He represented Austria at under-20 level through his Austrian paternal grandmother."
+  },
+  {
+    "id": "who-mgr-med-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Phil Parkinson",
+    "aliases": ["phil parkinson", "parkinson"],
+    "clues": [
+      "As a midfielder, I made over 350 appearances for Reading before launching my managerial career at Colchester United.",
+      "In 2012–13, I led fourth-tier Bradford City to the League Cup final at Wembley, knocking out Wigan, Arsenal, and Aston Villa along the way.",
+      "I also managed Hull City, Charlton Athletic, Bolton Wanderers, and Sunderland.",
+      "Appointed in 2021 under Hollywood owners Ryan Reynolds and Rob McElhenney, I guided Wrexham through back-to-back-to-back promotions into the Championship.",
+      "I am the long-serving manager of Wrexham."
+    ],
+    "funFact": "His consecutive promotions from the National League to the Championship made Wrexham the first club in the top five tiers of English football to achieve three straight promotions."
+  },
+  {
+    "id": "who-mgr-med-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Mauricio Pochettino",
+    "aliases": ["mauricio pochettino", "pochettino", "poch"],
+    "clues": [
+      "An Argentine former centre-back who played under Marcelo Bielsa at Newell's Old Boys and Espanyol.",
+      "I entered English management at Southampton in 2013 before spending five memorable years at Tottenham Hotspur.",
+      "I guided Spurs to second place in the 2016–17 Premier League and their first-ever Champions League final in 2019.",
+      "After managing Paris Saint-Germain, Chelsea, and the United States national team, I returned to Premier League management in November 2026.",
+      "I am the Argentine manager appointed at Manchester United in late 2026."
+    ],
+    "funFact": "During his playing career at Espanyol, he won two Copa del Rey trophies."
+  },
+  {
+    "id": "who-mgr-hard-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Fabio Celestini",
+    "aliases": ["fabio celestini", "celestini"],
+    "clues": [
+      "A Swiss former defensive midfielder, I won 35 caps for Switzerland and played club football in France and Spain for Troyes, Marseille, Levante, and Getafe.",
+      "As a manager in Switzerland, I coached Lausanne-Sport, Lugano, Luzern, Sion, and FC Basel, winning domestic silverware with Basel.",
+      "Following a spell in Russia with CSKA Moscow, I was appointed in Lancashire in late October 2026.",
+      "I replaced Nicky Hayen in the Turf Moor dugout during the 2026–27 Championship season.",
+      "I am the Swiss head coach of Burnley Football Club."
+    ],
+    "funFact": "He took charge of his first match as Burnley head coach at Turf Moor against Portsmouth on 31 October 2026."
+  },
+  {
+    "id": "who-mgr-hard-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Harry Potts",
+    "aliases": ["harry potts", "potts"],
+    "clues": [
+      "Born in Hetton-le-Hole, County Durham, I played inside-forward for Burnley between 1946 and 1950 before managing Shrewsbury Town.",
+      "Returning to Turf Moor as manager in 1958, I built a famously fluid, attacking side around Jimmy McIlroy, Jimmy Adamson, and John Connelly.",
+      "On the final day of the 1959–60 season, a 2–1 win at Maine Road against Manchester City crowned my side First Division champions.",
+      "I also led the club to the 1962 FA Cup final and later returned for a second managerial spell in 1977.",
+      "The street outside Turf Moor—Harry Potts Way—is named after this legendary title-winning Burnley manager."
+    ],
+    "funFact": "Burnley won the 1959–60 First Division title despite having never topped the table at any point until after the final match of the season."
+  },
+  {
+    "id": "who-mgr-hard-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Stan Ternent",
+    "aliases": ["stan ternent", "ternent"],
+    "clues": [
+      "A Gateshead-born former midfielder whose playing career was cut short by injury at Carlisle United.",
+      "I managed Blackpool, Hull City, and Bury—winning back-to-back promotions at Gigg Lane—before arriving at Turf Moor in 1998.",
+      "In 1999–2000, I guided Burnley to promotion to the second tier (Division One) with a final-day win at Scunthorpe United.",
+      "Under my management, Burnley also enjoyed famous cup runs, including knocking Fulham and Tottenham out of the 2002–03 League Cup.",
+      "I managed Burnley across six spirited years from 1998 to 2004."
+    ],
+    "funFact": "During his Burnley reign, he brought veterans like Ian Wright, Paul Gascoigne, and David May to Turf Moor."
+  },
+  {
+    "id": "who-mgr-hard-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Jimmy McIlroy",
+    "aliases": ["jimmy mcilroy", "mcilroy"],
+    "clues": [
+      "Signed from Glentoran in 1950 for £7,000, I was a graceful inside-forward who won 55 caps for Northern Ireland, starring at the 1958 World Cup.",
+      "I played 497 games and scored 131 goals for Burnley across 13 years, serving as the creative heartbeat of the 1959–60 league champions.",
+      "My controversial sale to Stoke City in 1963 sparked outrage among Clarets supporters.",
+      "Both the East Stand at Turf Moor and a street near the stadium bear my name.",
+      "Widely regarded as Burnley Football Club's greatest-ever player."
+    ],
+    "funFact": "He later returned to Burnley briefly as a coach and lived locally in the town for decades, earning Freedom of the Borough."
+  },
+  {
+    "id": "who-mgr-hard-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Brian Jensen",
+    "aliases": ["brian jensen", "jensen", "the beast"],
+    "clues": [
+      "Born in Nørrebro, Copenhagen, I played for AZ Alkmaar and West Bromwich Albion before signing for Burnley in 2003.",
+      "Standing 6ft 4in tall, my commanding physical presence and acrobatic reflexes earned me a fierce cult nickname from Turf Moor fans.",
+      "In November 2008, I saved two penalties in a League Cup shootout at Stamford Bridge to knock out Chelsea.",
+      "I kept a clean sheet at Wembley in the 2009 Championship play-off final to help fire Burnley into the Premier League.",
+      "Nicknamed 'The Beast', I am the Danish goalkeeper who made over 300 appearances for Burnley."
+    ],
+    "funFact": "In August 2009, he saved a Michael Carrick penalty at Turf Moor to preserve Burnley's historic 1–0 Premier League win over Manchester United."
+  },
+  {
+    "id": "who-mgr-hard-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Enzo Maresca",
+    "aliases": ["enzo maresca", "maresca"],
+    "clues": [
+      "An Italian former midfielder who played for West Bromwich Albion, Juventus, and Sevilla, winning two UEFA Cups in Spain.",
+      "I worked as an assistant coach under Pep Guardiola at Manchester City before winning the 2023–24 Championship title as manager of Leicester City.",
+      "I took charge at Chelsea in 2024, winning the UEFA Conference League and the 2025 FIFA Club World Cup.",
+      "In June 2026, I returned to the Etihad Stadium to succeed Pep Guardiola.",
+      "I am the Italian head coach of Manchester City."
+    ],
+    "funFact": "He coached Manchester City's Elite Development Squad to the Premier League 2 title in 2020–21 before moving into senior management."
+  },
+  {
+    "id": "who-mgr-hard-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Andoni Iraola",
+    "aliases": ["andoni iraola", "iraola"],
+    "clues": [
+      "A one-club playing legend at Athletic Bilbao, I made 510 senior appearances at right-back under coaches including Marcelo Bielsa.",
+      "I impressed as a young manager in Spain with Mirandés and Rayo Vallecano, earning a reputation for aggressive high pressing.",
+      "Between 2023 and 2026, I transformed Bournemouth into one of the Premier League's most dynamic, high-tempo sides.",
+      "In June 2026, I was appointed at Anfield to succeed Arne Slot.",
+      "I am the Basque head coach of Liverpool."
+    ],
+    "funFact": "As a player at Athletic Bilbao, he reached the 2012 UEFA Europa League final under Marcelo Bielsa."
+  },
+  {
+    "id": "who-mgr-hard-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Julien Stéphan",
+    "aliases": ["julien stephan", "julien stéphan", "stephan"],
+    "clues": [
+      "Son of longtime French national assistant coach Guy Stéphan, I began my coaching career in youth academies in France.",
+      "In 2019, I guided Stade Rennais to a dramatic Coupe de France final penalty shootout win over Paris Saint-Germain—their first trophy in 48 years.",
+      "I also managed Strasbourg in Ligue 1 before moving to English football in June 2025.",
+      "I manage in west London at Loftus Road.",
+      "I am the French head coach of Queens Park Rangers."
+    ],
+    "funFact": "Under his leadership in 2019–20, Rennes qualified for the UEFA Champions League group stage for the first time in the club's history."
+  },
+  {
+    "id": "who-mgr-hard-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Mark Robins",
+    "aliases": ["mark robins", "robins"],
+    "clues": [
+      "As a striker, I famously scored the 1990 FA Cup third-round winner at Nottingham Forest that is widely credited with saving Sir Alex Ferguson's job at Manchester United.",
+      "Across two spells at Coventry City, I rebuilt the club from League Two through League One to the 2023 Championship play-off final and 2024 FA Cup semi-final.",
+      "I have also managed Rotherham United, Barnsley, Huddersfield Town, and Scunthorpe United.",
+      "I took over at the bet365 Stadium in the Championship.",
+      "I am the veteran English manager of Stoke City."
+    ],
+    "funFact": "Before leaving Coventry City in late 2024, he had been the longest-serving manager in the top four tiers of English football."
+  },
+  {
+    "id": "who-mgr-hard-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "John Bond",
+    "aliases": ["john bond", "bond"],
+    "clues": [
+      "A former West Ham United right-back, I became well known in the 1970s and early 1980s for managing Norwich City and Manchester City—reaching the 1981 FA Cup final.",
+      "Appointed Burnley manager in June 1983 after relegation to the Third Division, my tenure at Turf Moor proved deeply turbulent.",
+      "I famously sold young right-back Lee Dixon to Chester City, claiming he would never make it as a footballer, as well as offloading Trevor Steven and Brian Laws.",
+      "Supporters protested fiercely outside Turf Moor before I resigned in August 1984.",
+      "Infamous 1980s Burnley manager who let future Arsenal and England star Lee Dixon leave Turf Moor."
+    ],
+    "funFact": "Lee Dixon went on to win four English league titles, three FA Cups, and 22 England caps after Bond let him leave Burnley."
   }
 ]

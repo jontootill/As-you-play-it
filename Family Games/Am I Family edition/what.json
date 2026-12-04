@@ -478,5 +478,485 @@
       "This revolutionary gene-editing tool won the 2020 Nobel Prize in Chemistry."
     ],
     "funFact": "In 2023, the UK became the first country in the world to approve a therapy based on this gene-editing tool to treat sickle-cell disease."
+  },
+  {
+    "id": "what-pl-easy-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Manchester United",
+    "aliases": ["manchester united", "man utd", "man united", "united"],
+    "clues": [
+      "This club won the inaugural Premier League title in 1992–93, ending a 26-year wait to be crowned champions of England.",
+      "Famous for dramatic late goals—often dubbed 'Fergie Time'—and academy graduates known as the Class of '92.",
+      "In 1998–99, they became the first English club to win the continental Treble of Premier League, FA Cup, and UEFA Champions League.",
+      "They play their home matches at Old Trafford, known as the 'Theatre of Dreams'.",
+      "Led to 13 Premier League titles by Sir Alex Ferguson, they are the Red Devils."
+    ],
+    "funFact": "No other manager has won more than four Premier League titles, making Sir Alex Ferguson's tally of 13 more than triple anyone else's."
+  },
+  {
+    "id": "what-pl-easy-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Arsenal",
+    "aliases": ["arsenal", "the gunners"],
+    "clues": [
+      "This north London club moved from Highbury to the 60,000-seat Emirates Stadium in 2006.",
+      "Under French manager Arsène Wenger, they revolutionised player nutrition, fitness, and scouting in English football.",
+      "During the 2003–04 season, they went all 38 league matches unbeaten—a feat that earned them a special gold version of the Premier League trophy.",
+      "After finishing runners-up three seasons in a row under Mikel Arteta, they returned to the summit by winning the 2025–26 Premier League title.",
+      "Nicknamed the Gunners, their famous squad from 2003–04 is known as 'The Invincibles'."
+    ],
+    "funFact": "Their unbeaten top-flight league run stretched to 49 matches across May 2003 and October 2004."
+  },
+  {
+    "id": "what-pl-easy-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Manchester City",
+    "aliases": ["manchester city", "man city", "city"],
+    "clues": [
+      "Before moving to the Etihad Stadium in 2003, this club played at Maine Road.",
+      "In May 2012, Sergio Agüero scored at 93:20 on the final day against QPR to seal their first Premier League crown on goal difference.",
+      "In 2017–18 under Pep Guardiola, they became the first team in English top-flight history to reach 100 points in a single season.",
+      "In 2023–24, they became the first English men's club ever to win four consecutive top-flight league titles.",
+      "Winners of the 2022–23 continental Treble, they wear sky blue shirts."
+    ],
+    "funFact": "During their 2017–18 'Centurions' campaign, they also set Premier League records for most goals scored (106) and biggest title-winning margin (19 points)."
+  },
+  {
+    "id": "what-pl-easy-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Chelsea",
+    "aliases": ["chelsea", "the blues"],
+    "clues": [
+      "Based at Stamford Bridge in west London, this club won its first Premier League title in 2004–05 under self-proclaimed 'Special One' José Mourinho.",
+      "During that 2004–05 title run, Petr Čech and John Terry helped them concede just 15 goals across 38 league games—an all-time Premier League defensive record.",
+      "They became the first London club to win the UEFA Champions League in 2012, repeating the feat in 2021.",
+      "Didier Drogba, Frank Lampard, and Eden Hazard are among their iconic Premier League-era stars.",
+      "Nicknamed the Blues, they have won five Premier League titles."
+    ],
+    "funFact": "Their record of conceding only 15 goals in a 38-game Premier League season remains unbroken more than two decades later."
+  },
+  {
+    "id": "what-pl-easy-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Liverpool",
+    "aliases": ["liverpool", "liverpool fc", "the reds"],
+    "clues": [
+      "Despite dominating English football in the 1970s and 1980s, this club waited 30 years for a league title until Jürgen Klopp guided them to glory in 2019–20.",
+      "In 2024–25 under Arne Slot, they equalled Manchester United's all-time record of 20 English top-flight league championships.",
+      "Mohamed Salah, Steven Gerrard, Virgil van Dijk, and Trent Alexander-Arnold are among their standout Premier League-era figures.",
+      "Supporters famously sing 'You'll Never Walk Alone' before kick-off at Anfield.",
+      "Nicknamed the Reds, they have won two Premier League titles alongside six European Cups."
+    ],
+    "funFact": "In 2019–20, they wrapped up the Premier League title with seven matches still to play—the earliest in terms of games remaining in competition history."
+  },
+  {
+    "id": "what-pl-easy-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Leicester City",
+    "aliases": ["leicester city", "leicester", "the foxes"],
+    "clues": [
+      "At the end of the 2014–15 season, this club pulled off a miraculous 'Great Escape' from relegation by winning seven of their final nine matches.",
+      "Bookmakers famously priced them at 5,000–1 outsiders to win the league before the 2015–16 season began.",
+      "Managed by Claudio Ranieri, they built a relentless counter-attacking team around Jamie Vardy, Riyad Mahrez, and N'Golo Kanté.",
+      "They lifted their first-ever FA Cup in 2021 by beating Chelsea 1–0 at Wembley.",
+      "Nicknamed the Foxes, their 2015–16 Premier League triumph is widely regarded as one of the greatest shocks in sporting history."
+    ],
+    "funFact": "Jamie Vardy broke Ruud van Nistelrooy's Premier League record during that title season by scoring in 11 consecutive league appearances."
+  },
+  {
+    "id": "what-pl-easy-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Premier League Trophy",
+    "aliases": ["premier league trophy", "the premier league trophy", "premier league"],
+    "clues": [
+      "Crafted in 1992 by royal jewellers Garrard & Co, it stands over 100 centimetres tall and weighs roughly 25 kilograms including its base.",
+      "Its design is inspired by the heraldic Three Lions of English football—two on the handles and a third symbolically formed by the winning captain lifting it.",
+      "A solid gold version was commissioned once to commemorate an unbeaten 38-game season.",
+      "Royal blue ribbons are tied to its handles when presented to the champions each May.",
+      "Only seven clubs have ever lifted this silver-gilt crown-topped trophy since 1992."
+    ],
+    "funFact": "Two identical versions exist—one held by the reigning champions and a spare kept by the Premier League so both contenders can have a trophy on hand during a final-day title race."
+  },
+  {
+    "id": "what-pl-easy-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "FA Cup",
+    "aliases": ["fa cup", "the fa cup", "football association challenge cup"],
+    "clues": [
+      "Founded in 1871, it is the oldest national football competition in the world.",
+      "Hundreds of clubs from non-league tiers all the way up to the Premier League enter each season.",
+      "Giant-killings in the Third Round each January are famous for pitting part-time clubs against top-flight giants.",
+      "Arsenal hold the record with 14 wins, while Crystal Palace (2025) and Manchester City (2026) are recent winners at Wembley.",
+      "Known for 'the magic of the cup', its famous silver trophy is contested every May at Wembley Stadium."
+    ],
+    "funFact": "Because the original 1871 trophy was stolen from a Birmingham shop window in 1895 and never found, the modern design dates from 1911."
+  },
+  {
+    "id": "what-pl-easy-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Tottenham Hotspur",
+    "aliases": ["tottenham hotspur", "tottenham", "spurs"],
+    "clues": [
+      "In 2019, this north London club opened a state-of-the-art 62,850-seat stadium featuring a retractable pitch and a golden cockerel perched on the roof.",
+      "Harry Kane scored 213 Premier League goals for them, while Son Heung-min became the first Asian player to win the Premier League Golden Boot.",
+      "Under Mauricio Pochettino, they finished runners-up in the 2016–17 Premier League and reached the 2019 Champions League final.",
+      "Their fierce local rivalry with Arsenal is known as the North London Derby.",
+      "Nicknamed Spurs, their club motto 'Audere est Facere' translates as 'To Dare Is to Do'."
+    ],
+    "funFact": "In 1960–61, before the Premier League era, they became the first English club in the 20th century to win the League and FA Cup Double."
+  },
+  {
+    "id": "what-pl-easy-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "easy",
+    "answer": "Premier League Golden Boot",
+    "aliases": ["premier league golden boot", "golden boot", "the golden boot"],
+    "clues": [
+      "Awarded at the end of every season since 1992–93, when Teddy Sheringham won the inaugural prize with 22 goals.",
+      "Thierry Henry won it a record four times during his spell at Arsenal.",
+      "In 2022–23, Erling Haaland shattered the single-season record by winning it with 36 goals.",
+      "If two or more players finish tied on goals, the award is shared rather than decided on assists.",
+      "It is the annual trophy given to the Premier League's top goalscorer."
+    ],
+    "funFact": "In 2018–19, three African forwards—Mohamed Salah, Sadio Mané, and Pierre-Emerick Aubameyang—shared the award on 22 goals each."
+  },
+  {
+    "id": "what-pl-med-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Blackburn Rovers",
+    "aliases": ["blackburn rovers", "blackburn"],
+    "clues": [
+      "Backed by local steelworks owner Jack Walker and managed by Kenny Dalglish, this Lancashire club rose from the second tier to English champions in three years.",
+      "Their famous striking partnership of Alan Shearer and Chris Sutton was nicknamed 'SAS' and scored 49 league goals between them in 1994–95.",
+      "Despite losing 2–1 at Liverpool on the final day of 1994–95, they still clinched the title because Manchester United failed to beat West Ham.",
+      "They remain the only Premier League champions to have later been relegated all the way down to the third tier (League One).",
+      "Playing at Ewood Park in blue-and-white halves, they were the first club other than Manchester United to win the Premier League."
+    ],
+    "funFact": "They are one of the twelve founder members of the Football League in 1888 and won three consecutive FA Cups in the 1880s."
+  },
+  {
+    "id": "what-pl-med-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Newcastle United",
+    "aliases": ["newcastle united", "newcastle", "the magpies"],
+    "clues": [
+      "Managed by Kevin Keegan in 1995–96, their thrilling attacking team—known as 'The Entertainers'—blew a 12-point lead to finish runners-up.",
+      "Local hero Alan Shearer joined them for a then-world-record £15 million in 1996 and went on to become the Premier League's all-time top scorer with 260 goals.",
+      "In March 2025, they ended a 70-year wait for a major domestic trophy by beating Liverpool in the EFL Cup final.",
+      "Over 52,000 fans pack into St James' Park high above the city centre.",
+      "Nicknamed the Magpies (or the Toon), they wear famous black-and-white vertical stripes."
+    ],
+    "funFact": "Their 4–3 defeat at Anfield against Liverpool in April 1996 was voted the greatest match in the first 20 years of the Premier League."
+  },
+  {
+    "id": "what-pl-med-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Everton",
+    "aliases": ["everton", "the toffees"],
+    "clues": [
+      "After 133 years at Goodison Park, this Merseyside club moved into their new waterfront stadium at Bramley-Moore Dock in 2025.",
+      "They last lifted major silverware in 1995, beating Manchester United 1–0 in the FA Cup final through a Paul Rideout header.",
+      "A 16-year-old Wayne Rooney announced himself in 2002 with a last-minute curling winner against Arsenal that ended a 30-match unbeaten run.",
+      "Under David Moyes in 2004–05, they finished fourth in the Premier League to qualify for the Champions League qualifiers.",
+      "Nicknamed the Toffees, they are Liverpool's royal-blue city rivals."
+    ],
+    "funFact": "They have spent more seasons in the English top flight than any other club in history."
+  },
+  {
+    "id": "what-pl-med-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "EFL Cup",
+    "aliases": ["efl cup", "carabao cup", "league cup", "football league cup"],
+    "clues": [
+      "First contested in 1960–61, it is open to all 92 clubs across the Premier League and the three divisions of the English Football League.",
+      "Unlike the FA Cup, its semi-finals are traditionally played over two legs—home and away.",
+      "Over the Premier League era it has carried sponsor names including Coca-Cola, Worthington, Carling, Capital One, and Carabao.",
+      "Liverpool hold the all-time record with 10 wins, ahead of Manchester City's nine after their 2026 final triumph over Arsenal.",
+      "Played at Wembley each spring, it is English football's secondary domestic knockout cup."
+    ],
+    "funFact": "Its famous three-handled silver trophy is the original cup created in 1960, unlike the FA Cup which has been replaced multiple times."
+  },
+  {
+    "id": "what-pl-med-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Wigan Athletic",
+    "aliases": ["wigan athletic", "wigan", "the latics"],
+    "clues": [
+      "Elected to the Football League only in 1978, this Greater Manchester club climbed all four divisions to reach the Premier League in 2005.",
+      "Under Roberto Martínez, they gained a reputation for dramatic late-season escapes from relegation.",
+      "In May 2013, Ben Watson headed a 91st-minute winner against Manchester City at Wembley to pull off a huge FA Cup final upset.",
+      "Just three days after winning that FA Cup, a 4–1 defeat at Arsenal made them the first club ever to win the FA Cup and be relegated in the same season.",
+      "Nicknamed the Latics, they spent eight consecutive seasons in the Premier League from 2005 to 2013."
+    ],
+    "funFact": "In their debut 2005–06 Premier League season, they also reached the League Cup final, losing 4–0 to Manchester United."
+  },
+  {
+    "id": "what-pl-med-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Portsmouth",
+    "aliases": ["portsmouth", "pompey"],
+    "clues": [
+      "Playing at atmospheric Fratton Park on England's south coast, this club spent seven seasons in the Premier League between 2003 and 2010.",
+      "Managed by Harry Redknapp, their late-2000s squad featured Sol Campbell, David James, Jermain Defoe, and Nwankwo Kanu.",
+      "In May 2008, Kanu scored the only goal against Cardiff City to win the club's first FA Cup since 1939.",
+      "Severe financial turmoil saw them become the first Premier League club to enter administration in 2010, incurring a nine-point deduction.",
+      "Nicknamed Pompey, their fans' famous chime is heard across Fratton Park."
+    ],
+    "funFact": "Because Portsmouth held the FA Cup when World War II broke out in 1939 and the competition was suspended until 1945, they technically held the trophy for seven years."
+  },
+  {
+    "id": "what-pl-med-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Aston Villa",
+    "aliases": ["aston villa", "villa"],
+    "clues": [
+      "Founder members of both the Football League in 1888 and the Premier League in 1992, this Birmingham club plays at Villa Park.",
+      "They finished runners-up in the very first Premier League season in 1992–93 under Ron Atkinson.",
+      "Under Unai Emery in 2023–24, they finished fourth to return to Europe's top club competition for the first time since 1983.",
+      "Jack Grealish, Dwight Yorke, and Ollie Watkins are among their standout Premier League-era players.",
+      "Winners of the 1982 European Cup, they wear famous claret and blue shirts."
+    ],
+    "funFact": "Villa Park has hosted more FA Cup semi-finals than any other stadium in England."
+  },
+  {
+    "id": "what-pl-med-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "FA Community Shield",
+    "aliases": ["community shield", "fa community shield", "charity shield", "fa charity shield"],
+    "clues": [
+      "Known as the Charity Shield until 2002, this annual match serves as the traditional curtain-raiser to the English football season.",
+      "It is contested each August between the previous season's Premier League champions and FA Cup winners.",
+      "If one club wins the Double, the Premier League runners-up take the second spot.",
+      "Unlike most cup matches, drawn games go straight to a penalty shootout without extra time.",
+      "Played at Wembley Stadium, this silver-and-gilt plate kicks off the new domestic campaign."
+    ],
+    "funFact": "Manchester United have won this curtain-raiser more times than any other club, lifting it 21 times."
+  },
+  {
+    "id": "what-pl-med-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Leeds United",
+    "aliases": ["leeds united", "leeds"],
+    "clues": [
+      "Crowned the last-ever champions of the old First Division in 1991–92 just before the Premier League launched.",
+      "Around the turn of the millennium, David O'Leary's young squad featuring Harry Kewell, Mark Viduka, and Rio Ferdinand reached the 2001 Champions League semi-finals.",
+      "A financial collapse led to relegation in 2004 and a 16-year exile outside the top flight until Marcelo Bielsa guided them back in 2020.",
+      "They play in all-white kits at Elland Road.",
+      "Nicknamed the Peacocks or the Whites, they are West Yorkshire's biggest club."
+    ],
+    "funFact": "In 1992–93, they became the only defending top-flight English champions to go an entire league season without winning a single away match."
+  },
+  {
+    "id": "what-pl-med-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "medium",
+    "answer": "Crystal Palace",
+    "aliases": ["crystal palace", "palace", "the eagles"],
+    "clues": [
+      "Based at Selhurst Park in south London, this club was relegated from the Premier League four times in the 1990s and 2000s before establishing a long top-flight stay from 2013.",
+      "Wilfried Zaha, Ian Wright, and Eberechi Eze are among their most celebrated modern attackers.",
+      "They lost FA Cup finals in 1990 and 2016—both to Manchester United after extra time or a replay.",
+      "In May 2025, under Oliver Glasner, they defeated Manchester City 1–0 at Wembley to win the first major trophy in their history.",
+      "Nicknamed the Eagles, they wear red-and-blue stripes."
+    ],
+    "funFact": "Selhurst Park was also used as the filming location for AFC Richmond's stadium, Nelson Road, in the television series 'Ted Lasso'."
+  },
+  {
+    "id": "what-pl-hard-1",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Derby County",
+    "aliases": ["derby county", "derby", "the rams"],
+    "clues": [
+      "Playing at Pride Park, this East Midlands club finished in the top half of the Premier League in consecutive seasons under Jim Smith in the late 1990s.",
+      "In 2007–08, managed first by Billy Davies and then Paul Jewell, they endured one of the most statistically dismal campaigns in European top-flight history.",
+      "They won just a single league match all season—a 1–0 home victory over Newcastle United in September 2007—and went 32 consecutive games without a win.",
+      "They were relegated before March ended, finishing with a goal difference of minus 69.",
+      "Nicknamed the Rams, they hold the infamous Premier League record for fewest points in a season with just 11."
+    ],
+    "funFact": "Before the Premier League era, they were twice English champions in the 1970s under Brian Clough and Dave Mackay."
+  },
+  {
+    "id": "what-pl-hard-2",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Swindon Town",
+    "aliases": ["swindon town", "swindon", "the robins"],
+    "clues": [
+      "Guided to promotion via the 1993 play-offs by player-manager Glenn Hoddle, this Wiltshire club spent just one season in the Premier League (1993–94).",
+      "Playing an adventurous, open style under new boss John Gorman, they became involved in high-scoring shootouts every week.",
+      "Norwegian striker Jan Åge Fjørtoft scored 12 league goals for them, including a famous hat-trick against Coventry City.",
+      "They conceded 100 goals in 42 matches—still the most goals ever conceded in a single Premier League campaign.",
+      "Playing at the County Ground in red and white, they are the only Premier League club from Wiltshire."
+    ],
+    "funFact": "They had actually won promotion on the pitch in 1990 too, only to be demoted by the Football League over illegal payments before finally reaching the top flight in 1993."
+  },
+  {
+    "id": "what-pl-hard-3",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Wimbledon",
+    "aliases": ["wimbledon", "wimbledon fc", "the dons", "crazy gang"],
+    "clues": [
+      "Without a permanent top-flight ground of their own during the 1990s, this south London club shared Selhurst Park with Crystal Palace.",
+      "Their direct, physical, irreverent squad—nicknamed 'The Crazy Gang'—regularly punched far above its budget in the Premier League.",
+      "In 1993–94 under Joe Kinnear, they finished sixth in the Premier League, ahead of Liverpool, Tottenham, and Everton.",
+      "Vinnie Jones, John Fashanu, and Robbie Earle were synonymous with their combative identity before relegation in 2000.",
+      "Winners of the 1988 FA Cup, their controversial relocation to Milton Keynes in 2003 led fans to found AFC Wimbledon."
+    ],
+    "funFact": "Before winning promotion to the First Division in 1986, they had been a non-league Southern League club as recently as 1977."
+  },
+  {
+    "id": "what-pl-hard-4",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Middlesbrough",
+    "aliases": ["middlesbrough", "boro"],
+    "clues": [
+      "Playing at the Riverside Stadium, this Teesside club famously attracted Brazilian stars Juninho, Emerson, and Branco in the mid-1990s.",
+      "In 1996–97, they reached both domestic cup finals—losing both—and were relegated after being docked three points for failing to fulfil a fixture against Blackburn.",
+      "In February 2004, goals from Joseph-Désiré Job and Boudewijn Zenden beat Bolton Wanderers 2–1 in Cardiff to win the club's first-ever major trophy.",
+      "Under Steve McClaren, they also reached the 2006 UEFA Cup final after two miraculous late comebacks against Basel and Steaua Bucharest.",
+      "Nicknamed Boro, they won the 2004 League Cup."
+    ],
+    "funFact": "On the final day of the 2007–08 Premier League season, they thrashed Manchester City 8–1—still City's heaviest defeat of the modern era."
+  },
+  {
+    "id": "what-pl-hard-5",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Swansea City",
+    "aliases": ["swansea city", "swansea", "the swans"],
+    "clues": [
+      "In 2011, they became the first Welsh club ever to play in the Premier League after winning the Championship play-off final at Wembley.",
+      "Known for crisp, Spanish-influenced possession football under Roberto Martínez, Brendan Rodgers, and Michael Laudrup.",
+      "In February 2013, they thrashed League Two Bradford City 5–0 at Wembley to win the League Cup—the first major English trophy ever won by a Welsh club.",
+      "Michu scored 18 Premier League goals in his debut 2012–13 campaign for them.",
+      "Nicknamed the Swans, they spent seven consecutive seasons in the Premier League from 2011 to 2018."
+    ],
+    "funFact": "Because they won the English League Cup in 2013, they represented England in the following season's UEFA Europa League despite being based in Wales."
+  },
+  {
+    "id": "what-pl-hard-6",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Birmingham City",
+    "aliases": ["birmingham city", "birmingham", "blues"],
+    "clues": [
+      "Playing at St Andrew's, this Midlands club spent seven seasons in the Premier League across three spells between 2002 and 2011.",
+      "Under Alex McLeish in 2009–10, they achieved their highest finish of the Premier League era in ninth place.",
+      "In February 2011, Obafemi Martins pounced on a mix-up between Arsenal's Wojciech Szczęsny and Laurent Koscielny to score an 89th-minute League Cup final winner.",
+      "Just three months after lifting that Wembley trophy, they were relegated from the Premier League on the final day.",
+      "Nicknamed Blues, they are Aston Villa's fierce Second City rivals."
+    ],
+    "funFact": "In 2020, the club famously retired the number 22 shirt of teenage academy graduate Jude Bellingham after just one senior season before his move to Borussia Dortmund."
+  },
+  {
+    "id": "what-pl-hard-7",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Oldham Athletic",
+    "aliases": ["oldham athletic", "oldham", "the latics"],
+    "clues": [
+      "Managed by Joe Royle, this Greater Manchester club was a founder member of the Premier League in 1992–93.",
+      "Playing on an artificial plastic pitch at Boundary Park until 1991, they were known for giant-killing cup runs and dramatic finishes.",
+      "On the final day of 1992–93, they beat Southampton 4–3 to survive relegation on goal difference ahead of Crystal Palace.",
+      "Relegated in 1994, they later became the first former Premier League club to drop out of the English Football League altogether into the National League in 2022.",
+      "Nicknamed the Latics, their 1990s squad featured striker Frankie Bunn and winger Neil Redfearn."
+    ],
+    "funFact": "Frankie Bunn still holds the League Cup record for most goals by one player in a single match, scoring six against Scarborough in 1989."
+  },
+  {
+    "id": "what-pl-hard-8",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Bradford City",
+    "aliases": ["bradford city", "bradford", "the bantams"],
+    "clues": [
+      "Playing at Valley Parade, this West Yorkshire club spent two seasons in the Premier League between 1999 and 2001.",
+      "In May 2000, a David Wetherall header beat Liverpool 1–0 on the final day to keep them in the Premier League on 36 points.",
+      "They signed Italian striker Benito Carbone in 2000 on huge wages before financial administration hit following relegation in 2001.",
+      "In 2012–13, while in League Two, they knocked out Wigan, Arsenal, and Aston Villa to become the first fourth-tier club in 51 years to reach the League Cup final.",
+      "Nicknamed the Bantams, they wear distinctive claret and amber stripes."
+    ],
+    "funFact": "Their survival total of 36 points in 1999–2000 was the lowest points tally ever to avoid relegation in a 38-game Premier League season until Nottingham Forest survived with 32 in 2023–24."
+  },
+  {
+    "id": "what-pl-hard-9",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Barnsley",
+    "aliases": ["barnsley", "the tykes"],
+    "clues": [
+      "Guided to the top flight for the very first time in their 110-year history by Danny Wilson in 1997, this South Yorkshire club spent just one season in the Premier League.",
+      "Playing at Oakwell, their lone top-flight campaign (1997–98) included a famous 1–0 away win at Anfield against Liverpool.",
+      "In that same 1997–98 season, they knocked Manchester United out of the FA Cup after a thrilling replay at Oakwell.",
+      "Despite 10 home wins, poor away results and heavy defeats like a 7–0 loss at Old Trafford sent them straight back down.",
+      "Nicknamed the Tykes, their 1997–98 Premier League side featured Ashley Ward, Neil Redfearn, and Darren Barnard."
+    ],
+    "funFact": "Before 1997, they held the record for spending the most seasons in England's second tier without ever reaching the top division."
+  },
+  {
+    "id": "what-pl-hard-10",
+    "topic": "Sport",
+    "subtopic": "Football",
+    "difficulty": "hard",
+    "answer": "Premier League Playmaker of the Season",
+    "aliases": ["premier league playmaker of the season", "playmaker of the season", "playmaker award"],
+    "clues": [
+      "Introduced for the 2017–18 season, making it the youngest of the Premier League's major individual end-of-season statistical awards.",
+      "Kevin De Bruyne won the inaugural prize with 16 assists and has won it a record three times in total.",
+      "In 2019–20, De Bruyne matched Thierry Henry's all-time single-season Premier League record of 20 assists while winning it.",
+      "Harry Kane won both this prize and the Golden Boot in the same 2020–21 campaign.",
+      "It is the annual Premier League trophy awarded to the player with the most assists in a season."
+    ],
+    "funFact": "Only two players in Premier League history—Andy Cole in 1993–94 and Harry Kane in 2020–21—have finished a season leading the league in both goals and assists."
   }
 ]

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top 10s — Family Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="chamber-frame">
+    <div class="top-bar">
+      <a class="back-link" href="../index.html">← Family Games</a>
+    </div>
+
+    <header class="chamber-header">
+      <p class="eyebrow">Family &amp; General Knowledge</p>
+      <h1>Top 10s</h1>
+      <div class="ornament"><span></span><span class="symbol">✦</span><span></span></div>
+      <p class="subtitle">Name the top ten. Guess in any order and each answer finds its place.</p>
+    </header>
+
+    <section id="top10-app">
+
+      <!-- Toolbar: difficulty buttons + category filter -->
+      <div class="mystery-toolbar">
+        <div class="mode-grid" id="difficulty-buttons">
+          <button type="button" class="mode-big-btn active" data-difficulty="easy">Easy</button>
+          <button type="button" class="mode-big-btn" data-difficulty="medium">Medium</button>
+          <button type="button" class="mode-big-btn" data-difficulty="hard">Hard</button>
+        </div>
+
+        <div class="filter-row">
+          <label for="category-filter">
+            Category
+            <select id="category-filter">
+              <option value="all">All categories</option>
+            </select>
+          </label>
+          <label for="topic-select">
+            Topic
+            <select id="topic-select"></select>
+          </label>
+        </div>
+
+        <div class="scoreboard">
+          <span>Found: <strong id="found-count">0</strong> / 10</span>
+          <span>Guesses: <strong id="guess-count">0</strong></span>
+          <span>Score: <strong id="score">0</strong></span>
+        </div>
+      </div>
+
+      <!-- Game card -->
+      <article class="mystery-card" id="game-card">
+        <div class="card-meta">
+          <span class="card-tag" id="card-category"></span>
+          <span class="points-badge" id="card-difficulty"></span>
+        </div>
+
+        <h2 id="topic-title"></h2>
+        <p class="block-tag" id="topic-meta"></p>
+
+        <!-- MEDIUM / HARD mode: free guess box (top of the card, so no scrolling) -->
+        <div class="guess-zone" id="guess-zone" hidden>
+          <form class="gate-form" id="guess-form" autocomplete="off">
+            <label class="sr-only" for="guess-input">Your guess</label>
+            <input type="text" id="guess-input" placeholder="Type an answer…" />
+            <button type="submit" class="primary-btn">Guess</button>
+          </form>
+          <p class="gate-error" id="guess-message" aria-live="polite"></p>
+
+          <div class="clue-actions">
+            <button type="button" class="primary-btn" id="hint-btn" hidden>Hint</button>
+            <button type="button" class="link-reset-btn" id="give-up-btn">Give up &amp; reveal</button>
+          </div>
+        </div>
+
+        <!-- The 10 rank slots (filled by top-10.js) -->
+        <ol class="clues-list" id="slots"></ol>
+
+        <!-- MEDIUM / HARD mode: guesses so far (sits under the slots) -->
+        <div class="guess-zone" id="history-zone" hidden>
+          <p class="block-tag">Guesses so far</p>
+          <p class="fun-fact" id="guess-history"></p>
+        </div>
+
+        <!-- EASY mode: answer boxes to drag, always at the bottom of the card -->
+        <div class="guess-zone" id="order-zone" hidden>
+          <p class="final-clue-note">Drag the answers into the correct order, then check.</p>
+          <ul class="mc-grid" id="order-pool"></ul>
+          <p class="gate-error" id="order-message" aria-live="polite"></p>
+          <button type="button" class="primary-btn" id="check-order-btn">Check order</button>
+        </div>
+
+        <!-- End of round -->
+        <div class="reveal-panel" id="reveal-panel" hidden>
+          <p class="card-tag" id="result-tag"></p>
+          <h2 id="result-heading"></h2>
+          <p class="fun-fact" id="fun-fact"></p>
+          <div class="replay-actions">
+            <button type="button" class="primary-btn" id="next-btn">Next topic</button>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <script src="top-10.js"></script>
+</body>
+</html>
