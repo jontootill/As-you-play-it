@@ -4636,28 +4636,6 @@
     "funFact": "Smith and Jones together make up over 2% of the entire population of England and Wales."
   },
   {
-    "id": "top10-uk-surnames-occupational-medium-1",
-    "category": "UK",
-    "title": "Top 10 occupational British surnames (by overall popularity)",
-    "difficulty": "medium",
-    "source": "University of the West of England / ONS Surname Data",
-    "year": 2026,
-    "metricLabel": "overall UK rank",
-    "items": [
-      { "rank": 1, "answer": "Smith", "aliases": ["smith"], "value": 1 },
-      { "rank": 2, "answer": "Taylor", "aliases": ["taylor"], "value": 4 },
-      { "rank": 3, "answer": "Walker", "aliases": ["walker"], "value": 15 },
-      { "rank": 4, "answer": "Wright", "aliases": ["wright"], "value": 14 },
-      { "rank": 5, "answer": "Clarke", "aliases": ["clarke", "clark"], "value": 23 },
-      { "rank": 6, "answer": "Turner", "aliases": ["turner"], "value": 27 },
-      { "rank": 7, "answer": "Cooper", "aliases": ["cooper"], "value": 29 },
-      { "rank": 8, "answer": "Baker", "aliases": ["baker"], "value": 37 },
-      { "rank": 9, "answer": "Parker", "aliases": ["parker"], "value": 46 },
-      { "rank": 10, "answer": "Cook", "aliases": ["cook"], "value": 53 }
-    ],
-    "funFact": "A 'Walker' wasn't a hiker—it was an occupational name for a cloth fuller who trampled wet woollen cloth to thicken it."
-  },
-  {
     "id": "top10-uk-surnames-colour-nature-hard-1",
     "category": "UK",
     "title": "Top 10 colour & landscape British surnames (by overall rank)",

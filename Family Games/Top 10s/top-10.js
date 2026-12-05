@@ -3,6 +3,9 @@
    Step 2: load JSON, filters, render 10 slots            (done)
    Step 3: guess checking, aliases, drag-to-order, hint,
            give up and a basic end of round                (this file)
+           - typing guesses works on every difficulty
+           - Hint is always available
+           - Easy: the rearrange options are opened with a button
    Step 4: scoring tweaks, end screen polish               (next)
    ========================================================= */
 
@@ -12,7 +15,6 @@
   const DATA_FILE = "top-10.json";
   const SLOT_COUNT = 10;
   const POINTS_PER_ANSWER = 10;     // simple scoring for now (refined in step 4)
-  const HINT_AFTER_GUESSES = 10;    // hint button appears after this many guesses
 
   /* ---------- State ---------- */
   const state = {
@@ -26,6 +28,7 @@
     placed: {},              // easy mode: slot rank -> card rank (not yet locked)
     poolOrder: [],           // easy mode: shuffled card ranks
     selectedCard: null,      // easy mode: card picked by click
+    optionsShown: false,     // easy mode: has the player opened the rearrange options?
     score: 0,
     hintsUsed: 0,
     finished: false
@@ -57,6 +60,7 @@
     guessInput: $("guess-input"),
     guessMessage: $("guess-message"),
     hintBtn: $("hint-btn"),
+    optionsBtn: $("options-btn"),
     giveUpBtn: $("give-up-btn"),
     guessHistory: $("guess-history"),
     revealPanel: $("reveal-panel"),
@@ -282,18 +286,15 @@
   }
 
   function renderHistory() {
-    els.guessHistory.textContent = state.guesses.length
-      ? state.guesses.map((g) => `${g.correct ? "✓" : "✗"} ${g.text}`).join("   ·   ")
+    const typed = state.guesses.filter((g) => !g.check);   // order checks are not typed guesses
+    els.guessHistory.textContent = typed.length
+      ? typed.map((g) => `${g.correct ? "✓" : "✗"} ${g.text}`).join("   ·   ")
       : "None yet.";
   }
 
+  // The hint button is available the whole time a round is in play
   function updateHintButton() {
-    const show =
-      !isEasy() &&
-      !state.finished &&
-      state.guesses.length >= HINT_AFTER_GUESSES &&
-      state.found.size < SLOT_COUNT;
-    els.hintBtn.hidden = !show;
+    els.hintBtn.hidden = state.finished || state.found.size >= SLOT_COUNT;
   }
 
   // Uses an inline display value as well as [hidden], because a CSS rule such as
@@ -303,21 +304,46 @@
     zone.style.display = visible ? "" : "none";
   }
 
+  // Typing guesses works on every difficulty. On easy, the drag-to-rearrange
+  // options stay hidden until the player presses the options button.
   function showModeZones() {
     const easy = isEasy();
-    setZoneVisible(els.orderZone, easy);
-    setZoneVisible(els.guessZone, !easy);
-    setZoneVisible(els.historyZone, !easy);
+    setZoneVisible(els.guessZone, true);
+    setZoneVisible(els.historyZone, true);
+    setZoneVisible(els.orderZone, easy && state.optionsShown);
+
+    els.optionsBtn.hidden = !easy;
+    els.optionsBtn.textContent = state.optionsShown
+      ? "Hide options"
+      : "Show options to rearrange";
   }
 
   function setInputsDisabled(disabled) {
     els.guessInput.disabled = disabled;
     els.guessForm.querySelector("button").disabled = disabled;
     els.giveUpBtn.disabled = disabled;
+    els.optionsBtn.disabled = disabled;
     els.checkOrderBtn.disabled = disabled;
   }
 
-  /* ---------- Free guess (medium / hard) ---------- */
+  /* ---------- Locking in an answer ---------- */
+
+  // Marks a rank as found and tidies up any easy-mode card that was in the way
+  function lockRank(rank) {
+    state.found.add(rank);
+    delete state.placed[rank];   // a card sitting in this slot goes back to the pool
+    Object.entries(state.placed).forEach(([slot, card]) => {
+      if (card === rank) {       // this answer's card was placed in the wrong slot
+        delete state.placed[slot];
+        paintSlot(Number(slot));
+      }
+    });
+    if (state.selectedCard === rank) state.selectedCard = null;
+    fillSlot(rank);
+    renderOrderPool();
+  }
+
+  /* ---------- Free guess (all difficulties) ---------- */
 
   function findMatch(normalisedGuess) {
     return state.topic.items.find((item) =>
@@ -328,7 +354,7 @@
   }
 
   function handleGuess(rawGuess) {
-    if (state.finished || isEasy()) return;
+    if (state.finished) return;
 
     const text = rawGuess.trim();
     if (!text) return;
@@ -356,9 +382,8 @@
     state.guesses.push({ text, correct: Boolean(match) });
 
     if (match) {
-      state.found.add(match.rank);
       state.score += POINTS_PER_ANSWER;
-      fillSlot(match.rank);
+      lockRank(match.rank);
       setMessage(els.guessMessage, `Correct! ${match.answer} is number ${match.rank}.`, true);
     } else {
       setMessage(els.guessMessage, `"${text}" isn't in the top 10.`);
@@ -424,7 +449,7 @@
       delete state.placed[rank];   // wrong cards go back to the pool
     }
 
-    state.guesses.push({ text: "order check", correct: correctNow > 0 });
+    state.guesses.push({ text: "order check", correct: correctNow > 0, check: true });
 
     for (let rank = 1; rank <= SLOT_COUNT; rank++) paintSlot(rank);
     wrongSlots.forEach((rank) => {
@@ -488,6 +513,7 @@
     state.placed = {};
     state.poolOrder = shuffle(topic.items.map((item) => item.rank));
     state.selectedCard = null;
+    state.optionsShown = false;
     state.score = 0;
     state.hintsUsed = 0;
     state.finished = false;
@@ -513,13 +539,13 @@
     setMessage(els.guessMessage, "");
     setMessage(els.orderMessage, "");
     renderHistory();
-    els.hintBtn.hidden = true;
+    updateHintButton();
     els.revealPanel.hidden = true;
 
     els.topicSelect.value = topic.id;
     updateScoreboard();
 
-    if (!isEasy()) els.guessInput.focus();
+    els.guessInput.focus();
   }
 
   function refreshTopicList({ pickRandom = false } = {}) {
@@ -579,6 +605,15 @@
     });
     els.hintBtn.addEventListener("click", giveHint);
     els.giveUpBtn.addEventListener("click", giveUp);
+
+    // Easy mode: show or hide the drag-to-rearrange options
+    els.optionsBtn.addEventListener("click", () => {
+      if (state.finished || !isEasy()) return;
+      state.optionsShown = !state.optionsShown;
+      state.selectedCard = null;
+      showModeZones();
+      renderOrderPool();
+    });
 
     // Easy mode: check button
     els.checkOrderBtn.addEventListener("click", checkOrder);

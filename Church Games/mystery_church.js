@@ -21,8 +21,9 @@
   if (!app) return;
 
   const basePath = app.dataset.basePath || ".";
-  const initialMode = app.dataset.mode || new URLSearchParams(window.location.search).get("mode") || "who";
+  const initialMode = app.dataset.mode || new URLSearchParams(window.location.search).get("mode") || "cfm";
   const isScriptureMode = app.dataset.filterBy === "scripture";
+  const defaultWeek = Number(app.dataset.defaultWeek) || 49;
 
   const state = {
     allCards: [],
@@ -34,8 +35,8 @@
     activePlayer: "Player 1",
     league: loadLeague(),
     mode: initialMode,
-    scope: isScriptureMode ? "all" : (initialMode === "cfm" ? "week" : "all"),
-    selectedWeek: null,
+    scope: isScriptureMode ? "all" : "week",
+    selectedWeek: defaultWeek,
     selectedScripture: "ALL",
     multipleChoice: false,
     roundOver: false,
@@ -120,16 +121,16 @@
     return copy;
   }
 
-  function getISOWeek(date = new Date()) {
-    const d = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()));
-    const dayNum = d.getUTCDay() || 7;
-    d.setUTCDate(d.getUTCDate() + 4 - dayNum);
-    const yearStart = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
-    return Math.ceil((((d - yearStart) / 86400000) + 1) / 7);
-  }
-
   function getCardBookOrEra(card) {
     return (card.scripture || card.period || "").trim();
+  }
+
+  function getAvailableWeeks() {
+    return [...new Set(
+      state.allCards
+        .map(c => Number(c.week))
+        .filter(w => Number.isInteger(w) && w > 0)
+    )].sort((a, b) => a - b);
   }
 
   // --- Data Loading ---
@@ -148,32 +149,36 @@
     );
     state.allCards = results.flat();
 
-    const availableWeeks = [...new Set(state.allCards.map(c => c.week).filter(Boolean))].sort((a, b) => a - b);
-    const currentWeek = getISOWeek();
-    state.selectedWeek = availableWeeks.includes(currentWeek)
-      ? currentWeek
-      : (availableWeeks[availableWeeks.length - 1] || null);
+    const availableWeeks = getAvailableWeeks();
+    if (availableWeeks.includes(defaultWeek)) {
+      state.selectedWeek = defaultWeek;
+    } else if (availableWeeks.length > 0) {
+      state.selectedWeek = availableWeeks[availableWeeks.length - 1];
+    } else {
+      state.selectedWeek = null;
+    }
   }
 
-  function buildDeck() {
+  function getFilteredPool() {
     let pool = [...state.allCards];
+
+    if (!isScriptureMode && state.scope === "week" && state.selectedWeek !== null) {
+      pool = pool.filter(c => Number(c.week) === Number(state.selectedWeek));
+    }
 
     if (state.mode !== "cfm") {
       pool = pool.filter(c => c.category === state.mode);
     }
 
-    if (isScriptureMode) {
-      if (state.selectedScripture !== "ALL") {
-        const filtered = pool.filter(c => getCardBookOrEra(c) === state.selectedScripture);
-        if (filtered.length > 0) pool = filtered;
-      }
-    } else if (state.scope === "week" && state.selectedWeek !== null) {
-      const weekPool = pool.filter(c => Number(c.week) === Number(state.selectedWeek));
-      if (weekPool.length > 0) {
-        pool = weekPool;
-      }
+    if (isScriptureMode && state.selectedScripture !== "ALL") {
+      pool = pool.filter(c => getCardBookOrEra(c) === state.selectedScripture);
     }
 
+    return pool;
+  }
+
+  function buildDeck() {
+    const pool = getFilteredPool();
     state.deck = shuffle(pool);
     state.currentIndex = 0;
     state.clueIndex = 0;
@@ -184,15 +189,25 @@
   }
 
   function buildChoices(card) {
-    const sameCategory = state.allCards
-      .filter(c => c.category === card.category && c.answer !== card.answer)
-      .map(c => c.answer);
-    const fallback = state.allCards
-      .filter(c => c.answer !== card.answer)
-      .map(c => c.answer);
+    const weekPool = (!isScriptureMode && state.scope === "week" && state.selectedWeek !== null)
+      ? state.allCards.filter(c => Number(c.week) === Number(state.selectedWeek) && c.answer !== card.answer)
+      : [];
 
-    const distractorPool = shuffle([...new Set(sameCategory.length >= 3 ? sameCategory : fallback)]);
-    return shuffle([card.answer, ...distractorPool.slice(0, 3)]);
+    const sameCategory = state.allCards
+      .filter(c => c.category === card.category && c.answer !== card.answer);
+
+    const fallback = state.allCards
+      .filter(c => c.answer !== card.answer);
+
+    const candidateAnswers = [
+      ...new Set([
+        ...shuffle(weekPool).map(c => c.answer),
+        ...shuffle(sameCategory).map(c => c.answer),
+        ...shuffle(fallback).map(c => c.answer)
+      ])
+    ];
+
+    return shuffle([card.answer, ...candidateAnswers.slice(0, 3)]);
   }
 
   // --- Gameplay Actions ---
@@ -308,28 +323,28 @@
       `;
     }
 
-    const weeks = [...new Set(state.allCards.map(c => c.week).filter(Boolean))].sort((a, b) => a - b);
+    const weeks = getAvailableWeeks();
     return `
-      <label>
-        Deck:
-        <select data-action="set-scope">
-          <option value="week" ${state.scope === "week" ? "selected" : ""}>Weekly Block</option>
-          <option value="all" ${state.scope === "all" ? "selected" : ""}>All-Time Archive</option>
-        </select>
-      </label>
-
-      ${state.scope === "week" && weeks.length > 0 ? `
+      ${weeks.length > 0 ? `
         <label>
           Week:
-          <select data-action="set-week">
+          <select data-action="set-week" ${state.scope !== "week" ? "disabled" : ""}>
             ${weeks.map(w => {
               const sample = state.allCards.find(c => Number(c.week) === Number(w));
-              const label = sample && sample.block ? `Wk ${w}: ${sample.block}` : `Week ${w}`;
+              const label = sample && sample.block ? `Week ${w}: ${sample.block}` : `Week ${w}`;
               return `<option value="${w}" ${Number(state.selectedWeek) === Number(w) ? "selected" : ""}>${label}</option>`;
             }).join("")}
           </select>
         </label>
       ` : ""}
+
+      <label>
+        Deck:
+        <select data-action="set-scope">
+          <option value="week" ${state.scope === "week" ? "selected" : ""}>Selected Week Mix</option>
+          <option value="all" ${state.scope === "all" ? "selected" : ""}>All Weeks Mix</option>
+        </select>
+      </label>
     `;
   }
 
@@ -370,7 +385,7 @@
         ${renderControlsBar()}
         <div class="gate-panel">
           <h2>No Cards Found</h2>
-          <p class="gate-copy">Add entries to your JSON files or broaden your filter selection.</p>
+          <p class="gate-copy">No cards matched Week ${state.selectedWeek ?? ""} for this selection. Switch weeks or open the full mix.</p>
           <button type="button" data-action="switch-all">Show All Available Cards</button>
         </div>
         ${renderLeagueTable()}
@@ -402,7 +417,7 @@
     const bookOrEra = getCardBookOrEra(card);
     const contextLabel = isScriptureMode
       ? (bookOrEra || card.block || "")
-      : (card.block ? `${card.block} (Week ${card.week})` : "");
+      : (card.block ? `${card.block}${card.week ? ` (Week ${card.week})` : ""}` : (card.week ? `Week ${card.week}` : ""));
 
     app.innerHTML = `
       ${renderControlsBar()}
@@ -482,7 +497,7 @@
 
     if (action === "set-mode") {
       state.mode = btn.dataset.mode;
-      if (state.mode === "cfm") state.scope = "week";
+      if (!isScriptureMode && state.mode === "cfm") state.scope = "week";
       buildDeck();
       render();
     } else if (action === "mc-guess") {
@@ -498,7 +513,7 @@
       if (isScriptureMode) {
         state.selectedScripture = "ALL";
       } else {
-        state.mode = initialMode === "cfm" ? "cfm" : state.mode;
+        state.mode = "cfm";
         state.scope = "all";
       }
       buildDeck();
@@ -529,6 +544,7 @@
       render();
     } else if (action === "set-week") {
       state.selectedWeek = Number(e.target.value);
+      state.scope = "week";
       buildDeck();
       render();
     } else if (action === "toggle-mc") {
