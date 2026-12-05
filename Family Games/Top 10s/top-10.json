@@ -1,7 +1,7 @@
 [
   {
     "id": "top10-us-states-area-easy-1",
-    "category": "Geography",
+    "category": "Humanities",
     "title": "Top 10 largest US states by total area",
     "difficulty": "easy",
     "source": "US Census Bureau",
@@ -93,7 +93,7 @@
   },
   {
     "id": "top10-largest-islands-medium-1",
-    "category": "Geography",
+    "category": "Humanities",
     "title": "Top 10 largest islands in the world by area",
     "difficulty": "medium",
     "source": "Britannica / UN island data",
@@ -194,10 +194,10 @@
     "funFact": "Australia is not on the list because it is classed as a continent rather than an island."
   },
   {
-    "id": "top10-highest-mountains-hard-1",
-    "category": "Geography",
+    "id": "top10-highest-mountains-medium-1",
+    "category": "Humanities",
     "title": "Top 10 highest mountains above sea level",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "source": "Himalayan Database / national surveys",
     "year": 2024,
     "metricLabel": "metres",
@@ -893,20 +893,21 @@
     "funFact": "The Rescuers Down Under is the odd one out: some lists leave it out of the Renaissance, but it was the first Disney sequel in cinemas."
   },
   {
-    "id": "top10-first-disney-features-hard-1",
+    "id": "top10-disney-classics-medium-1",
     "category": "Disney",
-    "title": "Top 10 first Disney animated features (in US release order)",
-    "difficulty": "hard",
+    "title": "Top 10 famous Disney animated classics, 1937 to 1959 (in release order)",
+    "difficulty": "medium",
     "source": "Walt Disney Animation Studios",
-    "year": 1948,
-    "metricLabel": "US release year",
+    "year": 1959,
+    "metricLabel": "year released",
     "items": [
       {
         "rank": 1,
         "answer": "Snow White and the Seven Dwarfs",
         "aliases": [
           "snow white and the seven dwarfs",
-          "snow white"
+          "snow white",
+          "snow white and the seven dwarves"
         ],
         "value": 1937
       },
@@ -944,51 +945,52 @@
       },
       {
         "rank": 6,
-        "answer": "Saludos Amigos",
+        "answer": "Cinderella",
         "aliases": [
-          "saludos amigos"
+          "cinderella"
         ],
-        "value": 1943
+        "value": 1950
       },
       {
         "rank": 7,
-        "answer": "The Three Caballeros",
+        "answer": "Alice in Wonderland",
         "aliases": [
-          "the three caballeros",
-          "three caballeros"
+          "alice in wonderland",
+          "alice"
         ],
-        "value": 1945
+        "value": 1951
       },
       {
         "rank": 8,
-        "answer": "Make Mine Music",
+        "answer": "Peter Pan",
         "aliases": [
-          "make mine music"
+          "peter pan"
         ],
-        "value": 1946
+        "value": 1953
       },
       {
         "rank": 9,
-        "answer": "Fun and Fancy Free",
+        "answer": "Lady and the Tramp",
         "aliases": [
-          "fun and fancy free"
+          "lady and the tramp",
+          "lady and tramp"
         ],
-        "value": 1947
+        "value": 1955
       },
       {
         "rank": 10,
-        "answer": "Melody Time",
+        "answer": "Sleeping Beauty",
         "aliases": [
-          "melody time"
+          "sleeping beauty"
         ],
-        "value": 1948
+        "value": 1959
       }
     ],
-    "funFact": "Snow White was the first full-length cel-animated feature film. Saludos Amigos premiered in Brazil in 1942, but reached US cinemas in 1943."
+    "funFact": "Snow White was the first full-length cel-animated feature film, and Dumbo is one of the shortest Disney features, at about 64 minutes."
   },
   {
     "id": "top10-most-spoken-languages-medium-1",
-    "category": "Languages",
+    "category": "Humanities",
     "title": "Top 10 most spoken languages in the world (total speakers)",
     "difficulty": "medium",
     "source": "Ethnologue",
@@ -1085,100 +1087,6 @@
       }
     ],
     "funFact": "Mandarin has the most native speakers, but English tops this list because so many people speak it as a second language."
-  },
-  {
-    "id": "top10-india-languages-hard-1",
-    "category": "Languages",
-    "title": "Top 10 most spoken languages in India (native speakers)",
-    "difficulty": "hard",
-    "source": "Census of India",
-    "year": 2011,
-    "metricLabel": "million native speakers",
-    "items": [
-      {
-        "rank": 1,
-        "answer": "Hindi",
-        "aliases": [
-          "hindi"
-        ],
-        "value": 528.3
-      },
-      {
-        "rank": 2,
-        "answer": "Bengali",
-        "aliases": [
-          "bengali",
-          "bangla"
-        ],
-        "value": 97.2
-      },
-      {
-        "rank": 3,
-        "answer": "Marathi",
-        "aliases": [
-          "marathi"
-        ],
-        "value": 83.0
-      },
-      {
-        "rank": 4,
-        "answer": "Telugu",
-        "aliases": [
-          "telugu"
-        ],
-        "value": 81.1
-      },
-      {
-        "rank": 5,
-        "answer": "Tamil",
-        "aliases": [
-          "tamil"
-        ],
-        "value": 69.0
-      },
-      {
-        "rank": 6,
-        "answer": "Gujarati",
-        "aliases": [
-          "gujarati"
-        ],
-        "value": 55.5
-      },
-      {
-        "rank": 7,
-        "answer": "Urdu",
-        "aliases": [
-          "urdu"
-        ],
-        "value": 50.8
-      },
-      {
-        "rank": 8,
-        "answer": "Kannada",
-        "aliases": [
-          "kannada"
-        ],
-        "value": 43.7
-      },
-      {
-        "rank": 9,
-        "answer": "Odia",
-        "aliases": [
-          "odia",
-          "oriya"
-        ],
-        "value": 37.5
-      },
-      {
-        "rank": 10,
-        "answer": "Malayalam",
-        "aliases": [
-          "malayalam"
-        ],
-        "value": 34.8
-      }
-    ],
-    "funFact": "India's constitution recognises 22 scheduled languages, and the census records hundreds more mother tongues."
   },
   {
     "id": "top10-earth-crust-elements-medium-1",
@@ -1284,10 +1192,10 @@
     "funFact": "Oxygen and silicon together make up about three quarters of the crust, mostly locked up in silicate minerals."
   },
   {
-    "id": "top10-largest-moons-hard-1",
+    "id": "top10-largest-moons-medium-1",
     "category": "Science",
     "title": "Top 10 largest moons in the solar system (by diameter)",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "source": "NASA",
     "year": 2024,
     "metricLabel": "km across",
@@ -1381,7 +1289,7 @@
   },
   {
     "id": "top10-us-states-population-easy-1",
-    "category": "Geography",
+    "category": "Humanities",
     "title": "Top 10 most populated US states",
     "difficulty": "easy",
     "source": "US Census Bureau",
@@ -1473,7 +1381,7 @@
   },
   {
     "id": "top10-largest-lakes-medium-1",
-    "category": "Geography",
+    "category": "Humanities",
     "title": "Top 10 largest lakes in the world by surface area",
     "difficulty": "medium",
     "source": "Britannica / USGS",
@@ -1574,5 +1482,3443 @@
       }
     ],
     "funFact": "Lake Baikal is the deepest lake on Earth, and holds roughly a fifth of the world's unfrozen surface fresh water."
+  },
+  {
+    "id": "top10-pokedex-1-10-easy-1",
+    "category": "Video Games",
+    "title": "Top 10 first Pokémon in the Pokédex (numbers 1 to 10, in order)",
+    "difficulty": "easy",
+    "source": "The Pokémon Company",
+    "year": 2024,
+    "metricLabel": "",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Bulbasaur",
+        "aliases": [
+          "bulbasaur"
+        ],
+        "value": "#1"
+      },
+      {
+        "rank": 2,
+        "answer": "Ivysaur",
+        "aliases": [
+          "ivysaur"
+        ],
+        "value": "#2"
+      },
+      {
+        "rank": 3,
+        "answer": "Venusaur",
+        "aliases": [
+          "venusaur"
+        ],
+        "value": "#3"
+      },
+      {
+        "rank": 4,
+        "answer": "Charmander",
+        "aliases": [
+          "charmander"
+        ],
+        "value": "#4"
+      },
+      {
+        "rank": 5,
+        "answer": "Charmeleon",
+        "aliases": [
+          "charmeleon"
+        ],
+        "value": "#5"
+      },
+      {
+        "rank": 6,
+        "answer": "Charizard",
+        "aliases": [
+          "charizard"
+        ],
+        "value": "#6"
+      },
+      {
+        "rank": 7,
+        "answer": "Squirtle",
+        "aliases": [
+          "squirtle"
+        ],
+        "value": "#7"
+      },
+      {
+        "rank": 8,
+        "answer": "Wartortle",
+        "aliases": [
+          "wartortle"
+        ],
+        "value": "#8"
+      },
+      {
+        "rank": 9,
+        "answer": "Blastoise",
+        "aliases": [
+          "blastoise"
+        ],
+        "value": "#9"
+      },
+      {
+        "rank": 10,
+        "answer": "Caterpie",
+        "aliases": [
+          "caterpie"
+        ],
+        "value": "#10"
+      }
+    ],
+    "funFact": "Bulbasaur, Charmander and Squirtle are the three Kanto starters, and each one sits at the start of its own evolution line."
+  },
+  {
+    "id": "top10-pokedex-11-20-medium-1",
+    "category": "Video Games",
+    "title": "Top 10 Pokémon in the Pokédex (numbers 11 to 20, in order)",
+    "difficulty": "medium",
+    "source": "The Pokémon Company",
+    "year": 2024,
+    "metricLabel": "",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Metapod",
+        "aliases": [
+          "metapod"
+        ],
+        "value": "#11"
+      },
+      {
+        "rank": 2,
+        "answer": "Butterfree",
+        "aliases": [
+          "butterfree"
+        ],
+        "value": "#12"
+      },
+      {
+        "rank": 3,
+        "answer": "Weedle",
+        "aliases": [
+          "weedle"
+        ],
+        "value": "#13"
+      },
+      {
+        "rank": 4,
+        "answer": "Kakuna",
+        "aliases": [
+          "kakuna"
+        ],
+        "value": "#14"
+      },
+      {
+        "rank": 5,
+        "answer": "Beedrill",
+        "aliases": [
+          "beedrill"
+        ],
+        "value": "#15"
+      },
+      {
+        "rank": 6,
+        "answer": "Pidgey",
+        "aliases": [
+          "pidgey"
+        ],
+        "value": "#16"
+      },
+      {
+        "rank": 7,
+        "answer": "Pidgeotto",
+        "aliases": [
+          "pidgeotto"
+        ],
+        "value": "#17"
+      },
+      {
+        "rank": 8,
+        "answer": "Pidgeot",
+        "aliases": [
+          "pidgeot"
+        ],
+        "value": "#18"
+      },
+      {
+        "rank": 9,
+        "answer": "Rattata",
+        "aliases": [
+          "rattata"
+        ],
+        "value": "#19"
+      },
+      {
+        "rank": 10,
+        "answer": "Raticate",
+        "aliases": [
+          "raticate"
+        ],
+        "value": "#20"
+      }
+    ],
+    "funFact": "Caterpie, Weedle and Pidgey are some of the first Pokémon most trainers catch in Kanto, and each one evolves quickly."
+  },
+  {
+    "id": "top10-switch-bestsellers-medium-1",
+    "category": "Video Games",
+    "title": "Top 10 best-selling first-party Video Games games (as of September 2026)",
+    "difficulty": "medium",
+    "source": "Nintendo investor relations",
+    "year": 2026,
+    "metricLabel": "million copies",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Mario Kart 8 Deluxe",
+        "aliases": [
+          "mario kart 8 deluxe",
+          "mario kart 8",
+          "mario kart",
+          "mk8",
+          "mk8d",
+          "mario kart deluxe"
+        ],
+        "value": 72.0
+      },
+      {
+        "rank": 2,
+        "answer": "Animal Crossing: New Horizons",
+        "aliases": [
+          "animal crossing new horizons",
+          "animal crossing",
+          "acnh",
+          "new horizons"
+        ],
+        "value": 50.63
+      },
+      {
+        "rank": 3,
+        "answer": "Super Smash Bros. Ultimate",
+        "aliases": [
+          "super smash bros ultimate",
+          "smash bros ultimate",
+          "smash ultimate",
+          "super smash bros",
+          "smash bros",
+          "smash"
+        ],
+        "value": 38.5
+      },
+      {
+        "rank": 4,
+        "answer": "The Legend of Zelda: Breath of the Wild",
+        "aliases": [
+          "the legend of zelda breath of the wild",
+          "legend of zelda breath of the wild",
+          "zelda breath of the wild",
+          "breath of the wild",
+          "botw"
+        ],
+        "value": 34.28
+      },
+      {
+        "rank": 5,
+        "answer": "Super Mario Odyssey",
+        "aliases": [
+          "super mario odyssey",
+          "mario odyssey",
+          "odyssey"
+        ],
+        "value": 31.06
+      },
+      {
+        "rank": 6,
+        "answer": "Pokémon Scarlet and Violet",
+        "aliases": [
+          "pokemon scarlet and violet",
+          "pokemon scarlet violet",
+          "scarlet and violet",
+          "scarlet violet",
+          "pokemon scarlet",
+          "pokemon violet",
+          "scarlet",
+          "violet"
+        ],
+        "value": 28.66
+      },
+      {
+        "rank": 7,
+        "answer": "Pokémon Sword and Shield",
+        "aliases": [
+          "pokemon sword and shield",
+          "pokemon sword shield",
+          "sword and shield",
+          "sword shield",
+          "pokemon sword",
+          "pokemon shield",
+          "sword",
+          "shield"
+        ],
+        "value": 27.36
+      },
+      {
+        "rank": 8,
+        "answer": "The Legend of Zelda: Tears of the Kingdom",
+        "aliases": [
+          "the legend of zelda tears of the kingdom",
+          "legend of zelda tears of the kingdom",
+          "zelda tears of the kingdom",
+          "tears of the kingdom",
+          "totk"
+        ],
+        "value": 22.9
+      },
+      {
+        "rank": 9,
+        "answer": "Super Mario Party",
+        "aliases": [
+          "super mario party",
+          "mario party"
+        ],
+        "value": 21.39
+      },
+      {
+        "rank": 10,
+        "answer": "New Super Mario Bros. U Deluxe",
+        "aliases": [
+          "new super mario bros u deluxe",
+          "new super mario bros u",
+          "new super mario bros",
+          "nsmbu",
+          "nsmbud",
+          "super mario bros u deluxe"
+        ],
+        "value": 19.22
+      }
+    ],
+    "funFact": "Mario Kart 8 Deluxe is an upgraded version of a Wii U game, and it has now sold more than 70 million copies."
+  },
+  {
+    "id": "top10-nintendo-consoles-easy-1",
+    "category": "Video Games",
+    "title": "Top 10 Nintendo consoles and handhelds, from the Famicom to the Switch (in release order)",
+    "difficulty": "easy",
+    "source": "Nintendo",
+    "year": 2017,
+    "metricLabel": "year first released",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "NES",
+        "aliases": [
+          "nes",
+          "nintendo entertainment system",
+          "famicom",
+          "nintendo famicom"
+        ],
+        "value": 1983
+      },
+      {
+        "rank": 2,
+        "answer": "Game Boy",
+        "aliases": [
+          "game boy",
+          "gameboy",
+          "nintendo game boy"
+        ],
+        "value": 1989
+      },
+      {
+        "rank": 3,
+        "answer": "SNES",
+        "aliases": [
+          "snes",
+          "super nes",
+          "super nintendo",
+          "super famicom",
+          "super nintendo entertainment system"
+        ],
+        "value": 1990
+      },
+      {
+        "rank": 4,
+        "answer": "Nintendo 64",
+        "aliases": [
+          "nintendo 64",
+          "n64",
+          "nintendo64"
+        ],
+        "value": 1996
+      },
+      {
+        "rank": 5,
+        "answer": "GameCube",
+        "aliases": [
+          "gamecube",
+          "game cube",
+          "nintendo gamecube",
+          "ngc"
+        ],
+        "value": 2001
+      },
+      {
+        "rank": 6,
+        "answer": "Nintendo DS",
+        "aliases": [
+          "nintendo ds",
+          "ds",
+          "nds"
+        ],
+        "value": 2004
+      },
+      {
+        "rank": 7,
+        "answer": "Wii",
+        "aliases": [
+          "wii",
+          "nintendo wii"
+        ],
+        "value": 2006
+      },
+      {
+        "rank": 8,
+        "answer": "Nintendo 3DS",
+        "aliases": [
+          "nintendo 3ds",
+          "3ds"
+        ],
+        "value": 2011
+      },
+      {
+        "rank": 9,
+        "answer": "Wii U",
+        "aliases": [
+          "wii u",
+          "wiiu",
+          "nintendo wii u"
+        ],
+        "value": 2012
+      },
+      {
+        "rank": 10,
+        "answer": "Video Games",
+        "aliases": [
+          "Video Games",
+          "switch"
+        ],
+        "value": 2017
+      }
+    ],
+    "funFact": "The Switch passed the DS to become Nintendo's best-selling console ever, and only the PlayStation 2 has sold more of any console."
+  },
+  {
+    "id": "top10-test-wickets-hard-1",
+    "category": "Cricket",
+    "title": "Top 10 Test cricket wicket-takers of all time (as of August 2026)",
+    "difficulty": "hard",
+    "source": "ESPNcricinfo",
+    "year": 2026,
+    "metricLabel": "Test wickets",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Muttiah Muralitharan",
+        "aliases": [
+          "muttiah muralitharan",
+          "muralitharan",
+          "murali",
+          "muralidaran"
+        ],
+        "value": 800
+      },
+      {
+        "rank": 2,
+        "answer": "Shane Warne",
+        "aliases": [
+          "shane warne",
+          "warne"
+        ],
+        "value": 708
+      },
+      {
+        "rank": 3,
+        "answer": "James Anderson",
+        "aliases": [
+          "james anderson",
+          "jimmy anderson",
+          "anderson"
+        ],
+        "value": 704
+      },
+      {
+        "rank": 4,
+        "answer": "Anil Kumble",
+        "aliases": [
+          "anil kumble",
+          "kumble"
+        ],
+        "value": 619
+      },
+      {
+        "rank": 5,
+        "answer": "Stuart Broad",
+        "aliases": [
+          "stuart broad",
+          "broad"
+        ],
+        "value": 604
+      },
+      {
+        "rank": 6,
+        "answer": "Nathan Lyon",
+        "aliases": [
+          "nathan lyon",
+          "lyon"
+        ],
+        "value": 568
+      },
+      {
+        "rank": 7,
+        "answer": "Glenn McGrath",
+        "aliases": [
+          "glenn mcgrath",
+          "mcgrath"
+        ],
+        "value": 563
+      },
+      {
+        "rank": 8,
+        "answer": "Ravichandran Ashwin",
+        "aliases": [
+          "ravichandran ashwin",
+          "ravi ashwin",
+          "r ashwin",
+          "ashwin"
+        ],
+        "value": 537
+      },
+      {
+        "rank": 9,
+        "answer": "Courtney Walsh",
+        "aliases": [
+          "courtney walsh",
+          "walsh"
+        ],
+        "value": 519
+      },
+      {
+        "rank": 10,
+        "answer": "Mitchell Starc",
+        "aliases": [
+          "mitchell starc",
+          "starc"
+        ],
+        "value": "440+"
+      }
+    ],
+    "funFact": "Muralitharan's 800 Test wickets is a record that nobody playing today is close to, and Jimmy Anderson is the highest-ranked fast bowler on the list."
+  },
+  {
+    "id": "top10-nfl-first-picks-hard-1",
+    "category": "NFL",
+    "title": "Top 10 first overall NFL Draft picks, 2016 to 2025 (in order)",
+    "difficulty": "hard",
+    "source": "NFL",
+    "year": 2025,
+    "metricLabel": "draft year and team",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Jared Goff",
+        "aliases": [
+          "jared goff",
+          "goff"
+        ],
+        "value": "2016 (Rams)"
+      },
+      {
+        "rank": 2,
+        "answer": "Myles Garrett",
+        "aliases": [
+          "myles garrett",
+          "garrett"
+        ],
+        "value": "2017 (Browns)"
+      },
+      {
+        "rank": 3,
+        "answer": "Baker Mayfield",
+        "aliases": [
+          "baker mayfield",
+          "mayfield"
+        ],
+        "value": "2018 (Browns)"
+      },
+      {
+        "rank": 4,
+        "answer": "Kyler Murray",
+        "aliases": [
+          "kyler murray",
+          "murray"
+        ],
+        "value": "2019 (Cardinals)"
+      },
+      {
+        "rank": 5,
+        "answer": "Joe Burrow",
+        "aliases": [
+          "joe burrow",
+          "burrow"
+        ],
+        "value": "2020 (Bengals)"
+      },
+      {
+        "rank": 6,
+        "answer": "Trevor Lawrence",
+        "aliases": [
+          "trevor lawrence",
+          "lawrence"
+        ],
+        "value": "2021 (Jaguars)"
+      },
+      {
+        "rank": 7,
+        "answer": "Travon Walker",
+        "aliases": [
+          "travon walker",
+          "walker"
+        ],
+        "value": "2022 (Jaguars)"
+      },
+      {
+        "rank": 8,
+        "answer": "Bryce Young",
+        "aliases": [
+          "bryce young",
+          "young"
+        ],
+        "value": "2023 (Panthers)"
+      },
+      {
+        "rank": 9,
+        "answer": "Caleb Williams",
+        "aliases": [
+          "caleb williams",
+          "williams"
+        ],
+        "value": "2024 (Bears)"
+      },
+      {
+        "rank": 10,
+        "answer": "Cam Ward",
+        "aliases": [
+          "cam ward",
+          "cameron ward",
+          "ward"
+        ],
+        "value": "2025 (Titans)"
+      }
+    ],
+    "funFact": "Eight of these ten first picks were quarterbacks, and only Myles Garrett and Travon Walker were defensive players."
+  },
+  {
+    "id": "top10-medical-breakthroughs-medium-1",
+    "category": "Science",
+    "title": "Top 10 medical breakthroughs (in date order)",
+    "difficulty": "medium",
+    "source": "History of medicine",
+    "year": 1978,
+    "metricLabel": "year",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Vaccination",
+        "aliases": [
+          "vaccination",
+          "vaccine",
+          "vaccines",
+          "smallpox vaccine",
+          "smallpox vaccination",
+          "jenner"
+        ],
+        "value": 1796
+      },
+      {
+        "rank": 2,
+        "answer": "Stethoscope",
+        "aliases": [
+          "stethoscope"
+        ],
+        "value": 1816
+      },
+      {
+        "rank": 3,
+        "answer": "Anaesthesia",
+        "aliases": [
+          "anaesthesia",
+          "anesthesia",
+          "anaesthetic",
+          "anesthetic",
+          "general anaesthetic",
+          "ether"
+        ],
+        "value": 1846
+      },
+      {
+        "rank": 4,
+        "answer": "Antiseptics",
+        "aliases": [
+          "antiseptics",
+          "antiseptic",
+          "antiseptic surgery",
+          "carbolic acid",
+          "lister"
+        ],
+        "value": 1867
+      },
+      {
+        "rank": 5,
+        "answer": "X-rays",
+        "aliases": [
+          "x rays",
+          "x ray",
+          "xrays",
+          "xray"
+        ],
+        "value": 1895
+      },
+      {
+        "rank": 6,
+        "answer": "Insulin",
+        "aliases": [
+          "insulin"
+        ],
+        "value": 1921
+      },
+      {
+        "rank": 7,
+        "answer": "Penicillin",
+        "aliases": [
+          "penicillin",
+          "first antibiotic"
+        ],
+        "value": 1928
+      },
+      {
+        "rank": 8,
+        "answer": "Polio vaccine",
+        "aliases": [
+          "polio vaccine",
+          "polio",
+          "salk vaccine"
+        ],
+        "value": 1955
+      },
+      {
+        "rank": 9,
+        "answer": "Heart transplant",
+        "aliases": [
+          "heart transplant",
+          "first heart transplant"
+        ],
+        "value": 1967
+      },
+      {
+        "rank": 10,
+        "answer": "IVF",
+        "aliases": [
+          "ivf",
+          "in vitro fertilisation",
+          "in vitro fertilization",
+          "test tube baby"
+        ],
+        "value": 1978
+      }
+    ],
+    "funFact": "Alexander Fleming noticed penicillin in 1928 when mould killed the bacteria growing around it on a dish."
+  },
+  {
+    "id": "top10-blood-flow-medium-1",
+    "category": "Science",
+    "title": "Top 10 steps in how blood flows around the body (in order, starting at the vena cava)",
+    "difficulty": "medium",
+    "source": "Human biology",
+    "year": 2024,
+    "metricLabel": "",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Vena cava",
+        "aliases": [
+          "vena cava",
+          "venae cavae",
+          "vena cavae",
+          "the vena cava",
+          "inferior vena cava",
+          "superior vena cava"
+        ]
+      },
+      {
+        "rank": 2,
+        "answer": "Right atrium",
+        "aliases": [
+          "right atrium",
+          "the right atrium"
+        ]
+      },
+      {
+        "rank": 3,
+        "answer": "Right ventricle",
+        "aliases": [
+          "right ventricle",
+          "the right ventricle"
+        ]
+      },
+      {
+        "rank": 4,
+        "answer": "Pulmonary artery",
+        "aliases": [
+          "pulmonary artery",
+          "the pulmonary artery",
+          "pulmonary arteries"
+        ]
+      },
+      {
+        "rank": 5,
+        "answer": "Lungs",
+        "aliases": [
+          "lungs",
+          "lung",
+          "the lungs"
+        ]
+      },
+      {
+        "rank": 6,
+        "answer": "Pulmonary vein",
+        "aliases": [
+          "pulmonary vein",
+          "the pulmonary vein",
+          "pulmonary veins"
+        ]
+      },
+      {
+        "rank": 7,
+        "answer": "Left atrium",
+        "aliases": [
+          "left atrium",
+          "the left atrium"
+        ]
+      },
+      {
+        "rank": 8,
+        "answer": "Left ventricle",
+        "aliases": [
+          "left ventricle",
+          "the left ventricle"
+        ]
+      },
+      {
+        "rank": 9,
+        "answer": "Aorta",
+        "aliases": [
+          "aorta",
+          "the aorta"
+        ]
+      },
+      {
+        "rank": 10,
+        "answer": "The body",
+        "aliases": [
+          "the body",
+          "body",
+          "body tissues",
+          "tissues",
+          "organs",
+          "body organs",
+          "capillaries",
+          "rest of the body"
+        ]
+      }
+    ],
+    "funFact": "Your heart beats about 100,000 times a day, pumping blood around two separate loops: one to the lungs and one to the rest of the body."
+  },
+  {
+    "id": "top10-sound-through-ear-medium-1",
+    "category": "Science",
+    "title": "Top 10 steps in how sound travels through the ear to the brain (in order)",
+    "difficulty": "medium",
+    "source": "Human biology",
+    "year": 2024,
+    "metricLabel": "",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Pinna",
+        "aliases": [
+          "pinna",
+          "outer ear",
+          "ear flap",
+          "auricle",
+          "external ear"
+        ]
+      },
+      {
+        "rank": 2,
+        "answer": "Ear canal",
+        "aliases": [
+          "ear canal",
+          "auditory canal",
+          "the ear canal"
+        ]
+      },
+      {
+        "rank": 3,
+        "answer": "Eardrum",
+        "aliases": [
+          "eardrum",
+          "ear drum",
+          "tympanic membrane",
+          "tympanum",
+          "the eardrum"
+        ]
+      },
+      {
+        "rank": 4,
+        "answer": "Hammer",
+        "aliases": [
+          "hammer",
+          "malleus",
+          "the hammer"
+        ]
+      },
+      {
+        "rank": 5,
+        "answer": "Anvil",
+        "aliases": [
+          "anvil",
+          "incus",
+          "the anvil"
+        ]
+      },
+      {
+        "rank": 6,
+        "answer": "Stirrup",
+        "aliases": [
+          "stirrup",
+          "stapes",
+          "the stirrup"
+        ]
+      },
+      {
+        "rank": 7,
+        "answer": "Oval window",
+        "aliases": [
+          "oval window",
+          "the oval window"
+        ]
+      },
+      {
+        "rank": 8,
+        "answer": "Cochlea",
+        "aliases": [
+          "cochlea",
+          "the cochlea"
+        ]
+      },
+      {
+        "rank": 9,
+        "answer": "Auditory nerve",
+        "aliases": [
+          "auditory nerve",
+          "hearing nerve",
+          "cochlear nerve",
+          "the auditory nerve"
+        ]
+      },
+      {
+        "rank": 10,
+        "answer": "Brain",
+        "aliases": [
+          "brain",
+          "the brain"
+        ]
+      }
+    ],
+    "funFact": "The stirrup is the smallest bone in the human body, at only about 3 millimetres long."
+  },
+  {
+    "id": "top10-first-primes-easy-1",
+    "category": "Maths",
+    "title": "Top 10 first prime numbers (in order)",
+    "difficulty": "easy",
+    "source": "Maths",
+    "year": 2024,
+    "metricLabel": "",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "2",
+        "aliases": [
+          "2",
+          "two"
+        ]
+      },
+      {
+        "rank": 2,
+        "answer": "3",
+        "aliases": [
+          "3",
+          "three"
+        ]
+      },
+      {
+        "rank": 3,
+        "answer": "5",
+        "aliases": [
+          "5",
+          "five"
+        ]
+      },
+      {
+        "rank": 4,
+        "answer": "7",
+        "aliases": [
+          "7",
+          "seven"
+        ]
+      },
+      {
+        "rank": 5,
+        "answer": "11",
+        "aliases": [
+          "11",
+          "eleven"
+        ]
+      },
+      {
+        "rank": 6,
+        "answer": "13",
+        "aliases": [
+          "13",
+          "thirteen"
+        ]
+      },
+      {
+        "rank": 7,
+        "answer": "17",
+        "aliases": [
+          "17",
+          "seventeen"
+        ]
+      },
+      {
+        "rank": 8,
+        "answer": "19",
+        "aliases": [
+          "19",
+          "nineteen"
+        ]
+      },
+      {
+        "rank": 9,
+        "answer": "23",
+        "aliases": [
+          "23",
+          "twenty three",
+          "twenty-three"
+        ]
+      },
+      {
+        "rank": 10,
+        "answer": "29",
+        "aliases": [
+          "29",
+          "twenty nine",
+          "twenty-nine"
+        ]
+      }
+    ],
+    "funFact": "The number 2 is the only even prime number, and 1 is not counted as a prime."
+  },
+  {
+    "id": "top10-first-squares-easy-1",
+    "category": "Maths",
+    "title": "Top 10 first square numbers (in order)",
+    "difficulty": "easy",
+    "source": "Maths",
+    "year": 2024,
+    "metricLabel": "",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "1",
+        "aliases": [
+          "1",
+          "one"
+        ],
+        "value": "1 × 1"
+      },
+      {
+        "rank": 2,
+        "answer": "4",
+        "aliases": [
+          "4",
+          "four"
+        ],
+        "value": "2 × 2"
+      },
+      {
+        "rank": 3,
+        "answer": "9",
+        "aliases": [
+          "9",
+          "nine"
+        ],
+        "value": "3 × 3"
+      },
+      {
+        "rank": 4,
+        "answer": "16",
+        "aliases": [
+          "16",
+          "sixteen"
+        ],
+        "value": "4 × 4"
+      },
+      {
+        "rank": 5,
+        "answer": "25",
+        "aliases": [
+          "25",
+          "twenty five",
+          "twenty-five"
+        ],
+        "value": "5 × 5"
+      },
+      {
+        "rank": 6,
+        "answer": "36",
+        "aliases": [
+          "36",
+          "thirty six",
+          "thirty-six"
+        ],
+        "value": "6 × 6"
+      },
+      {
+        "rank": 7,
+        "answer": "49",
+        "aliases": [
+          "49",
+          "forty nine",
+          "forty-nine"
+        ],
+        "value": "7 × 7"
+      },
+      {
+        "rank": 8,
+        "answer": "64",
+        "aliases": [
+          "64",
+          "sixty four",
+          "sixty-four"
+        ],
+        "value": "8 × 8"
+      },
+      {
+        "rank": 9,
+        "answer": "81",
+        "aliases": [
+          "81",
+          "eighty one",
+          "eighty-one"
+        ],
+        "value": "9 × 9"
+      },
+      {
+        "rank": 10,
+        "answer": "100",
+        "aliases": [
+          "100",
+          "one hundred",
+          "a hundred",
+          "hundred"
+        ],
+        "value": "10 × 10"
+      }
+    ],
+    "funFact": "They are called square numbers because that many dots can be arranged into a perfect square."
+  },
+  {
+    "id": "top10-polygons-medium-1",
+    "category": "Maths",
+    "title": "Top 10 polygons by number of sides (from 3 to 12 sides)",
+    "difficulty": "medium",
+    "source": "Maths",
+    "year": 2024,
+    "metricLabel": "sides",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Triangle",
+        "aliases": [
+          "triangle"
+        ],
+        "value": 3
+      },
+      {
+        "rank": 2,
+        "answer": "Quadrilateral",
+        "aliases": [
+          "quadrilateral",
+          "square",
+          "rectangle",
+          "four sided shape"
+        ],
+        "value": 4
+      },
+      {
+        "rank": 3,
+        "answer": "Pentagon",
+        "aliases": [
+          "pentagon"
+        ],
+        "value": 5
+      },
+      {
+        "rank": 4,
+        "answer": "Hexagon",
+        "aliases": [
+          "hexagon"
+        ],
+        "value": 6
+      },
+      {
+        "rank": 5,
+        "answer": "Heptagon",
+        "aliases": [
+          "heptagon",
+          "septagon"
+        ],
+        "value": 7
+      },
+      {
+        "rank": 6,
+        "answer": "Octagon",
+        "aliases": [
+          "octagon"
+        ],
+        "value": 8
+      },
+      {
+        "rank": 7,
+        "answer": "Nonagon",
+        "aliases": [
+          "nonagon",
+          "enneagon"
+        ],
+        "value": 9
+      },
+      {
+        "rank": 8,
+        "answer": "Decagon",
+        "aliases": [
+          "decagon"
+        ],
+        "value": 10
+      },
+      {
+        "rank": 9,
+        "answer": "Hendecagon",
+        "aliases": [
+          "hendecagon",
+          "undecagon"
+        ],
+        "value": 11
+      },
+      {
+        "rank": 10,
+        "answer": "Dodecagon",
+        "aliases": [
+          "dodecagon"
+        ],
+        "value": 12
+      }
+    ],
+    "funFact": "The US Department of Defense building is called the Pentagon because its outline has five sides."
+  },
+  {
+    "id": "top10-mathematicians-medium-1",
+    "category": "Maths",
+    "title": "Top 10 famous mathematicians (in order of birth)",
+    "difficulty": "medium",
+    "source": "History of maths",
+    "year": 1777,
+    "metricLabel": "born",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Pythagoras",
+        "aliases": [
+          "pythagoras"
+        ],
+        "value": "c. 570 BC"
+      },
+      {
+        "rank": 2,
+        "answer": "Euclid",
+        "aliases": [
+          "euclid"
+        ],
+        "value": "c. 300 BC"
+      },
+      {
+        "rank": 3,
+        "answer": "Archimedes",
+        "aliases": [
+          "archimedes"
+        ],
+        "value": "c. 287 BC"
+      },
+      {
+        "rank": 4,
+        "answer": "Fibonacci",
+        "aliases": [
+          "fibonacci",
+          "leonardo fibonacci",
+          "leonardo of pisa"
+        ],
+        "value": "c. 1170"
+      },
+      {
+        "rank": 5,
+        "answer": "René Descartes",
+        "aliases": [
+          "rene descartes",
+          "descartes"
+        ],
+        "value": "1596"
+      },
+      {
+        "rank": 6,
+        "answer": "Pierre de Fermat",
+        "aliases": [
+          "pierre de fermat",
+          "fermat"
+        ],
+        "value": "1607"
+      },
+      {
+        "rank": 7,
+        "answer": "Blaise Pascal",
+        "aliases": [
+          "blaise pascal",
+          "pascal"
+        ],
+        "value": "1623"
+      },
+      {
+        "rank": 8,
+        "answer": "Isaac Newton",
+        "aliases": [
+          "isaac newton",
+          "sir isaac newton",
+          "newton"
+        ],
+        "value": "1643"
+      },
+      {
+        "rank": 9,
+        "answer": "Leonhard Euler",
+        "aliases": [
+          "leonhard euler",
+          "euler"
+        ],
+        "value": "1707"
+      },
+      {
+        "rank": 10,
+        "answer": "Carl Friedrich Gauss",
+        "aliases": [
+          "carl friedrich gauss",
+          "carl gauss",
+          "gauss"
+        ],
+        "value": "1777"
+      }
+    ],
+    "funFact": "Fibonacci helped to spread the Hindu-Arabic numbers (0 to 9) that we use today across Europe."
+  },
+  {
+    "id": "top10-elements-1-10-easy-1",
+    "category": "Science",
+    "title": "Top 10 first elements in the periodic table (in order)",
+    "difficulty": "easy",
+    "source": "Periodic table",
+    "year": 2024,
+    "metricLabel": "",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Hydrogen",
+        "aliases": [
+          "hydrogen",
+          "h"
+        ],
+        "value": "H"
+      },
+      {
+        "rank": 2,
+        "answer": "Helium",
+        "aliases": [
+          "helium",
+          "he"
+        ],
+        "value": "He"
+      },
+      {
+        "rank": 3,
+        "answer": "Lithium",
+        "aliases": [
+          "lithium",
+          "li"
+        ],
+        "value": "Li"
+      },
+      {
+        "rank": 4,
+        "answer": "Beryllium",
+        "aliases": [
+          "beryllium",
+          "be"
+        ],
+        "value": "Be"
+      },
+      {
+        "rank": 5,
+        "answer": "Boron",
+        "aliases": [
+          "boron",
+          "b"
+        ],
+        "value": "B"
+      },
+      {
+        "rank": 6,
+        "answer": "Carbon",
+        "aliases": [
+          "carbon",
+          "c"
+        ],
+        "value": "C"
+      },
+      {
+        "rank": 7,
+        "answer": "Nitrogen",
+        "aliases": [
+          "nitrogen",
+          "n"
+        ],
+        "value": "N"
+      },
+      {
+        "rank": 8,
+        "answer": "Oxygen",
+        "aliases": [
+          "oxygen",
+          "o"
+        ],
+        "value": "O"
+      },
+      {
+        "rank": 9,
+        "answer": "Fluorine",
+        "aliases": [
+          "fluorine",
+          "f"
+        ],
+        "value": "F"
+      },
+      {
+        "rank": 10,
+        "answer": "Neon",
+        "aliases": [
+          "neon",
+          "ne"
+        ],
+        "value": "Ne"
+      }
+    ],
+    "funFact": "Hydrogen and helium make up almost all of the ordinary matter in the Universe."
+  },
+  {
+    "id": "top10-elements-11-20-medium-1",
+    "category": "Science",
+    "title": "Top 10 elements in the periodic table (numbers 11 to 20, in order)",
+    "difficulty": "medium",
+    "source": "Periodic table",
+    "year": 2024,
+    "metricLabel": "",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Sodium",
+        "aliases": [
+          "sodium",
+          "na"
+        ],
+        "value": "Na"
+      },
+      {
+        "rank": 2,
+        "answer": "Magnesium",
+        "aliases": [
+          "magnesium",
+          "mg"
+        ],
+        "value": "Mg"
+      },
+      {
+        "rank": 3,
+        "answer": "Aluminium",
+        "aliases": [
+          "aluminium",
+          "aluminum",
+          "al"
+        ],
+        "value": "Al"
+      },
+      {
+        "rank": 4,
+        "answer": "Silicon",
+        "aliases": [
+          "silicon",
+          "si"
+        ],
+        "value": "Si"
+      },
+      {
+        "rank": 5,
+        "answer": "Phosphorus",
+        "aliases": [
+          "phosphorus",
+          "phosphorous",
+          "p"
+        ],
+        "value": "P"
+      },
+      {
+        "rank": 6,
+        "answer": "Sulfur",
+        "aliases": [
+          "sulfur",
+          "sulphur",
+          "s"
+        ],
+        "value": "S"
+      },
+      {
+        "rank": 7,
+        "answer": "Chlorine",
+        "aliases": [
+          "chlorine",
+          "cl"
+        ],
+        "value": "Cl"
+      },
+      {
+        "rank": 8,
+        "answer": "Argon",
+        "aliases": [
+          "argon",
+          "ar"
+        ],
+        "value": "Ar"
+      },
+      {
+        "rank": 9,
+        "answer": "Potassium",
+        "aliases": [
+          "potassium",
+          "k"
+        ],
+        "value": "K"
+      },
+      {
+        "rank": 10,
+        "answer": "Calcium",
+        "aliases": [
+          "calcium",
+          "ca"
+        ],
+        "value": "Ca"
+      }
+    ],
+    "funFact": "The symbols Na (sodium) and K (potassium) come from their Latin names, natrium and kalium."
+  },
+  {
+    "id": "top10-metric-prefixes-medium-1",
+    "category": "Science",
+    "title": "Top 10 metric prefixes from smallest to largest",
+    "difficulty": "medium",
+    "source": "SI system",
+    "year": 2024,
+    "metricLabel": "",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Pico",
+        "aliases": [
+          "pico"
+        ],
+        "value": "10⁻¹²"
+      },
+      {
+        "rank": 2,
+        "answer": "Nano",
+        "aliases": [
+          "nano"
+        ],
+        "value": "10⁻⁹"
+      },
+      {
+        "rank": 3,
+        "answer": "Micro",
+        "aliases": [
+          "micro"
+        ],
+        "value": "10⁻⁶"
+      },
+      {
+        "rank": 4,
+        "answer": "Milli",
+        "aliases": [
+          "milli"
+        ],
+        "value": "10⁻³"
+      },
+      {
+        "rank": 5,
+        "answer": "Centi",
+        "aliases": [
+          "centi"
+        ],
+        "value": "10⁻²"
+      },
+      {
+        "rank": 6,
+        "answer": "Deci",
+        "aliases": [
+          "deci"
+        ],
+        "value": "10⁻¹"
+      },
+      {
+        "rank": 7,
+        "answer": "Kilo",
+        "aliases": [
+          "kilo"
+        ],
+        "value": "10³"
+      },
+      {
+        "rank": 8,
+        "answer": "Mega",
+        "aliases": [
+          "mega"
+        ],
+        "value": "10⁶"
+      },
+      {
+        "rank": 9,
+        "answer": "Giga",
+        "aliases": [
+          "giga"
+        ],
+        "value": "10⁹"
+      },
+      {
+        "rank": 10,
+        "answer": "Tera",
+        "aliases": [
+          "tera"
+        ],
+        "value": "10¹²"
+      }
+    ],
+    "funFact": "Kilo comes from the Greek word for a thousand, while milli comes from the Latin word for a thousand."
+  },
+  {
+    "id": "top10-british-moments-easy-1",
+    "category": "Humanities",
+    "title": "Top 10 big moments in British history (in date order)",
+    "difficulty": "easy",
+    "source": "British history",
+    "year": 1914,
+    "metricLabel": "year",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Norman Conquest",
+        "aliases": [
+          "norman conquest",
+          "the norman conquest",
+          "battle of hastings",
+          "hastings",
+          "1066"
+        ],
+        "value": 1066
+      },
+      {
+        "rank": 2,
+        "answer": "Magna Carta",
+        "aliases": [
+          "magna carta",
+          "the magna carta"
+        ],
+        "value": 1215
+      },
+      {
+        "rank": 3,
+        "answer": "Black Death",
+        "aliases": [
+          "black death",
+          "the black death",
+          "the plague",
+          "bubonic plague",
+          "plague"
+        ],
+        "value": 1348
+      },
+      {
+        "rank": 4,
+        "answer": "Peasants' Revolt",
+        "aliases": [
+          "peasants revolt",
+          "peasants' revolt",
+          "the peasants revolt",
+          "peasant revolt",
+          "peasants rebellion",
+          "wat tyler"
+        ],
+        "value": 1381
+      },
+      {
+        "rank": 5,
+        "answer": "Spanish Armada",
+        "aliases": [
+          "spanish armada",
+          "the spanish armada",
+          "armada"
+        ],
+        "value": 1588
+      },
+      {
+        "rank": 6,
+        "answer": "Gunpowder Plot",
+        "aliases": [
+          "gunpowder plot",
+          "the gunpowder plot",
+          "guy fawkes",
+          "gunpowder treason"
+        ],
+        "value": 1605
+      },
+      {
+        "rank": 7,
+        "answer": "Great Fire of London",
+        "aliases": [
+          "great fire of london",
+          "the great fire of london",
+          "fire of london",
+          "great fire"
+        ],
+        "value": 1666
+      },
+      {
+        "rank": 8,
+        "answer": "Slave Trade Act",
+        "aliases": [
+          "slave trade act",
+          "abolition of the slave trade",
+          "slave trade abolition",
+          "slave trade abolition act",
+          "abolition of slave trade"
+        ],
+        "value": 1807
+      },
+      {
+        "rank": 9,
+        "answer": "Great Exhibition",
+        "aliases": [
+          "great exhibition",
+          "the great exhibition",
+          "crystal palace"
+        ],
+        "value": 1851
+      },
+      {
+        "rank": 10,
+        "answer": "First World War begins",
+        "aliases": [
+          "first world war begins",
+          "first world war",
+          "world war 1",
+          "world war i",
+          "world war one",
+          "ww1",
+          "wwi",
+          "great war",
+          "the great war",
+          "start of world war 1",
+          "outbreak of world war 1"
+        ],
+        "value": 1914
+      }
+    ],
+    "funFact": "The Great Fire of London burned for four days and destroyed more than 13,000 houses."
+  },
+  {
+    "id": "top10-norman-plantagenet-kings-medium-1",
+    "category": "Humanities",
+    "title": "Top 10 monarchs after the Norman Conquest (in order of becoming king)",
+    "difficulty": "medium",
+    "source": "British monarchy",
+    "year": 1307,
+    "metricLabel": "became king",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "William I",
+        "aliases": [
+          "william i",
+          "william 1",
+          "william the conqueror",
+          "william the first",
+          "william 1st"
+        ],
+        "value": 1066
+      },
+      {
+        "rank": 2,
+        "answer": "William II",
+        "aliases": [
+          "william ii",
+          "william 2",
+          "william rufus",
+          "william the second",
+          "william 2nd"
+        ],
+        "value": 1087
+      },
+      {
+        "rank": 3,
+        "answer": "Henry I",
+        "aliases": [
+          "henry i",
+          "henry 1",
+          "henry the first",
+          "henry 1st"
+        ],
+        "value": 1100
+      },
+      {
+        "rank": 4,
+        "answer": "Stephen",
+        "aliases": [
+          "stephen",
+          "king stephen"
+        ],
+        "value": 1135
+      },
+      {
+        "rank": 5,
+        "answer": "Henry II",
+        "aliases": [
+          "henry ii",
+          "henry 2",
+          "henry the second",
+          "henry 2nd"
+        ],
+        "value": 1154
+      },
+      {
+        "rank": 6,
+        "answer": "Richard I",
+        "aliases": [
+          "richard i",
+          "richard 1",
+          "richard the lionheart",
+          "richard lionheart",
+          "richard the lionhearted",
+          "richard the first"
+        ],
+        "value": 1189
+      },
+      {
+        "rank": 7,
+        "answer": "John",
+        "aliases": [
+          "john",
+          "king john",
+          "john lackland"
+        ],
+        "value": 1199
+      },
+      {
+        "rank": 8,
+        "answer": "Henry III",
+        "aliases": [
+          "henry iii",
+          "henry 3",
+          "henry the third",
+          "henry 3rd"
+        ],
+        "value": 1216
+      },
+      {
+        "rank": 9,
+        "answer": "Edward I",
+        "aliases": [
+          "edward i",
+          "edward 1",
+          "edward longshanks",
+          "longshanks",
+          "edward the first",
+          "edward 1st"
+        ],
+        "value": 1272
+      },
+      {
+        "rank": 10,
+        "answer": "Edward II",
+        "aliases": [
+          "edward ii",
+          "edward 2",
+          "edward the second",
+          "edward 2nd"
+        ],
+        "value": 1307
+      }
+    ],
+    "funFact": "King John was forced to sign Magna Carta in 1215, which limited the power of the king."
+  },
+  {
+    "id": "top10-british-battles-hard-1",
+    "category": "Humanities",
+    "title": "Top 10 famous battles in British history (in date order)",
+    "difficulty": "hard",
+    "source": "British history",
+    "year": 1815,
+    "metricLabel": "year",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Battle of Hastings",
+        "aliases": [
+          "battle of hastings",
+          "hastings",
+          "the battle of hastings"
+        ],
+        "value": 1066
+      },
+      {
+        "rank": 2,
+        "answer": "Battle of Bannockburn",
+        "aliases": [
+          "battle of bannockburn",
+          "bannockburn",
+          "the battle of bannockburn"
+        ],
+        "value": 1314
+      },
+      {
+        "rank": 3,
+        "answer": "Battle of Crécy",
+        "aliases": [
+          "battle of crecy",
+          "crecy",
+          "the battle of crecy"
+        ],
+        "value": 1346
+      },
+      {
+        "rank": 4,
+        "answer": "Battle of Agincourt",
+        "aliases": [
+          "battle of agincourt",
+          "agincourt",
+          "the battle of agincourt"
+        ],
+        "value": 1415
+      },
+      {
+        "rank": 5,
+        "answer": "Battle of Bosworth",
+        "aliases": [
+          "battle of bosworth",
+          "bosworth",
+          "bosworth field",
+          "battle of bosworth field",
+          "the battle of bosworth"
+        ],
+        "value": 1485
+      },
+      {
+        "rank": 6,
+        "answer": "Battle of Flodden",
+        "aliases": [
+          "battle of flodden",
+          "flodden",
+          "flodden field",
+          "the battle of flodden"
+        ],
+        "value": 1513
+      },
+      {
+        "rank": 7,
+        "answer": "Battle of Naseby",
+        "aliases": [
+          "battle of naseby",
+          "naseby",
+          "the battle of naseby"
+        ],
+        "value": 1645
+      },
+      {
+        "rank": 8,
+        "answer": "Battle of Blenheim",
+        "aliases": [
+          "battle of blenheim",
+          "blenheim",
+          "the battle of blenheim"
+        ],
+        "value": 1704
+      },
+      {
+        "rank": 9,
+        "answer": "Battle of Trafalgar",
+        "aliases": [
+          "battle of trafalgar",
+          "trafalgar",
+          "the battle of trafalgar"
+        ],
+        "value": 1805
+      },
+      {
+        "rank": 10,
+        "answer": "Battle of Waterloo",
+        "aliases": [
+          "battle of waterloo",
+          "waterloo",
+          "the battle of waterloo"
+        ],
+        "value": 1815
+      }
+    ],
+    "funFact": "Richard III was killed at Bosworth in 1485, which ended the Wars of the Roses and began the Tudor age."
+  },
+  {
+    "id": "top10-us-presidents-first-medium-1",
+    "category": "Humanities",
+    "title": "Top 10 first US presidents (in order)",
+    "difficulty": "medium",
+    "source": "US history",
+    "year": 1841,
+    "metricLabel": "took office",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "George Washington",
+        "aliases": [
+          "george washington",
+          "washington"
+        ],
+        "value": 1789
+      },
+      {
+        "rank": 2,
+        "answer": "John Adams",
+        "aliases": [
+          "john adams"
+        ],
+        "value": 1797
+      },
+      {
+        "rank": 3,
+        "answer": "Thomas Jefferson",
+        "aliases": [
+          "thomas jefferson",
+          "jefferson"
+        ],
+        "value": 1801
+      },
+      {
+        "rank": 4,
+        "answer": "James Madison",
+        "aliases": [
+          "james madison",
+          "madison"
+        ],
+        "value": 1809
+      },
+      {
+        "rank": 5,
+        "answer": "James Monroe",
+        "aliases": [
+          "james monroe",
+          "monroe"
+        ],
+        "value": 1817
+      },
+      {
+        "rank": 6,
+        "answer": "John Quincy Adams",
+        "aliases": [
+          "john quincy adams"
+        ],
+        "value": 1825
+      },
+      {
+        "rank": 7,
+        "answer": "Andrew Jackson",
+        "aliases": [
+          "andrew jackson",
+          "jackson"
+        ],
+        "value": 1829
+      },
+      {
+        "rank": 8,
+        "answer": "Martin Van Buren",
+        "aliases": [
+          "martin van buren",
+          "van buren"
+        ],
+        "value": 1837
+      },
+      {
+        "rank": 9,
+        "answer": "William Henry Harrison",
+        "aliases": [
+          "william henry harrison",
+          "william harrison",
+          "harrison"
+        ],
+        "value": 1841
+      },
+      {
+        "rank": 10,
+        "answer": "John Tyler",
+        "aliases": [
+          "john tyler",
+          "tyler"
+        ],
+        "value": 1841
+      }
+    ],
+    "funFact": "John Adams and his son John Quincy Adams were the only father and son to be president before George W. Bush."
+  },
+  {
+    "id": "top10-pokemon-gen1-bst-easy-1",
+    "category": "Video Games",
+    "title": "Top 10 Generation I Pokémon with the highest Base Stat Total",
+    "difficulty": "easy",
+    "source": "Pokémon National Pokédex (Gen I)",
+    "year": 2026,
+    "metricLabel": "Base Stat Total",
+    "items": [
+      { "rank": 1, "answer": "Mewtwo", "aliases": ["mewtwo"], "value": 680 },
+      { "rank": 2, "answer": "Dragonite", "aliases": ["dragonite"], "value": 600 },
+      { "rank": 3, "answer": "Mew", "aliases": ["mew"], "value": 600 },
+      { "rank": 4, "answer": "Articuno", "aliases": ["articuno"], "value": 580 },
+      { "rank": 5, "answer": "Zapdos", "aliases": ["zapdos"], "value": 580 },
+      { "rank": 6, "answer": "Moltres", "aliases": ["moltres"], "value": 580 },
+      { "rank": 7, "answer": "Arcanine", "aliases": ["arcanine"], "value": 555 },
+      { "rank": 8, "answer": "Gyarados", "aliases": ["gyarados"], "value": 540 },
+      { "rank": 9, "answer": "Snorlax", "aliases": ["snorlax"], "value": 540 },
+      { "rank": 10, "answer": "Lapras", "aliases": ["lapras"], "value": 535 }
+    ],
+    "funFact": "Arcanine's 555 Base Stat Total is the highest of any non-legendary, non-pseudo-legendary Pokémon in Generation I."
+  },
+  {
+    "id": "top10-pokemon-gen1-hp-easy-2",
+    "category": "Video Games",
+    "title": "Top 10 Generation I Pokémon with the highest base HP",
+    "difficulty": "easy",
+    "source": "Pokémon National Pokédex (Gen I)",
+    "year": 2026,
+    "metricLabel": "base HP",
+    "items": [
+      { "rank": 1, "answer": "Chansey", "aliases": ["chansey"], "value": 250 },
+      { "rank": 2, "answer": "Snorlax", "aliases": ["snorlax"], "value": 160 },
+      { "rank": 3, "answer": "Wigglytuff", "aliases": ["wigglytuff"], "value": 140 },
+      { "rank": 4, "answer": "Lapras", "aliases": ["lapras"], "value": 130 },
+      { "rank": 5, "answer": "Vaporeon", "aliases": ["vaporeon"], "value": 130 },
+      { "rank": 6, "answer": "Jigglypuff", "aliases": ["jigglypuff"], "value": 115 },
+      { "rank": 7, "answer": "Mewtwo", "aliases": ["mewtwo"], "value": 106 },
+      { "rank": 8, "answer": "Muk", "aliases": ["muk"], "value": 105 },
+      { "rank": 9, "answer": "Rhydon", "aliases": ["rhydon"], "value": 105 },
+      { "rank": 10, "answer": "Kangaskhan", "aliases": ["kangaskhan"], "value": 105 }
+    ],
+    "funFact": "Jigglypuff's 115 base HP is higher than Mewtwo's (106), even though its base Defense is only 20."
+  },
+  {
+    "id": "top10-pokemon-gen1-attack-easy-3",
+    "category": "Video Games",
+    "title": "Top 10 Generation I Pokémon with the highest base Attack",
+    "difficulty": "easy",
+    "source": "Pokémon National Pokédex (Gen I)",
+    "year": 2026,
+    "metricLabel": "base Attack",
+    "items": [
+      { "rank": 1, "answer": "Dragonite", "aliases": ["dragonite"], "value": 134 },
+      { "rank": 2, "answer": "Machamp", "aliases": ["machamp"], "value": 130 },
+      { "rank": 3, "answer": "Kingler", "aliases": ["kingler"], "value": 130 },
+      { "rank": 4, "answer": "Rhydon", "aliases": ["rhydon"], "value": 130 },
+      { "rank": 5, "answer": "Flareon", "aliases": ["flareon"], "value": 130 },
+      { "rank": 6, "answer": "Gyarados", "aliases": ["gyarados"], "value": 125 },
+      { "rank": 7, "answer": "Pinsir", "aliases": ["pinsir"], "value": 125 },
+      { "rank": 8, "answer": "Hitmonlee", "aliases": ["hitmonlee"], "value": 120 },
+      { "rank": 9, "answer": "Golem", "aliases": ["golem"], "value": 120 },
+      { "rank": 10, "answer": "Kabutops", "aliases": ["kabutops"], "value": 115 }
+    ],
+    "funFact": "Kingler has a higher base Attack (130) than Gyarados (125) and Mewtwo (110), though in Gen I Water moves used its 50 Special stat."
+  },
+  {
+    "id": "top10-pokemon-gen1-defense-easy-4",
+    "category": "Video Games",
+    "title": "Top 10 Generation I Pokémon with the highest base Defense",
+    "difficulty": "easy",
+    "source": "Pokémon National Pokédex (Gen I)",
+    "year": 2026,
+    "metricLabel": "base Defense",
+    "items": [
+      { "rank": 1, "answer": "Cloyster", "aliases": ["cloyster"], "value": 180 },
+      { "rank": 2, "answer": "Onix", "aliases": ["onix"], "value": 160 },
+      { "rank": 3, "answer": "Golem", "aliases": ["golem"], "value": 130 },
+      { "rank": 4, "answer": "Omastar", "aliases": ["omastar"], "value": 125 },
+      { "rank": 5, "answer": "Rhydon", "aliases": ["rhydon"], "value": 120 },
+      { "rank": 6, "answer": "Weezing", "aliases": ["weezing"], "value": 120 },
+      { "rank": 7, "answer": "Kingler", "aliases": ["kingler"], "value": 115 },
+      { "rank": 8, "answer": "Sandslash", "aliases": ["sandslash"], "value": 110 },
+      { "rank": 9, "answer": "Tangela", "aliases": ["tangela"], "value": 115 },
+      { "rank": 10, "answer": "Kabutops", "aliases": ["kabutops"], "value": 105 }
+    ],
+    "funFact": "Cloyster's 180 base Defense is double Mewtwo's (90), yet its base Special Defense is just 45."
+  },
+  {
+    "id": "top10-pokemon-gen1-spattack-easy-5",
+    "category": "Video Games",
+    "title": "Top 10 Generation I Pokémon with the highest base Special Attack",
+    "difficulty": "easy",
+    "source": "Pokémon National Pokédex (Gen I)",
+    "year": 2026,
+    "metricLabel": "base Sp. Atk",
+    "items": [
+      { "rank": 1, "answer": "Mewtwo", "aliases": ["mewtwo"], "value": 154 },
+      { "rank": 2, "answer": "Alakazam", "aliases": ["alakazam"], "value": 135 },
+      { "rank": 3, "answer": "Gengar", "aliases": ["gengar"], "value": 130 },
+      { "rank": 4, "answer": "Zapdos", "aliases": ["zapdos"], "value": 125 },
+      { "rank": 5, "answer": "Moltres", "aliases": ["moltres"], "value": 125 },
+      { "rank": 6, "answer": "Exeggutor", "aliases": ["exeggutor"], "value": 125 },
+      { "rank": 7, "answer": "Magneton", "aliases": ["magneton"], "value": 120 },
+      { "rank": 8, "answer": "Omastar", "aliases": ["omastar"], "value": 115 },
+      { "rank": 9, "answer": "Jynx", "aliases": ["jynx"], "value": 115 },
+      { "rank": 10, "answer": "Jolteon", "aliases": ["jolteon"], "value": 110 }
+    ],
+    "funFact": "In Generation I, Special Attack and Special Defense were a single 'Special' stat—which meant Alakazam had 135 on both sides."
+  },
+  {
+    "id": "top10-pokemon-gen1-speed-easy-6",
+    "category": "Video Games",
+    "title": "Top 10 fastest Generation I Pokémon by base Speed",
+    "difficulty": "easy",
+    "source": "Pokémon National Pokédex (Gen I)",
+    "year": 2026,
+    "metricLabel": "base Speed",
+    "items": [
+      { "rank": 1, "answer": "Electrode", "aliases": ["electrode"], "value": 150 },
+      { "rank": 2, "answer": "Jolteon", "aliases": ["jolteon"], "value": 130 },
+      { "rank": 3, "answer": "Aerodactyl", "aliases": ["aerodactyl"], "value": 130 },
+      { "rank": 4, "answer": "Mewtwo", "aliases": ["mewtwo"], "value": 130 },
+      { "rank": 5, "answer": "Dugtrio", "aliases": ["dugtrio"], "value": 120 },
+      { "rank": 6, "answer": "Alakazam", "aliases": ["alakazam"], "value": 120 },
+      { "rank": 7, "answer": "Persian", "aliases": ["persian"], "value": 115 },
+      { "rank": 8, "answer": "Starmie", "aliases": ["starmie"], "value": 115 },
+      { "rank": 9, "answer": "Gengar", "aliases": ["gengar"], "value": 110 },
+      { "rank": 10, "answer": "Tauros", "aliases": ["tauros"], "value": 110 }
+    ],
+    "funFact": "In Red and Blue, critical hit probability was calculated directly from base Speed, making Persian's Slash crit almost every single turn."
+  },
+  {
+    "id": "top10-pokemon-gen1-heaviest-easy-7",
+    "category": "Video Games",
+    "title": "Top 10 heaviest Generation I Pokémon",
+    "difficulty": "easy",
+    "source": "Pokémon National Pokédex (Gen I)",
+    "year": 2026,
+    "metricLabel": "kg",
+    "items": [
+      { "rank": 1, "answer": "Snorlax", "aliases": ["snorlax"], "value": 460.0 },
+      { "rank": 2, "answer": "Golem", "aliases": ["golem"], "value": 300.0 },
+      { "rank": 3, "answer": "Gyarados", "aliases": ["gyarados"], "value": 235.0 },
+      { "rank": 4, "answer": "Lapras", "aliases": ["lapras"], "value": 220.0 },
+      { "rank": 5, "answer": "Onix", "aliases": ["onix"], "value": 210.0 },
+      { "rank": 6, "answer": "Dragonite", "aliases": ["dragonite"], "value": 210.0 },
+      { "rank": 7, "answer": "Arcanine", "aliases": ["arcanine"], "value": 155.0 },
+      { "rank": 8, "answer": "Cloyster", "aliases": ["cloyster"], "value": 132.5 },
+      { "rank": 9, "answer": "Machamp", "aliases": ["machamp"], "value": 130.0 },
+      { "rank": 10, "answer": "Mewtwo", "aliases": ["mewtwo"], "value": 122.0 }
+    ],
+    "funFact": "Despite being an 8.8-metre stone serpent, Onix weighs less than half as much as Snorlax (210 kg vs 460 kg)."
+  },
+  {
+    "id": "top10-pokemon-gen1-tallest-easy-8",
+    "category": "Video Games",
+    "title": "Top 10 tallest Generation I Pokémon",
+    "difficulty": "easy",
+    "source": "Pokémon National Pokédex (Gen I)",
+    "year": 2026,
+    "metricLabel": "metres tall",
+    "items": [
+      { "rank": 1, "answer": "Onix", "aliases": ["onix"], "value": 8.8 },
+      { "rank": 2, "answer": "Gyarados", "aliases": ["gyarados"], "value": 6.5 },
+      { "rank": 3, "answer": "Arbok", "aliases": ["arbok"], "value": 3.5 },
+      { "rank": 4, "answer": "Lapras", "aliases": ["lapras"], "value": 2.5 },
+      { "rank": 5, "answer": "Dragonite", "aliases": ["dragonite"], "value": 2.2 },
+      { "rank": 6, "answer": "Snorlax", "aliases": ["snorlax"], "value": 2.1 },
+      { "rank": 7, "answer": "Venusaur", "aliases": ["venusaur"], "value": 2.0 },
+      { "rank": 8, "answer": "Ekans", "aliases": ["ekans"], "value": 2.0 },
+      { "rank": 9, "answer": "Exeggutor", "aliases": ["exeggutor"], "value": 2.0 },
+      { "rank": 10, "answer": "Mewtwo", "aliases": ["mewtwo"], "value": 2.0 }
+    ],
+    "funFact": "Arbok is taller in the Pokédex (3.5 m) than Dragonite, Snorlax, and Mewtwo because snake Pokémon are measured nose-to-tail."
+  },
+  {
+    "id": "top10-pokemon-gen1-slowest-easy-9",
+    "category": "Video Games",
+    "title": "Top 10 slowest Generation I Pokémon by base Speed",
+    "difficulty": "easy",
+    "source": "Pokémon National Pokédex (Gen I)",
+    "year": 2026,
+    "metricLabel": "base Speed",
+    "items": [
+      { "rank": 1, "answer": "Slowpoke", "aliases": ["slowpoke"], "value": 15 },
+      { "rank": 2, "answer": "Geodude", "aliases": ["geodude"], "value": 20 },
+      { "rank": 3, "answer": "Jigglypuff", "aliases": ["jigglypuff"], "value": 20 },
+      { "rank": 4, "answer": "Paras", "aliases": ["paras"], "value": 25 },
+      { "rank": 5, "answer": "Grimer", "aliases": ["grimer"], "value": 25 },
+      { "rank": 6, "answer": "Rhyhorn", "aliases": ["rhyhorn"], "value": 25 },
+      { "rank": 7, "answer": "Metapod", "aliases": ["metapod"], "value": 30 },
+      { "rank": 8, "answer": "Oddish", "aliases": ["oddish"], "value": 30 },
+      { "rank": 9, "answer": "Parasect", "aliases": ["parasect"], "value": 30 },
+      { "rank": 10, "answer": "Slowbro", "aliases": ["slowbro"], "value": 30 }
+    ],
+    "funFact": "Slowpoke is the only Generation I Pokémon with a base Speed below 20, living up to its name at just 15."
+  },
+  {
+    "id": "top10-pokemon-gen1-weakest-easy-10",
+    "category": "Video Games",
+    "title": "Top 10 lowest Base Stat Total Pokémon in Generation I",
+    "difficulty": "easy",
+    "source": "Pokémon National Pokédex (Gen I)",
+    "year": 2026,
+    "metricLabel": "Base Stat Total",
+    "items": [
+      { "rank": 1, "answer": "Caterpie", "aliases": ["caterpie"], "value": 195 },
+      { "rank": 2, "answer": "Weedle", "aliases": ["weedle"], "value": 195 },
+      { "rank": 3, "answer": "Magikarp", "aliases": ["magikarp"], "value": 200 },
+      { "rank": 4, "answer": "Metapod", "aliases": ["metapod"], "value": 205 },
+      { "rank": 5, "answer": "Kakuna", "aliases": ["kakuna"], "value": 205 },
+      { "rank": 6, "answer": "Zubat", "aliases": ["zubat"], "value": 245 },
+      { "rank": 7, "answer": "Pidgey", "aliases": ["pidgey"], "value": 251 },
+      { "rank": 8, "answer": "Rattata", "aliases": ["rattata"], "value": 253 },
+      { "rank": 9, "answer": "Spearow", "aliases": ["spearow"], "value": 262 },
+      { "rank": 10, "answer": "Diglett", "aliases": ["diglett"], "value": 265 }
+    ],
+    "funFact": "Caterpie and Weedle both have a lower Base Stat Total (195) than Magikarp (200)."
+  },
+  {
+    "id": "top10-pokemon-gen2to4-bst-medium-1",
+    "category": "Video Games",
+    "title": "Top 10 Generations II–IV Pokémon with the highest Base Stat Total",
+    "difficulty": "medium",
+    "source": "Pokémon National Pokédex (Gen II–IV)",
+    "year": 2026,
+    "metricLabel": "Base Stat Total",
+    "items": [
+      { "rank": 1, "answer": "Arceus", "aliases": ["arceus"], "value": 720 },
+      { "rank": 2, "answer": "Lugia", "aliases": ["lugia"], "value": 680 },
+      { "rank": 3, "answer": "Ho-Oh", "aliases": ["ho-oh", "ho oh"], "value": 680 },
+      { "rank": 4, "answer": "Rayquaza", "aliases": ["rayquaza"], "value": 680 },
+      { "rank": 5, "answer": "Dialga", "aliases": ["dialga"], "value": 680 },
+      { "rank": 6, "answer": "Palkia", "aliases": ["palkia"], "value": 680 },
+      { "rank": 7, "answer": "Giratina", "aliases": ["giratina"], "value": 680 },
+      { "rank": 8, "answer": "Slaking", "aliases": ["slaking"], "value": 670 },
+      { "rank": 9, "answer": "Kyogre", "aliases": ["kyogre"], "value": 670 },
+      { "rank": 10, "answer": "Groudon", "aliases": ["groudon"], "value": 670 }
+    ],
+    "funFact": "Slaking is the only non-legendary Pokémon in the top 10, boasting the same 670 Base Stat Total as Kyogre, Groudon, and Regigigas."
+  },
+  {
+    "id": "top10-pokemon-gen2to4-hp-medium-2",
+    "category": "Video Games",
+    "title": "Top 10 Generations II–IV Pokémon with the highest base HP",
+    "difficulty": "medium",
+    "source": "Pokémon National Pokédex (Gen II–IV)",
+    "year": 2026,
+    "metricLabel": "base HP",
+    "items": [
+      { "rank": 1, "answer": "Blissey", "aliases": ["blissey"], "value": 255 },
+      { "rank": 2, "answer": "Wobbuffet", "aliases": ["wobbuffet"], "value": 190 },
+      { "rank": 3, "answer": "Wailord", "aliases": ["wailord"], "value": 170 },
+      { "rank": 4, "answer": "Slaking", "aliases": ["slaking"], "value": 150 },
+      { "rank": 5, "answer": "Drifblim", "aliases": ["drifblim"], "value": 150 },
+      { "rank": 6, "answer": "Giratina", "aliases": ["giratina"], "value": 150 },
+      { "rank": 7, "answer": "Hariyama", "aliases": ["hariyama"], "value": 144 },
+      { "rank": 8, "answer": "Munchlax", "aliases": ["munchlax"], "value": 135 },
+      { "rank": 9, "answer": "Wailmer", "aliases": ["wailmer"], "value": 130 },
+      { "rank": 10, "answer": "Walrein", "aliases": ["walrein"], "value": 110 }
+    ],
+    "funFact": "Drifblim ties with Giratina and Slaking at 150 base HP—more than every legendary Pokémon introduced in Johto and Hoenn."
+  },
+  {
+    "id": "top10-pokemon-gen2to4-attack-medium-3",
+    "category": "Video Games",
+    "title": "Top 10 Generations II–IV Pokémon with the highest base Attack",
+    "difficulty": "medium",
+    "source": "Pokémon National Pokédex (Gen II–IV)",
+    "year": 2026,
+    "metricLabel": "base Attack",
+    "items": [
+      { "rank": 1, "answer": "Rampardos", "aliases": ["rampardos"], "value": 165 },
+      { "rank": 2, "answer": "Slaking", "aliases": ["slaking"], "value": 160 },
+      { "rank": 3, "answer": "Regigigas", "aliases": ["regigigas"], "value": 160 },
+      { "rank": 4, "answer": "Groudon", "aliases": ["groudon"], "value": 150 },
+      { "rank": 5, "answer": "Rayquaza", "aliases": ["rayquaza"], "value": 150 },
+      { "rank": 6, "answer": "Deoxys", "aliases": ["deoxys"], "value": 150 },
+      { "rank": 7, "answer": "Rhyperior", "aliases": ["rhyperior"], "value": 140 },
+      { "rank": 8, "answer": "Salamence", "aliases": ["salamence"], "value": 135 },
+      { "rank": 9, "answer": "Metagross", "aliases": ["metagross"], "value": 135 },
+      { "rank": 10, "answer": "Tyranitar", "aliases": ["tyranitar"], "value": 134 }
+    ],
+    "funFact": "Fossil Pokémon Rampardos has a higher base Attack (165) than Groudon, Rayquaza, and Arceus."
+  },
+  {
+    "id": "top10-pokemon-gen2to4-defense-medium-4",
+    "category": "Video Games",
+    "title": "Top 10 Generations II–IV Pokémon with the highest base Defense",
+    "difficulty": "medium",
+    "source": "Pokémon National Pokédex (Gen II–IV)",
+    "year": 2026,
+    "metricLabel": "base Defense",
+    "items": [
+      { "rank": 1, "answer": "Shuckle", "aliases": ["shuckle"], "value": 230 },
+      { "rank": 2, "answer": "Steelix", "aliases": ["steelix"], "value": 200 },
+      { "rank": 3, "answer": "Regirock", "aliases": ["regirock"], "value": 200 },
+      { "rank": 4, "answer": "Aggron", "aliases": ["aggron"], "value": 180 },
+      { "rank": 5, "answer": "Bastiodon", "aliases": ["bastiodon"], "value": 168 },
+      { "rank": 6, "answer": "Torkoal", "aliases": ["torkoal"], "value": 140 },
+      { "rank": 7, "answer": "Forretress", "aliases": ["forretress"], "value": 140 },
+      { "rank": 8, "answer": "Skarmory", "aliases": ["skarmory"], "value": 140 },
+      { "rank": 9, "answer": "Groudon", "aliases": ["groudon"], "value": 140 },
+      { "rank": 10, "answer": "Dusclops", "aliases": ["dusclops"], "value": 130 }
+    ],
+    "funFact": "Shuckle's 230 base Defense is so extreme that its Attack and Special Attack are both just 10—the lowest in the entire series."
+  },
+  {
+    "id": "top10-pokemon-gen2to4-spattack-medium-5",
+    "category": "Video Games",
+    "title": "Top 10 Generations II–IV Pokémon with the highest base Special Attack",
+    "difficulty": "medium",
+    "source": "Pokémon National Pokédex (Gen II–IV)",
+    "year": 2026,
+    "metricLabel": "base Sp. Atk",
+    "items": [
+      { "rank": 1, "answer": "Kyogre", "aliases": ["kyogre"], "value": 150 },
+      { "rank": 2, "answer": "Rayquaza", "aliases": ["rayquaza"], "value": 150 },
+      { "rank": 3, "answer": "Deoxys", "aliases": ["deoxys"], "value": 150 },
+      { "rank": 4, "answer": "Dialga", "aliases": ["dialga"], "value": 150 },
+      { "rank": 5, "answer": "Palkia", "aliases": ["palkia"], "value": 150 },
+      { "rank": 6, "answer": "Porygon-Z", "aliases": ["porygon-z", "porygon z"], "value": 135 },
+      { "rank": 7, "answer": "Darkrai", "aliases": ["darkrai"], "value": 135 },
+      { "rank": 8, "answer": "Latios", "aliases": ["latios"], "value": 130 },
+      { "rank": 9, "answer": "Heatran", "aliases": ["heatran"], "value": 130 },
+      { "rank": 10, "answer": "Magnezone", "aliases": ["magnezone"], "value": 130 }
+    ],
+    "funFact": "Porygon-Z has the highest Special Attack (135) of any non-legendary, non-Mythical Pokémon across Generations II, III, and IV."
+  },
+  {
+    "id": "top10-pokemon-gen2to4-spdefense-medium-6",
+    "category": "Video Games",
+    "title": "Top 10 Generations II–IV Pokémon with the highest base Special Defense",
+    "difficulty": "medium",
+    "source": "Pokémon National Pokédex (Gen II–IV)",
+    "year": 2026,
+    "metricLabel": "base Sp. Def",
+    "items": [
+      { "rank": 1, "answer": "Shuckle", "aliases": ["shuckle"], "value": 230 },
+      { "rank": 2, "answer": "Regice", "aliases": ["regice"], "value": 200 },
+      { "rank": 3, "answer": "Lugia", "aliases": ["lugia"], "value": 154 },
+      { "rank": 4, "answer": "Ho-Oh", "aliases": ["ho-oh", "ho oh"], "value": 154 },
+      { "rank": 5, "answer": "Registeel", "aliases": ["registeel"], "value": 150 },
+      { "rank": 6, "answer": "Probopass", "aliases": ["probopass"], "value": 150 },
+      { "rank": 7, "answer": "Kyogre", "aliases": ["kyogre"], "value": 140 },
+      { "rank": 8, "answer": "Mantine", "aliases": ["mantine"], "value": 140 },
+      { "rank": 9, "answer": "Blissey", "aliases": ["blissey"], "value": 135 },
+      { "rank": 10, "answer": "Latias", "aliases": ["latias"], "value": 130 }
+    ],
+    "funFact": "Mantine had its HP buffed from 65 to 85 in Generation VII, pairing with its massive 140 base Special Defense."
+  },
+  {
+    "id": "top10-pokemon-gen2to4-speed-medium-7",
+    "category": "Video Games",
+    "title": "Top 10 fastest Generations II–IV Pokémon by base Speed",
+    "difficulty": "medium",
+    "source": "Pokémon National Pokédex (Gen II–IV)",
+    "year": 2026,
+    "metricLabel": "base Speed",
+    "items": [
+      { "rank": 1, "answer": "Ninjask", "aliases": ["ninjask"], "value": 160 },
+      { "rank": 2, "answer": "Deoxys", "aliases": ["deoxys"], "value": 150 },
+      { "rank": 3, "answer": "Crobat", "aliases": ["crobat"], "value": 130 },
+      { "rank": 4, "answer": "Swellow", "aliases": ["swellow"], "value": 125 },
+      { "rank": 5, "answer": "Weavile", "aliases": ["weavile"], "value": 125 },
+      { "rank": 6, "answer": "Darkrai", "aliases": ["darkrai"], "value": 125 },
+      { "rank": 7, "answer": "Sceptile", "aliases": ["sceptile"], "value": 120 },
+      { "rank": 8, "answer": "Arceus", "aliases": ["arceus"], "value": 120 },
+      { "rank": 9, "answer": "Floatzel", "aliases": ["floatzel"], "value": 115 },
+      { "rank": 10, "answer": "Raikou", "aliases": ["raikou"], "value": 115 }
+    ],
+    "funFact": "Ninjask not only boasts 160 base Speed, its Speed Boost ability raises its Speed even further at the end of every single turn."
+  },
+  {
+    "id": "top10-pokemon-gen2to4-heaviest-medium-8",
+    "category": "Video Games",
+    "title": "Top 10 heaviest Generations II–IV Pokémon",
+    "difficulty": "medium",
+    "source": "Pokémon National Pokédex (Gen II–IV)",
+    "year": 2026,
+    "metricLabel": "kg",
+    "items": [
+      { "rank": 1, "answer": "Groudon", "aliases": ["groudon"], "value": 950.0 },
+      { "rank": 2, "answer": "Giratina", "aliases": ["giratina"], "value": 750.0 },
+      { "rank": 3, "answer": "Dialga", "aliases": ["dialga"], "value": 683.0 },
+      { "rank": 4, "answer": "Metagross", "aliases": ["metagross"], "value": 550.0 },
+      { "rank": 5, "answer": "Heatran", "aliases": ["heatran"], "value": 430.0 },
+      { "rank": 6, "answer": "Regigigas", "aliases": ["regigigas"], "value": 420.0 },
+      { "rank": 7, "answer": "Steelix", "aliases": ["steelix"], "value": 400.0 },
+      { "rank": 8, "answer": "Wailord", "aliases": ["wailord"], "value": 398.0 },
+      { "rank": 9, "answer": "Aggron", "aliases": ["aggron"], "value": 360.0 },
+      { "rank": 10, "answer": "Kyogre", "aliases": ["kyogre"], "value": 352.0 }
+    ],
+    "funFact": "At 14.5 metres long and 398 kg, Wailord has a lower average density than air—meaning it would technically float like a blimp."
+  },
+  {
+    "id": "top10-pokemon-gen2to4-tallest-medium-9",
+    "category": "Video Games",
+    "title": "Top 10 tallest Generations II–IV Pokémon",
+    "difficulty": "medium",
+    "source": "Pokémon National Pokédex (Gen II–IV)",
+    "year": 2026,
+    "metricLabel": "metres tall",
+    "items": [
+      { "rank": 1, "answer": "Wailord", "aliases": ["wailord"], "value": 14.5 },
+      { "rank": 2, "answer": "Steelix", "aliases": ["steelix"], "value": 9.2 },
+      { "rank": 3, "answer": "Rayquaza", "aliases": ["rayquaza"], "value": 7.0 },
+      { "rank": 4, "answer": "Milotic", "aliases": ["milotic"], "value": 6.2 },
+      { "rank": 5, "answer": "Dialga", "aliases": ["dialga"], "value": 5.4 },
+      { "rank": 6, "answer": "Lugia", "aliases": ["lugia"], "value": 5.2 },
+      { "rank": 7, "answer": "Giratina", "aliases": ["giratina"], "value": 4.5 },
+      { "rank": 8, "answer": "Kyogre", "aliases": ["kyogre"], "value": 4.5 },
+      { "rank": 9, "answer": "Palkia", "aliases": ["palkia"], "value": 4.2 },
+      { "rank": 10, "answer": "Ho-Oh", "aliases": ["ho-oh", "ho oh"], "value": 3.8 }
+    ],
+    "funFact": "Dialga (5.4 m) stands over a full metre taller than its counterpart Palkia (4.2 m)."
+  },
+  {
+    "id": "top10-pokemon-gen2to4-babies-medium-10",
+    "category": "Video Games",
+    "title": "Top 10 lowest Base Stat Total Pokémon in Generations II–IV",
+    "difficulty": "medium",
+    "source": "Pokémon National Pokédex (Gen II–IV)",
+    "year": 2026,
+    "metricLabel": "Base Stat Total",
+    "items": [
+      { "rank": 1, "answer": "Sunkern", "aliases": ["sunkern"], "value": 180 },
+      { "rank": 2, "answer": "Azurill", "aliases": ["azurill"], "value": 190 },
+      { "rank": 3, "answer": "Kricketot", "aliases": ["kricketot"], "value": 194 },
+      { "rank": 4, "answer": "Wurmple", "aliases": ["wurmple"], "value": 195 },
+      { "rank": 5, "answer": "Ralts", "aliases": ["ralts"], "value": 198 },
+      { "rank": 6, "answer": "Pichu", "aliases": ["pichu"], "value": 205 },
+      { "rank": 7, "answer": "Silcoon", "aliases": ["silcoon"], "value": 205 },
+      { "rank": 8, "answer": "Cascoon", "aliases": ["cascoon"], "value": 205 },
+      { "rank": 9, "answer": "Feebas", "aliases": ["feebas"], "value": 200 },
+      { "rank": 10, "answer": "Wooper", "aliases": ["wooper"], "value": 210 }
+    ],
+    "funFact": "Sunkern has 30 in every single base stat for a total of 180—making it weaker on paper than Magikarp, Caterpie, and Weedle."
+  },
+  {
+    "id": "top10-pokemon-lightest-hard-1",
+    "category": "Video Games",
+    "title": "Top 10 lightest Pokémon in the National Pokédex (0.1–0.3 kg)",
+    "difficulty": "hard",
+    "source": "Pokémon National Pokédex (Gen I–IX)",
+    "year": 2026,
+    "metricLabel": "kg",
+    "items": [
+      { "rank": 1, "answer": "Gastly", "aliases": ["gastly"], "value": 0.1 },
+      { "rank": 2, "answer": "Haunter", "aliases": ["haunter"], "value": 0.1 },
+      { "rank": 3, "answer": "Flabébé", "aliases": ["flabebe", "flabébé"], "value": 0.1 },
+      { "rank": 4, "answer": "Cosmog", "aliases": ["cosmog"], "value": 0.1 },
+      { "rank": 5, "answer": "Kartana", "aliases": ["kartana"], "value": 0.1 },
+      { "rank": 6, "answer": "Cutiefly", "aliases": ["cutiefly"], "value": 0.2 },
+      { "rank": 7, "answer": "Uxie", "aliases": ["uxie"], "value": 0.3 },
+      { "rank": 8, "answer": "Mesprit", "aliases": ["mesprit"], "value": 0.3 },
+      { "rank": 9, "answer": "Azelf", "aliases": ["azelf"], "value": 0.3 },
+      { "rank": 10, "answer": "Rotom", "aliases": ["rotom"], "value": 0.3 }
+    ],
+    "funFact": "Cosmog weighs 0.1 kg, then evolves into Cosmoem at 999.9 kg—a 9,999-fold weight gain in a single evolution."
+  },
+  {
+    "id": "top10-pokemon-shortest-hard-2",
+    "category": "Video Games",
+    "title": "Top 10 shortest Pokémon in the National Pokédex (0.1–0.2 m)",
+    "difficulty": "hard",
+    "source": "Pokémon National Pokédex (Gen I–IX)",
+    "year": 2026,
+    "metricLabel": "metres tall",
+    "items": [
+      { "rank": 1, "answer": "Joltik", "aliases": ["joltik"], "value": 0.1 },
+      { "rank": 2, "answer": "Flabébé", "aliases": ["flabebe", "flabébé"], "value": 0.1 },
+      { "rank": 3, "answer": "Cutiefly", "aliases": ["cutiefly"], "value": 0.1 },
+      { "rank": 4, "answer": "Comfey", "aliases": ["comfey"], "value": 0.1 },
+      { "rank": 5, "answer": "Cosmoem", "aliases": ["cosmoem"], "value": 0.1 },
+      { "rank": 6, "answer": "Sinistea", "aliases": ["sinistea"], "value": 0.1 },
+      { "rank": 7, "answer": "Gimmighoul", "aliases": ["gimmighoul"], "value": 0.1 },
+      { "rank": 8, "answer": "Poltchageist", "aliases": ["poltchageist"], "value": 0.1 },
+      { "rank": 9, "answer": "Diglett", "aliases": ["diglett"], "value": 0.2 },
+      { "rank": 10, "answer": "Natu", "aliases": ["natu"], "value": 0.2 }
+    ],
+    "funFact": "Cosmoem is both one of the shortest Pokémon ever (0.1 m) and tied for the heaviest Pokémon ever (999.9 kg)."
+  },
+  {
+    "id": "top10-pokemon-slowest-all-hard-3",
+    "category": "Video Games",
+    "title": "Top 10 slowest Pokémon across all generations (base Speed 5–15)",
+    "difficulty": "hard",
+    "source": "Pokémon National Pokédex (Gen I–IX)",
+    "year": 2026,
+    "metricLabel": "base Speed",
+    "items": [
+      { "rank": 1, "answer": "Shuckle", "aliases": ["shuckle"], "value": 5 },
+      { "rank": 2, "answer": "Munchlax", "aliases": ["munchlax"], "value": 5 },
+      { "rank": 3, "answer": "Pyukumuku", "aliases": ["pyukumuku"], "value": 5 },
+      { "rank": 4, "answer": "Trapinch", "aliases": ["trapinch"], "value": 10 },
+      { "rank": 5, "answer": "Bonsly", "aliases": ["bonsly"], "value": 10 },
+      { "rank": 6, "answer": "Ferroseed", "aliases": ["ferroseed"], "value": 10 },
+      { "rank": 7, "answer": "Gossifleur", "aliases": ["gossifleur"], "value": 10 },
+      { "rank": 8, "answer": "Gimmighoul", "aliases": ["gimmighoul"], "value": 10 },
+      { "rank": 9, "answer": "Stakataka", "aliases": ["stakataka"], "value": 13 },
+      { "rank": 10, "answer": "Pincurchin", "aliases": ["pincurchin"], "value": 15 }
+    ],
+    "funFact": "Trapinch has the exact same 100 base Attack as its final evolution Flygon, balanced by having only 10 base Speed."
+  },
+  {
+    "id": "top10-pokemon-nfe-defense-hard-4",
+    "category": "Video Games",
+    "title": "Top 10 unevolved Pokémon with the highest base Defense (Eviolite-eligible)",
+    "difficulty": "hard",
+    "source": "Pokémon National Pokédex (Gen I–IX)",
+    "year": 2026,
+    "metricLabel": "base Defense",
+    "items": [
+      { "rank": 1, "answer": "Onix", "aliases": ["onix"], "value": 160 },
+      { "rank": 2, "answer": "Doublade", "aliases": ["doublade"], "value": 150 },
+      { "rank": 3, "answer": "Cosmoem", "aliases": ["cosmoem"], "value": 131 },
+      { "rank": 4, "answer": "Metang", "aliases": ["metang"], "value": 100 },
+      { "rank": 5, "answer": "Pupitar", "aliases": ["pupitar"], "value": 70 },
+      { "rank": 6, "answer": "Shelgon", "aliases": ["shelgon"], "value": 100 },
+      { "rank": 7, "answer": "Lairon", "aliases": ["lairon"], "value": 140 },
+      { "rank": 8, "answer": "Nosepass", "aliases": ["nosepass"], "value": 135 },
+      { "rank": 9, "answer": "Gligar", "aliases": ["gligar"], "value": 105 },
+      { "rank": 10, "answer": "Rhydon", "aliases": ["rhydon"], "value": 120 }
+    ],
+    "funFact": "With an Eviolite held item, Onix reaches an effective base Defense equivalent of 240—higher than Shuckle's 230."
+  },
+  {
+    "id": "top10-pokemon-single-stage-bst-hard-5",
+    "category": "Video Games",
+    "title": "Top 10 non-legendary single-stage Pokémon by Base Stat Total",
+    "difficulty": "hard",
+    "source": "Pokémon National Pokédex (Gen I–IX)",
+    "year": 2026,
+    "metricLabel": "Base Stat Total",
+    "items": [
+      { "rank": 1, "answer": "Wishiwashi", "aliases": ["wishiwashi"], "value": 620 },
+      { "rank": 2, "answer": "Palafin", "aliases": ["palafin"], "value": 650 },
+      { "rank": 3, "answer": "Lapras", "aliases": ["lapras"], "value": 535 },
+      { "rank": 4, "answer": "Duraludon", "aliases": ["duraludon"], "value": 535 },
+      { "rank": 5, "answer": "Aerodactyl", "aliases": ["aerodactyl"], "value": 515 },
+      { "rank": 6, "answer": "Dondozo", "aliases": ["dondozo"], "value": 530 },
+      { "rank": 7, "answer": "Cryogonal", "aliases": ["cryogonal"], "value": 515 },
+      { "rank": 8, "answer": "Shuckle", "aliases": ["shuckle"], "value": 505 },
+      { "rank": 9, "answer": "Relicanth", "aliases": ["relicanth"], "value": 485 },
+      { "rank": 10, "answer": "Heracross", "aliases": ["heracross"], "value": 500 }
+    ],
+    "funFact": "Wishiwashi's School Form jumps from a 175 Base Stat Total (the lowest in the entire series) to 620—stronger than pseudo-legendaries."
+  },
+  {
+    "id": "top10-pokemon-all100-mythicals-hard-6",
+    "category": "Video Games",
+    "title": "Top 10 Mythical Pokémon with flat 100s in every base stat (600 BST)",
+    "difficulty": "hard",
+    "source": "Pokémon National Pokédex (Gen I–IX)",
+    "year": 2026,
+    "metricLabel": "Base Stat Total",
+    "items": [
+      { "rank": 1, "answer": "Mew", "aliases": ["mew"], "value": 600 },
+      { "rank": 2, "answer": "Celebi", "aliases": ["celebi"], "value": 600 },
+      { "rank": 3, "answer": "Jirachi", "aliases": ["jirachi"], "value": 600 },
+      { "rank": 4, "answer": "Manaphy", "aliases": ["manaphy"], "value": 600 },
+      { "rank": 5, "answer": "Shaymin", "aliases": ["shaymin"], "value": 600 },
+      { "rank": 6, "answer": "Victini", "aliases": ["victini"], "value": 600 },
+      { "rank": 7, "answer": "Marshadow", "aliases": ["marshadow"], "value": 600 },
+      { "rank": 8, "answer": "Zeraora", "aliases": ["zeraora"], "value": 600 },
+      { "rank": 9, "answer": "Zarude", "aliases": ["zarude"], "value": 600 },
+      { "rank": 10, "answer": "Pecharunt", "aliases": ["pecharunt"], "value": 600 }
+    ],
+    "funFact": "Mew, Celebi, Jirachi, Manaphy, Shaymin (Land), and Victini all share the exact same 100/100/100/100/100/100 stat spread."
+  },
+  {
+    "id": "top10-pokemon-weakest-all-hard-7",
+    "category": "Video Games",
+    "title": "Top 10 lowest Base Stat Total Pokémon across all generations",
+    "difficulty": "hard",
+    "source": "Pokémon National Pokédex (Gen I–IX)",
+    "year": 2026,
+    "metricLabel": "Base Stat Total",
+    "items": [
+      { "rank": 1, "answer": "Wishiwashi", "aliases": ["wishiwashi"], "value": 175 },
+      { "rank": 2, "answer": "Sunkern", "aliases": ["sunkern"], "value": 180 },
+      { "rank": 3, "answer": "Blipbug", "aliases": ["blipbug"], "value": 180 },
+      { "rank": 4, "answer": "Snom", "aliases": ["snom"], "value": 185 },
+      { "rank": 5, "answer": "Azurill", "aliases": ["azurill"], "value": 190 },
+      { "rank": 6, "answer": "Kricketot", "aliases": ["kricketot"], "value": 194 },
+      { "rank": 7, "answer": "Caterpie", "aliases": ["caterpie"], "value": 195 },
+      { "rank": 8, "answer": "Weedle", "aliases": ["weedle"], "value": 195 },
+      { "rank": 9, "answer": "Wurmple", "aliases": ["wurmple"], "value": 195 },
+      { "rank": 10, "answer": "Ralts", "aliases": ["ralts"], "value": 198 }
+    ],
+    "funFact": "Sunkern held the title of weakest Pokémon for 17 years until Wishiwashi's Solo Form debuted at 175 in Sun and Moon."
+  },
+  {
+    "id": "top10-pokemon-ultra-beasts-hard-8",
+    "category": "Video Games",
+    "title": "Top 10 Ultra Beasts (in Pokédex order)",
+    "difficulty": "hard",
+    "source": "Pokémon Sun, Moon, Ultra Sun & Ultra Moon",
+    "year": 2017,
+    "metricLabel": "National Dex #",
+    "items": [
+      { "rank": 1, "answer": "Nihilego", "aliases": ["nihilego"], "value": 793 },
+      { "rank": 2, "answer": "Buzzwole", "aliases": ["buzzwole"], "value": 794 },
+      { "rank": 3, "answer": "Pheromosa", "aliases": ["pheromosa"], "value": 795 },
+      { "rank": 4, "answer": "Xurkitree", "aliases": ["xurkitree"], "value": 796 },
+      { "rank": 5, "answer": "Celesteela", "aliases": ["celesteela"], "value": 797 },
+      { "rank": 6, "answer": "Kartana", "aliases": ["kartana"], "value": 798 },
+      { "rank": 7, "answer": "Guzzlord", "aliases": ["guzzlord"], "value": 799 },
+      { "rank": 8, "answer": "Poipole", "aliases": ["poipole"], "value": 803 },
+      { "rank": 9, "answer": "Naganadel", "aliases": ["naganadel"], "value": 804 },
+      { "rank": 10, "answer": "Stakataka", "aliases": ["stakataka"], "value": 805 }
+    ],
+    "funFact": "Every single base stat of every Ultra Beast is a prime number—even Poipole's 67/73/67/73/67/73 spread."
+  },
+  {
+    "id": "top10-pokemon-strongest-moves-hard-9",
+    "category": "Video Games",
+    "title": "Top 10 highest Base Power damaging Pokémon moves (excluding OHKO moves)",
+    "difficulty": "hard",
+    "source": "Pokémon Core Series Move Database",
+    "year": 2026,
+    "metricLabel": "Base Power",
+    "items": [
+      { "rank": 1, "answer": "Explosion", "aliases": ["explosion"], "value": 250 },
+      { "rank": 2, "answer": "Self-Destruct", "aliases": ["self-destruct", "self destruct", "selfdestruct"], "value": 200 },
+      { "rank": 3, "answer": "Misty Explosion", "aliases": ["misty explosion"], "value": 200 },
+      { "rank": 4, "answer": "V-create", "aliases": ["v-create", "v create"], "value": 180 },
+      { "rank": 5, "answer": "Prismatic Laser", "aliases": ["prismatic laser"], "value": 160 },
+      { "rank": 6, "answer": "Eternabeam", "aliases": ["eternabeam"], "value": 160 },
+      { "rank": 7, "answer": "Giga Impact", "aliases": ["giga impact"], "value": 150 },
+      { "rank": 8, "answer": "Hyper Beam", "aliases": ["hyper beam"], "value": 150 },
+      { "rank": 9, "answer": "Roar of Time", "aliases": ["roar of time"], "value": 150 },
+      { "rank": 10, "answer": "Mind Blown", "aliases": ["mind blown"], "value": 150 }
+    ],
+    "funFact": "Prior to Generation V, Explosion effectively had 500 Base Power because it secretly halved the target's Defense during damage calculation."
+  },
+  {
+    "id": "top10-pokemon-highest-stat-any-hard-10",
+    "category": "Video Games",
+    "title": "Top 10 highest single base stat values on standard Pokémon",
+    "difficulty": "hard",
+    "source": "Pokémon National Pokédex (Gen I–IX)",
+    "year": 2026,
+    "metricLabel": "base stat",
+    "items": [
+      { "rank": 1, "answer": "Blissey", "aliases": ["blissey"], "value": 255 },
+      { "rank": 2, "answer": "Chansey", "aliases": ["chansey"], "value": 250 },
+      { "rank": 3, "answer": "Shuckle", "aliases": ["shuckle"], "value": 230 },
+      { "rank": 4, "answer": "Guzzlord", "aliases": ["guzzlord"], "value": 223 },
+      { "rank": 5, "answer": "Stakataka", "aliases": ["stakataka"], "value": 211 },
+      { "rank": 6, "answer": "Regieleki", "aliases": ["regieleki"], "value": 200 },
+      { "rank": 7, "answer": "Regidrago", "aliases": ["regidrago"], "value": 200 },
+      { "rank": 8, "answer": "Regirock", "aliases": ["regirock"], "value": 200 },
+      { "rank": 9, "answer": "Regice", "aliases": ["regice"], "value": 200 },
+      { "rank": 10, "answer": "Steelix", "aliases": ["steelix"], "value": 200 }
+    ],
+    "funFact": "Four of the six Regi titans—Regirock, Regice, Regieleki, and Regidrago—have a signature base stat of exactly 200."
+  },
+  {
+    "id": "top10-deadliest-animals-humans-medium-1",
+    "category": "Science",
+    "title": "Top 10 deadliest animals to humans (by annual deaths)",
+    "difficulty": "medium",
+    "source": "Our World in Data / WHO",
+    "year": 2025,
+    "metricLabel": "deaths per year",
+    "items": [
+      { "rank": 1, "answer": "Mosquitoes", "aliases": ["mosquito", "mosquitoes"], "value": 760000 },
+      { "rank": 2, "answer": "Humans", "aliases": ["human", "humans", "people"], "value": 600000 },
+      { "rank": 3, "answer": "Snakes", "aliases": ["snake", "snakes"], "value": 100000 },
+      { "rank": 4, "answer": "Dogs", "aliases": ["dog", "dogs"], "value": 40000 },
+      { "rank": 5, "answer": "Freshwater snails", "aliases": ["freshwater snails", "snails", "freshwater snail"], "value": 14000 },
+      { "rank": 6, "answer": "Assassin bugs", "aliases": ["assassin bugs", "kissing bugs", "assassin bug", "kissing bug"], "value": 8000 },
+      { "rank": 7, "answer": "Sandflies", "aliases": ["sandflies", "sandfly", "sand flies"], "value": 5000 },
+      { "rank": 8, "answer": "Roundworms", "aliases": ["roundworms", "ascaris", "roundworm"], "value": 4000 },
+      { "rank": 9, "answer": "Scorpions", "aliases": ["scorpions", "scorpion"], "value": 3000 },
+      { "rank": 10, "answer": "Tapeworms", "aliases": ["tapeworms", "tapeworm"], "value": 2000 }
+    ],
+    "funFact": "Sharks kill around 6 people a year—meaning freshwater snails (via schistosomiasis) are over 2,000 times deadlier than sharks."
+  },
+  {
+    "id": "top10-global-causes-of-death-medium-2",
+    "category": "Science",
+    "title": "Top 10 leading causes of death worldwide",
+    "difficulty": "medium",
+    "source": "World Health Organization (WHO)",
+    "year": 2023,
+    "metricLabel": "global rank",
+    "items": [
+      { "rank": 1, "answer": "Ischaemic heart disease", "aliases": ["ischaemic heart disease", "ischemic heart disease", "heart disease", "coronary heart disease"], "value": 1 },
+      { "rank": 2, "answer": "Stroke", "aliases": ["stroke", "strokes"], "value": 2 },
+      { "rank": 3, "answer": "Chronic obstructive pulmonary disease", "aliases": ["chronic obstructive pulmonary disease", "copd"], "value": 3 },
+      { "rank": 4, "answer": "Lower respiratory infections", "aliases": ["lower respiratory infections", "pneumonia", "respiratory infections"], "value": 4 },
+      { "rank": 5, "answer": "Alzheimer's disease and other dementias", "aliases": ["alzheimer's disease", "alzheimers", "dementia", "alzheimer's"], "value": 5 },
+      { "rank": 6, "answer": "Diabetes mellitus", "aliases": ["diabetes", "diabetes mellitus"], "value": 6 },
+      { "rank": 7, "answer": "Trachea, bronchus, and lung cancers", "aliases": ["lung cancer", "lung cancers", "trachea bronchus lung cancers"], "value": 7 },
+      { "rank": 8, "answer": "Hypertensive heart disease", "aliases": ["hypertensive heart disease", "high blood pressure"], "value": 8 },
+      { "rank": 9, "answer": "Kidney diseases", "aliases": ["kidney diseases", "kidney disease"], "value": 9 },
+      { "rank": 10, "answer": "Diarrhoeal diseases", "aliases": ["diarrhoeal diseases", "diarrheal diseases", "diarrhoea", "diarrhea"], "value": 10 }
+    ],
+    "funFact": "COVID-19 dropped completely out of the global top 10 by 2023 (falling to 14th), while Alzheimer's and dementia climbed to 5th."
+  },
+  {
+    "id": "top10-countries-car-exports-value-hard-1",
+    "category": "Economy",
+    "title": "Top 10 car-exporting countries by export value (USD)",
+    "difficulty": "hard",
+    "source": "World's Top Exports / UN Comtrade",
+    "year": 2025,
+    "metricLabel": "billion USD",
+    "items": [
+      { "rank": 1, "answer": "Germany", "aliases": ["germany"], "value": 176.6 },
+      { "rank": 2, "answer": "China", "aliases": ["china", "mainland china"], "value": 110.4 },
+      { "rank": 3, "answer": "Japan", "aliases": ["japan"], "value": 105.4 },
+      { "rank": 4, "answer": "South Korea", "aliases": ["south korea", "korea"], "value": 68.5 },
+      { "rank": 5, "answer": "Mexico", "aliases": ["mexico"], "value": 58.6 },
+      { "rank": 6, "answer": "United States", "aliases": ["united states", "usa", "us", "america"], "value": 53.5 },
+      { "rank": 7, "answer": "Belgium", "aliases": ["belgium"], "value": 44.0 },
+      { "rank": 8, "answer": "Spain", "aliases": ["spain"], "value": 40.8 },
+      { "rank": 9, "answer": "Czech Republic", "aliases": ["czech republic", "czechia"], "value": 38.7 },
+      { "rank": 10, "answer": "Slovakia", "aliases": ["slovakia"], "value": 34.9 }
+    ],
+    "funFact": "Slovakia produces more cars per capita than any other nation on Earth, exporting nearly $35 billion worth of vehicles despite a population of just 5.4 million."
+  },
+  {
+    "id": "top10-countries-most-islands-hard-2",
+    "category": "Humanities",
+    "title": "Top 10 countries with the most islands",
+    "difficulty": "hard",
+    "source": "WorldAtlas / National Mapping Agencies",
+    "year": 2026,
+    "metricLabel": "islands",
+    "items": [
+      { "rank": 1, "answer": "Sweden", "aliases": ["sweden"], "value": 267570 },
+      { "rank": 2, "answer": "Norway", "aliases": ["norway"], "value": 239057 },
+      { "rank": 3, "answer": "Finland", "aliases": ["finland"], "value": 198146 },
+      { "rank": 4, "answer": "Canada", "aliases": ["canada"], "value": 52455 },
+      { "rank": 5, "answer": "United States", "aliases": ["united states", "usa", "us"], "value": 18617 },
+      { "rank": 6, "answer": "Indonesia", "aliases": ["indonesia"], "value": 17508 },
+      { "rank": 7, "answer": "Japan", "aliases": ["japan"], "value": 14125 },
+      { "rank": 8, "answer": "Australia", "aliases": ["australia"], "value": 8222 },
+      { "rank": 9, "answer": "Philippines", "aliases": ["philippines"], "value": 7641 },
+      { "rank": 10, "answer": "China", "aliases": ["china"], "value": 7226 }
+    ],
+    "funFact": "Sweden, Norway, and Finland account for nearly 75% of all counted islands on Earth—yet fewer than 1,000 of Sweden's 267,570 islands are inhabited."
+  },
+  {
+    "id": "top10-countries-organized-crime-index-hard-3",
+    "category": "Economy",
+    "title": "Top 10 countries with the highest Organized Crime Index score",
+    "difficulty": "hard",
+    "source": "Global Organized Crime Index",
+    "year": 2025,
+    "metricLabel": "criminality score (/10)",
+    "items": [
+      { "rank": 1, "answer": "Myanmar", "aliases": ["myanmar", "burma"], "value": 8.08 },
+      { "rank": 2, "answer": "Colombia", "aliases": ["colombia"], "value": 7.82 },
+      { "rank": 3, "answer": "Mexico", "aliases": ["mexico"], "value": 7.68 },
+      { "rank": 4, "answer": "Ecuador", "aliases": ["ecuador"], "value": 7.48 },
+      { "rank": 5, "answer": "Paraguay", "aliases": ["paraguay"], "value": 7.48 },
+      { "rank": 6, "answer": "Democratic Republic of the Congo", "aliases": ["dr congo", "drc", "democratic republic of the congo", "congo"], "value": 7.45 },
+      { "rank": 7, "answer": "South Africa", "aliases": ["south africa"], "value": 7.42 },
+      { "rank": 8, "answer": "Nigeria", "aliases": ["nigeria"], "value": 7.32 },
+      { "rank": 9, "answer": "Lebanon", "aliases": ["lebanon"], "value": 7.28 },
+      { "rank": 10, "answer": "Turkey", "aliases": ["turkey", "türkiye", "turkiye"], "value": 7.20 }
+    ],
+    "funFact": "Myanmar tops the Global Organized Crime Index largely due to massive synthetic drug manufacturing and cyber-scam compounds operating in its borderlands."
+  },
+  {
+    "id": "top10-countries-chocolate-consumption-medium-3",
+    "category": "Economy",
+    "title": "Top 10 countries that eat the most chocolate per person",
+    "difficulty": "medium",
+    "source": "Statista / International Confectionery Data",
+    "year": 2025,
+    "metricLabel": "kg per person/year",
+    "items": [
+      { "rank": 1, "answer": "Switzerland", "aliases": ["switzerland"], "value": 8.8 },
+      { "rank": 2, "answer": "Germany", "aliases": ["germany"], "value": 8.4 },
+      { "rank": 3, "answer": "Ireland", "aliases": ["ireland"], "value": 8.3 },
+      { "rank": 4, "answer": "United Kingdom", "aliases": ["united kingdom", "uk", "britain", "great britain"], "value": 8.2 },
+      { "rank": 5, "answer": "Norway", "aliases": ["norway"], "value": 8.0 },
+      { "rank": 6, "answer": "Sweden", "aliases": ["sweden"], "value": 7.9 },
+      { "rank": 7, "answer": "Denmark", "aliases": ["denmark"], "value": 7.5 },
+      { "rank": 8, "answer": "Netherlands", "aliases": ["netherlands", "holland"], "value": 7.4 },
+      { "rank": 9, "answer": "Finland", "aliases": ["finland"], "value": 7.2 },
+      { "rank": 10, "answer": "Belgium", "aliases": ["belgium"], "value": 6.8 }
+    ],
+    "funFact": "Every single country in the global top 10 is in Northern or Western Europe—and the UK eats nearly double the chocolate per person of the United States."
+  },
+  {
+    "id": "top10-countries-coffee-consumption-hard-4",
+    "category": "Economy",
+    "title": "Top 10 countries that drink the most coffee per person",
+    "difficulty": "hard",
+    "source": "Visual Capitalist / USDA Coffee Trade Data",
+    "year": 2025,
+    "metricLabel": "lbs per person/year",
+    "items": [
+      { "rank": 1, "answer": "Slovenia", "aliases": ["slovenia"], "value": 23.5 },
+      { "rank": 2, "answer": "Sweden", "aliases": ["sweden"], "value": 22.8 },
+      { "rank": 3, "answer": "Finland", "aliases": ["finland"], "value": 21.9 },
+      { "rank": 4, "answer": "Croatia", "aliases": ["croatia"], "value": 19.4 },
+      { "rank": 5, "answer": "Norway", "aliases": ["norway"], "value": 19.0 },
+      { "rank": 6, "answer": "Denmark", "aliases": ["denmark"], "value": 17.5 },
+      { "rank": 7, "answer": "Luxembourg", "aliases": ["luxembourg"], "value": 17.1 },
+      { "rank": 8, "answer": "Canada", "aliases": ["canada"], "value": 16.5 },
+      { "rank": 9, "answer": "Netherlands", "aliases": ["netherlands", "holland"], "value": 16.0 },
+      { "rank": 10, "answer": "Switzerland", "aliases": ["switzerland"], "value": 15.8 }
+    ],
+    "funFact": "Italy doesn't even make the top 20—because espresso shots are tiny compared to the giant mugs of filter and instant coffee drunk across Central and Nordic Europe."
+  },
+  {
+    "id": "top10-most-stolen-cars-uk-medium-4",
+    "category": "Economy",
+    "title": "Top 10 most stolen car models in the UK",
+    "difficulty": "medium",
+    "source": "DVLA Vehicle Theft Statistics",
+    "year": 2025,
+    "metricLabel": "cars stolen",
+    "items": [
+      { "rank": 1, "answer": "Ford Fiesta", "aliases": ["ford fiesta", "fiesta"], "value": 3511 },
+      { "rank": 2, "answer": "Volkswagen Golf", "aliases": ["volkswagen golf", "vw golf", "golf"], "value": 1625 },
+      { "rank": 3, "answer": "Ford Focus", "aliases": ["ford focus", "focus"], "value": 1474 },
+      { "rank": 4, "answer": "Toyota RAV4", "aliases": ["toyota rav4", "rav4"], "value": 1319 },
+      { "rank": 5, "answer": "BMW 3 Series", "aliases": ["bmw 3 series", "3 series"], "value": 1249 },
+      { "rank": 6, "answer": "Nissan Juke", "aliases": ["nissan juke", "juke"], "value": 1200 },
+      { "rank": 7, "answer": "Toyota C-HR", "aliases": ["toyota c-hr", "c-hr", "chr"], "value": 967 },
+      { "rank": 8, "answer": "Lexus NX", "aliases": ["lexus nx", "nx"], "value": 951 },
+      { "rank": 9, "answer": "Range Rover Evoque", "aliases": ["range rover evoque", "evoque"], "value": 895 },
+      { "rank": 10, "answer": "Vauxhall Corsa", "aliases": ["vauxhall corsa", "corsa"], "value": 874 }
+    ],
+    "funFact": "More than twice as many Ford Fiestas were stolen in 2025 as any other car—largely because Ford discontinued the model in 2023, driving up demand for spare parts."
+  },
+  {
+    "id": "top10-most-visited-countries-easy-1",
+    "category": "Humanities",
+    "title": "Top 10 most visited countries in the world (by international arrivals)",
+    "difficulty": "easy",
+    "source": "UN Tourism (UNWTO)",
+    "year": 2025,
+    "metricLabel": "million arrivals",
+    "items": [
+      { "rank": 1, "answer": "France", "aliases": ["france"], "value": 102.0 },
+      { "rank": 2, "answer": "Spain", "aliases": ["spain"], "value": 96.8 },
+      { "rank": 3, "answer": "United States", "aliases": ["united states", "usa", "us"], "value": 68.3 },
+      { "rank": 4, "answer": "Turkey", "aliases": ["turkey", "türkiye", "turkiye"], "value": 62.0 },
+      { "rank": 5, "answer": "Italy", "aliases": ["italy"], "value": 61.4 },
+      { "rank": 6, "answer": "Mexico", "aliases": ["mexico"], "value": 47.8 },
+      { "rank": 7, "answer": "Japan", "aliases": ["japan"], "value": 42.7 },
+      { "rank": 8, "answer": "United Kingdom", "aliases": ["united kingdom", "uk", "britain"], "value": 40.8 },
+      { "rank": 9, "answer": "Greece", "aliases": ["greece"], "value": 38.0 },
+      { "rank": 10, "answer": "Germany", "aliases": ["germany"], "value": 37.2 }
+    ],
+    "funFact": "France welcomes over 100 million international visitors a year—around 1.5 tourists for every single person living in the country."
+  },
+  {
+    "id": "top10-countries-most-billionaires-medium-5",
+    "category": "Economy",
+    "title": "Top 10 countries and territories with the most billionaires",
+    "difficulty": "medium",
+    "source": "Forbes World's Billionaires List",
+    "year": 2026,
+    "metricLabel": "billionaires",
+    "items": [
+      { "rank": 1, "answer": "United States", "aliases": ["united states", "usa", "us"], "value": 989 },
+      { "rank": 2, "answer": "China", "aliases": ["china"], "value": 539 },
+      { "rank": 3, "answer": "India", "aliases": ["india"], "value": 229 },
+      { "rank": 4, "answer": "Germany", "aliases": ["germany"], "value": 212 },
+      { "rank": 5, "answer": "Russia", "aliases": ["russia"], "value": 147 },
+      { "rank": 6, "answer": "Italy", "aliases": ["italy"], "value": 89 },
+      { "rank": 7, "answer": "Canada", "aliases": ["canada"], "value": 82 },
+      { "rank": 8, "answer": "Hong Kong", "aliases": ["hong kong"], "value": 71 },
+      { "rank": 9, "answer": "Brazil", "aliases": ["brazil"], "value": 70 },
+      { "rank": 10, "answer": "Taiwan", "aliases": ["taiwan"], "value": 66 }
+    ],
+    "funFact": "The United Kingdom sits just outside the top 10 in 11th place with 56 billionaires—fewer than Hong Kong (71) or Taiwan (66)."
+  },
+  {
+    "id": "top10-most-spoken-languages-easy-2",
+    "category": "Humanities",
+    "title": "Top 10 most spoken languages in the world (total speakers)",
+    "difficulty": "easy",
+    "source": "Ethnologue",
+    "year": 2026,
+    "metricLabel": "million speakers",
+    "items": [
+      { "rank": 1, "answer": "English", "aliases": ["english"], "value": 1493 },
+      { "rank": 2, "answer": "Mandarin Chinese", "aliases": ["mandarin", "mandarin chinese", "chinese"], "value": 1183 },
+      { "rank": 3, "answer": "Hindi", "aliases": ["hindi"], "value": 611 },
+      { "rank": 4, "answer": "Spanish", "aliases": ["spanish"], "value": 561 },
+      { "rank": 5, "answer": "Standard Arabic", "aliases": ["arabic", "standard arabic", "modern standard arabic"], "value": 335 },
+      { "rank": 6, "answer": "French", "aliases": ["french"], "value": 334 },
+      { "rank": 7, "answer": "Bengali", "aliases": ["bengali"], "value": 274 },
+      { "rank": 8, "answer": "Portuguese", "aliases": ["portuguese"], "value": 269 },
+      { "rank": 9, "answer": "Indonesian", "aliases": ["indonesian"], "value": 255 },
+      { "rank": 10, "answer": "Urdu", "aliases": ["urdu"], "value": 246 }
+    ],
+    "funFact": "Three out of every four English speakers on Earth learned it as a second language—only 372 million speak it as their mother tongue."
+  },
+  {
+    "id": "top10-alcohol-consumption-per-capita-hard-5",
+    "category": "Economy",
+    "title": "Top 10 countries by pure alcohol consumption per person (aged 15+)",
+    "difficulty": "hard",
+    "source": "World Health Organization (WHO)",
+    "year": 2024,
+    "metricLabel": "litres pure alcohol/year",
+    "items": [
+      { "rank": 1, "answer": "Romania", "aliases": ["romania"], "value": 17.1 },
+      { "rank": 2, "answer": "Georgia", "aliases": ["georgia"], "value": 14.4 },
+      { "rank": 3, "answer": "Latvia", "aliases": ["latvia"], "value": 14.2 },
+      { "rank": 4, "answer": "Moldova", "aliases": ["moldova"], "value": 14.1 },
+      { "rank": 5, "answer": "Czech Republic", "aliases": ["czech republic", "czechia"], "value": 13.3 },
+      { "rank": 6, "answer": "Lithuania", "aliases": ["lithuania"], "value": 12.6 },
+      { "rank": 7, "answer": "Austria", "aliases": ["austria"], "value": 12.2 },
+      { "rank": 8, "answer": "Germany", "aliases": ["germany"], "value": 12.2 },
+      { "rank": 9, "answer": "Bulgaria", "aliases": ["bulgaria"], "value": 11.9 },
+      { "rank": 10, "answer": "Ireland", "aliases": ["ireland"], "value": 11.7 }
+    ],
+    "funFact": "17.1 litres of pure ethanol is the equivalent of roughly 750 pints of beer or 190 bottles of wine per adult every single year."
+  },
+  {
+    "id": "top10-phobias-common-easy-3",
+    "category": "Science",
+    "title": "Top 10 most common specific phobias (by medical name)",
+    "difficulty": "easy",
+    "source": "American Psychiatric Association / Clinical Psychiatry",
+    "year": 2025,
+    "metricLabel": "common rank",
+    "items": [
+      { "rank": 1, "answer": "Arachnophobia", "aliases": ["arachnophobia", "spiders", "fear of spiders"], "value": 1 },
+      { "rank": 2, "answer": "Ophidiophobia", "aliases": ["ophidiophobia", "snakes", "fear of snakes"], "value": 2 },
+      { "rank": 3, "answer": "Acrophobia", "aliases": ["acrophobia", "heights", "fear of heights"], "value": 3 },
+      { "rank": 4, "answer": "Aerophobia", "aliases": ["aerophobia", "aviophobia", "flying", "fear of flying"], "value": 4 },
+      { "rank": 5, "answer": "Cynophobia", "aliases": ["cynophobia", "dogs", "fear of dogs"], "value": 5 },
+      { "rank": 6, "answer": "Astraphobia", "aliases": ["astraphobia", "thunder", "lightning", "thunder and lightning"], "value": 6 },
+      { "rank": 7, "answer": "Trypanophobia", "aliases": ["trypanophobia", "needles", "injections", "fear of needles"], "value": 7 },
+      { "rank": 8, "answer": "Claustrophobia", "aliases": ["claustrophobia", "confined spaces", "small spaces"], "value": 8 },
+      { "rank": 9, "answer": "Mysophobia", "aliases": ["mysophobia", "germophobia", "germs", "dirt"], "value": 9 },
+      { "rank": 10, "answer": "Hemophobia", "aliases": ["hemophobia", "haemophobia", "blood", "fear of blood"], "value": 10 }
+    ],
+    "funFact": "Hemophobia (fear of blood) is unique among phobias because it causes a sudden drop in blood pressure and heart rate, making people faint rather than flee."
+  },
+  {
+    "id": "top10-chemical-elements-human-body-medium-6",
+    "category": "Science",
+    "title": "Top 10 most abundant chemical elements in the human body (by mass)",
+    "difficulty": "medium",
+    "source": "CRC Handbook of Chemistry and Physics",
+    "year": 2025,
+    "metricLabel": "% of body mass",
+    "items": [
+      { "rank": 1, "answer": "Oxygen", "aliases": ["oxygen", "o"], "value": 65.0 },
+      { "rank": 2, "answer": "Carbon", "aliases": ["carbon", "c"], "value": 18.5 },
+      { "rank": 3, "answer": "Hydrogen", "aliases": ["hydrogen", "h"], "value": 9.5 },
+      { "rank": 4, "answer": "Nitrogen", "aliases": ["nitrogen", "n"], "value": 3.2 },
+      { "rank": 5, "answer": "Calcium", "aliases": ["calcium", "ca"], "value": 1.5 },
+      { "rank": 6, "answer": "Phosphorus", "aliases": ["phosphorus", "p"], "value": 1.0 },
+      { "rank": 7, "answer": "Potassium", "aliases": ["potassium", "k"], "value": 0.4 },
+      { "rank": 8, "answer": "Sulfur", "aliases": ["sulfur", "sulphur", "s"], "value": 0.3 },
+      { "rank": 9, "answer": "Sodium", "aliases": ["sodium", "na"], "value": 0.2 },
+      { "rank": 10, "answer": "Chlorine", "aliases": ["chlorine", "cl"], "value": 0.2 }
+    ],
+    "funFact": "Just four elements—Oxygen, Carbon, Hydrogen, and Nitrogen—make up 96.2% of your entire body weight, while Iron doesn't even crack the top 10."
+  },
+  {
+    "id": "top10-countries-most-time-zones-hard-6",
+    "category": "Humanities",
+    "title": "Top 10 countries with the most time zones (including overseas territories)",
+    "difficulty": "hard",
+    "source": "CIA World Factbook / IANA Time Zone Database",
+    "year": 2025,
+    "metricLabel": "time zones",
+    "items": [
+      { "rank": 1, "answer": "France", "aliases": ["france"], "value": 12 },
+      { "rank": 2, "answer": "United States", "aliases": ["united states", "usa", "us"], "value": 11 },
+      { "rank": 3, "answer": "Russia", "aliases": ["russia"], "value": 11 },
+      { "rank": 4, "answer": "United Kingdom", "aliases": ["united kingdom", "uk", "britain"], "value": 9 },
+      { "rank": 5, "answer": "Australia", "aliases": ["australia"], "value": 9 },
+      { "rank": 6, "answer": "Canada", "aliases": ["canada"], "value": 6 },
+      { "rank": 7, "answer": "Denmark", "aliases": ["denmark"], "value": 5 },
+      { "rank": 8, "answer": "New Zealand", "aliases": ["new zealand"], "value": 5 },
+      { "rank": 9, "answer": "Brazil", "aliases": ["brazil"], "value": 4 },
+      { "rank": 10, "answer": "Mexico", "aliases": ["mexico"], "value": 4 }
+    ],
+    "funFact": "France has more time zones than Russia or the USA (12 in total, or 13 during daylight saving) thanks to territories scattered from French Polynesia to Réunion."
+  },
+  {
+    "id": "top10-uk-surnames-common-easy-1",
+    "category": "UK",
+    "title": "Top 10 most common surnames in England & Wales",
+    "difficulty": "easy",
+    "source": "Office for National Statistics (ONS) / Guild of One-Name Studies",
+    "year": 2026,
+    "metricLabel": "national rank",
+    "items": [
+      { "rank": 1, "answer": "Smith", "aliases": ["smith"], "value": 1 },
+      { "rank": 2, "answer": "Jones", "aliases": ["jones"], "value": 2 },
+      { "rank": 3, "answer": "Williams", "aliases": ["williams"], "value": 3 },
+      { "rank": 4, "answer": "Taylor", "aliases": ["taylor"], "value": 4 },
+      { "rank": 5, "answer": "Brown", "aliases": ["brown"], "value": 5 },
+      { "rank": 6, "answer": "Davies", "aliases": ["davies"], "value": 6 },
+      { "rank": 7, "answer": "Evans", "aliases": ["evans"], "value": 7 },
+      { "rank": 8, "answer": "Wilson", "aliases": ["wilson"], "value": 8 },
+      { "rank": 9, "answer": "Thomas", "aliases": ["thomas"], "value": 9 },
+      { "rank": 10, "answer": "Johnson", "aliases": ["johnson"], "value": 10 }
+    ],
+    "funFact": "Smith and Jones together make up over 2% of the entire population of England and Wales."
+  },
+  {
+    "id": "top10-uk-surnames-occupational-medium-1",
+    "category": "UK",
+    "title": "Top 10 occupational British surnames (by overall popularity)",
+    "difficulty": "medium",
+    "source": "University of the West of England / ONS Surname Data",
+    "year": 2026,
+    "metricLabel": "overall UK rank",
+    "items": [
+      { "rank": 1, "answer": "Smith", "aliases": ["smith"], "value": 1 },
+      { "rank": 2, "answer": "Taylor", "aliases": ["taylor"], "value": 4 },
+      { "rank": 3, "answer": "Walker", "aliases": ["walker"], "value": 15 },
+      { "rank": 4, "answer": "Wright", "aliases": ["wright"], "value": 14 },
+      { "rank": 5, "answer": "Clarke", "aliases": ["clarke", "clark"], "value": 23 },
+      { "rank": 6, "answer": "Turner", "aliases": ["turner"], "value": 27 },
+      { "rank": 7, "answer": "Cooper", "aliases": ["cooper"], "value": 29 },
+      { "rank": 8, "answer": "Baker", "aliases": ["baker"], "value": 37 },
+      { "rank": 9, "answer": "Parker", "aliases": ["parker"], "value": 46 },
+      { "rank": 10, "answer": "Cook", "aliases": ["cook"], "value": 53 }
+    ],
+    "funFact": "A 'Walker' wasn't a hiker—it was an occupational name for a cloth fuller who trampled wet woollen cloth to thicken it."
+  },
+  {
+    "id": "top10-uk-surnames-colour-nature-hard-1",
+    "category": "UK",
+    "title": "Top 10 colour & landscape British surnames (by overall rank)",
+    "difficulty": "hard",
+    "source": "ONS / Guild of One-Name Studies",
+    "year": 2026,
+    "metricLabel": "overall UK rank",
+    "items": [
+      { "rank": 1, "answer": "Brown", "aliases": ["brown"], "value": 5 },
+      { "rank": 2, "answer": "White", "aliases": ["white"], "value": 16 },
+      { "rank": 3, "answer": "Green", "aliases": ["green"], "value": 19 },
+      { "rank": 4, "answer": "Hall", "aliases": ["hall"], "value": 20 },
+      { "rank": 5, "answer": "Wood", "aliases": ["wood"], "value": 26 },
+      { "rank": 6, "answer": "Hill", "aliases": ["hill"], "value": 30 },
+      { "rank": 7, "answer": "Ward", "aliases": ["ward"], "value": 31 },
+      { "rank": 8, "answer": "Moore", "aliases": ["moore"], "value": 33 },
+      { "rank": 9, "answer": "Shaw", "aliases": ["shaw"], "value": 59 },
+      { "rank": 10, "answer": "Gray", "aliases": ["gray", "grey"], "value": 78 }
+    ],
+    "funFact": "'Shaw' is an Old English topographical surname for someone living near a small wood or thicket."
+  },
+  {
+    "id": "top10-uk-rainiest-cities-rainfall-medium-2",
+    "category": "UK",
+    "title": "Top 10 rainiest UK cities by average annual rainfall (mm)",
+    "difficulty": "medium",
+    "source": "Met Office Climate Averages (1991–2020)",
+    "year": 2026,
+    "metricLabel": "mm per year",
+    "items": [
+      { "rank": 1, "answer": "Paisley", "aliases": ["paisley", "west glasgow"], "value": 1263 },
+      { "rank": 2, "answer": "Cardiff", "aliases": ["cardiff"], "value": 1203 },
+      { "rank": 3, "answer": "Glasgow", "aliases": ["glasgow"], "value": 1153 },
+      { "rank": 4, "answer": "Camborne", "aliases": ["camborne", "cornwall"], "value": 1076 },
+      { "rank": 5, "answer": "Bradford", "aliases": ["bradford"], "value": 1057 },
+      { "rank": 6, "answer": "Huddersfield", "aliases": ["huddersfield"], "value": 1041 },
+      { "rank": 7, "answer": "Plymouth", "aliases": ["plymouth"], "value": 1038 },
+      { "rank": 8, "answer": "Swansea", "aliases": ["swansea"], "value": 1022 },
+      { "rank": 9, "answer": "Belfast", "aliases": ["belfast"], "value": 939 },
+      { "rank": 10, "answer": "Carlisle", "aliases": ["carlisle"], "value": 919 }
+    ],
+    "funFact": "Manchester doesn't even crack the top 10 for total rainfall—Cardiff gets nearly 40% more rain per year than Manchester."
+  },
+  {
+    "id": "top10-uk-driest-cities-rainfall-hard-2",
+    "category": "UK",
+    "title": "Top 10 driest major UK cities by annual rainfall (lowest mm first)",
+    "difficulty": "hard",
+    "source": "Met Office Climate Averages (1991–2020)",
+    "year": 2026,
+    "metricLabel": "mm per year",
+    "items": [
+      { "rank": 1, "answer": "Cambridge", "aliases": ["cambridge"], "value": 559 },
+      { "rank": 2, "answer": "London", "aliases": ["london"], "value": 563 },
+      { "rank": 3, "answer": "Lincoln", "aliases": ["lincoln"], "value": 615 },
+      { "rank": 4, "answer": "Reading", "aliases": ["reading"], "value": 658 },
+      { "rank": 5, "answer": "Durham", "aliases": ["durham"], "value": 676 },
+      { "rank": 6, "answer": "Oxford", "aliases": ["oxford"], "value": 682 },
+      { "rank": 7, "answer": "Hull", "aliases": ["hull", "kingston upon hull"], "value": 693 },
+      { "rank": 8, "answer": "Coventry", "aliases": ["coventry"], "value": 698 },
+      { "rank": 9, "answer": "Nottingham", "aliases": ["nottingham"], "value": 716 },
+      { "rank": 10, "answer": "Edinburgh", "aliases": ["edinburgh"], "value": 728 }
+    ],
+    "funFact": "Cambridge and London receive less than half the annual rainfall of Cardiff or Glasgow."
+  },
+  {
+    "id": "top10-uk-supermarkets-share-easy-2",
+    "category": "Economy",
+    "title": "Top 10 UK supermarkets by grocery market share",
+    "difficulty": "easy",
+    "source": "Worldpanel by Numerator / GOV.UK",
+    "year": 2026,
+    "metricLabel": "% market share",
+    "items": [
+      { "rank": 1, "answer": "Tesco", "aliases": ["tesco"], "value": 28.2 },
+      { "rank": 2, "answer": "Sainsbury's", "aliases": ["sainsbury's", "sainsburys", "sainsbury"], "value": 15.2 },
+      { "rank": 3, "answer": "Asda", "aliases": ["asda"], "value": 11.5 },
+      { "rank": 4, "answer": "Aldi", "aliases": ["aldi"], "value": 10.8 },
+      { "rank": 5, "answer": "Lidl", "aliases": ["lidl"], "value": 8.6 },
+      { "rank": 6, "answer": "Morrisons", "aliases": ["morrisons", "morrison"], "value": 8.3 },
+      { "rank": 7, "answer": "Co-op", "aliases": ["co-op", "coop", "the co-operative", "co-operative"], "value": 5.1 },
+      { "rank": 8, "answer": "Waitrose", "aliases": ["waitrose"], "value": 4.5 },
+      { "rank": 9, "answer": "Iceland", "aliases": ["iceland"], "value": 2.2 },
+      { "rank": 10, "answer": "Ocado", "aliases": ["ocado"], "value": 2.1 }
+    ],
+    "funFact": "Lidl edged past Morrisons in the 2026 market-share comparison, while Aldi remained comfortably inside the top four ahead of Morrisons."
+  },
+  {
+    "id": "top10-uk-discounters-grocers-medium-3",
+    "category": "Economy",
+    "title": "Top 10 UK grocery retailers ranked from 10th to 1st (reverse order)",
+    "difficulty": "medium",
+    "source": "Worldpanel by Numerator / GOV.UK",
+    "year": 2026,
+    "metricLabel": "% market share",
+    "items": [
+      { "rank": 1, "answer": "Ocado", "aliases": ["ocado"], "value": 2.1 },
+      { "rank": 2, "answer": "Iceland", "aliases": ["iceland"], "value": 2.2 },
+      { "rank": 3, "answer": "Waitrose", "aliases": ["waitrose"], "value": 4.5 },
+      { "rank": 4, "answer": "Co-op", "aliases": ["co-op", "coop", "co-operative"], "value": 5.1 },
+      { "rank": 5, "answer": "Morrisons", "aliases": ["morrisons", "morrison"], "value": 8.3 },
+      { "rank": 6, "answer": "Lidl", "aliases": ["lidl"], "value": 8.6 },
+      { "rank": 7, "answer": "Aldi", "aliases": ["aldi"], "value": 10.8 },
+      { "rank": 8, "answer": "Asda", "aliases": ["asda"], "value": 11.5 },
+      { "rank": 9, "answer": "Sainsbury's", "aliases": ["sainsbury's", "sainsburys"], "value": 15.2 },
+      { "rank": 10, "answer": "Tesco", "aliases": ["tesco"], "value": 28.2 }
+    ],
+    "funFact": "Ocado is the only pure-play online grocer in the UK top 10, holding roughly the same share as frozen specialist Iceland."
+  },
+  {
+    "id": "top10-uk-big-four-plus-share-hard-4",
+    "category": "Economy",
+    "title": "Top 10 UK supermarkets ranked by closest gap to 10% market share",
+    "difficulty": "hard",
+    "source": "Worldpanel by Numerator / GOV.UK",
+    "year": 2026,
+    "metricLabel": "percentage points from 10%",
+    "items": [
+      { "rank": 1, "answer": "Aldi", "aliases": ["aldi"], "value": 0.8 },
+      { "rank": 2, "answer": "Lidl", "aliases": ["lidl"], "value": 1.4 },
+      { "rank": 3, "answer": "Asda", "aliases": ["asda"], "value": 1.5 },
+      { "rank": 4, "answer": "Morrisons", "aliases": ["morrisons"], "value": 1.7 },
+      { "rank": 5, "answer": "Co-op", "aliases": ["co-op", "coop"], "value": 4.9 },
+      { "rank": 6, "answer": "Sainsbury's", "aliases": ["sainsbury's", "sainsburys"], "value": 5.2 },
+      { "rank": 7, "answer": "Waitrose", "aliases": ["waitrose"], "value": 5.5 },
+      { "rank": 8, "answer": "Iceland", "aliases": ["iceland"], "value": 7.8 },
+      { "rank": 9, "answer": "Ocado", "aliases": ["ocado"], "value": 7.9 },
+      { "rank": 10, "answer": "Tesco", "aliases": ["tesco"], "value": 18.2 }
+    ],
+    "funFact": "Aldi (10.8%), Asda (11.5%), Lidl (8.6%), and Morrisons (8.3%) all cluster right around the 10% mark compared with Tesco's 28.2%."
+  },
+  {
+    "id": "top10-uk-tv-most-watched-easy-3",
+    "category": "UK",
+    "title": "Top 10 most watched UK television programmes of all time",
+    "difficulty": "easy",
+    "source": "BARB / BFI Audience Figures",
+    "year": 2026,
+    "metricLabel": "million viewers",
+    "items": [
+      { "rank": 1, "answer": "EastEnders", "aliases": ["eastenders", "east enders"], "value": 30.15 },
+      { "rank": 2, "answer": "EastEnders (New Year's Day 1987)", "aliases": ["eastenders", "eastenders 1987"], "value": 28.0 },
+      { "rank": 3, "answer": "Coronation Street", "aliases": ["coronation street", "corrie"], "value": 26.65 },
+      { "rank": 4, "answer": "Live Aid", "aliases": ["live aid"], "value": 24.5 },
+      { "rank": 5, "answer": "Only Fools and Horses", "aliases": ["only fools and horses", "ofah", "only fools"], "value": 24.35 },
+      { "rank": 6, "answer": "EastEnders (January 1992)", "aliases": ["eastenders", "eastenders 1992"], "value": 24.3 },
+      { "rank": 7, "answer": "Royal Variety Performance", "aliases": ["royal variety performance", "royal variety"], "value": 24.2 },
+      { "rank": 8, "answer": "EastEnders (January 1988)", "aliases": ["eastenders", "eastenders 1988"], "value": 24.15 },
+      { "rank": 9, "answer": "To the Manor Born", "aliases": ["to the manor born"], "value": 23.95 },
+      { "rank": 10, "answer": "Miss World", "aliases": ["miss world", "miss world 1967"], "value": 23.76 }
+    ],
+    "funFact": "Den Watts handing Angie Watts her divorce papers on Christmas Day 1986 drew 30.15 million viewers in the UK."
+  },
+  {
+    "id": "top10-uk-tv-special-events-medium-4",
+    "category": "UK",
+    "title": "Top 10 most watched UK television special events of all time",
+    "difficulty": "medium",
+    "source": "BARB / BFI Audience Figures",
+    "year": 2026,
+    "metricLabel": "million viewers",
+    "items": [
+      { "rank": 1, "answer": "1966 FIFA World Cup Final", "aliases": ["1966 world cup", "world cup final", "1966 fifa world cup final", "england 1966"], "value": 32.3 },
+      { "rank": 2, "answer": "Funeral of Diana, Princess of Wales", "aliases": ["diana funeral", "princess diana funeral", "funeral of princess diana"], "value": 32.1 },
+      { "rank": 3, "answer": "Royal Family (1969 documentary)", "aliases": ["royal family", "royal family 1969"], "value": 30.69 },
+      { "rank": 4, "answer": "UEFA Euro 2020 Final", "aliases": ["euro 2020 final", "uefa euro 2020 final", "euro 2020", "england euro 2020"], "value": 29.85 },
+      { "rank": 5, "answer": "Apollo 13 Splashdown", "aliases": ["apollo 13", "apollo 13 splashdown"], "value": 28.6 },
+      { "rank": 6, "answer": "1970 FA Cup Final Replay", "aliases": ["1970 fa cup final", "1970 fa cup replay", "chelsea leeds 1970"], "value": 28.49 },
+      { "rank": 7, "answer": "Wedding of Prince Charles and Lady Diana Spencer", "aliases": ["charles and diana wedding", "royal wedding 1981", "prince charles wedding"], "value": 28.4 },
+      { "rank": 8, "answer": "Wedding of Princess Anne and Mark Phillips", "aliases": ["princess anne wedding", "royal wedding 1973"], "value": 27.6 },
+      { "rank": 9, "answer": "Boris Johnson Lockdown Announcement", "aliases": ["lockdown announcement", "covid lockdown speech", "boris johnson lockdown"], "value": 27.1 },
+      { "rank": 10, "answer": "State Funeral of Queen Elizabeth II", "aliases": ["queen elizabeth funeral", "queen's funeral", "state funeral of queen elizabeth ii"], "value": 26.2 }
+    ],
+    "funFact": "The 1973 wedding of Princess Anne holds the record for the single-channel UK special event broadcast with 27.6 million viewers on BBC One."
+  },
+  {
+    "id": "top10-uk-tv-sitcoms-entertainment-hard-5",
+    "category": "UK",
+    "title": "Top 10 highest-rated UK entertainment & sitcom broadcasts (by viewer count)",
+    "difficulty": "hard",
+    "source": "BARB / BFI Audience Figures",
+    "year": 2026,
+    "metricLabel": "million viewers",
+    "items": [
+      { "rank": 1, "answer": "Live Aid", "aliases": ["live aid"], "value": 24.5 },
+      { "rank": 2, "answer": "Only Fools and Horses", "aliases": ["only fools and horses", "only fools"], "value": 24.35 },
+      { "rank": 3, "answer": "Royal Variety Performance (1965)", "aliases": ["royal variety performance", "royal variety"], "value": 24.2 },
+      { "rank": 4, "answer": "To the Manor Born", "aliases": ["to the manor born"], "value": 23.95 },
+      { "rank": 5, "answer": "Miss World (1967)", "aliases": ["miss world"], "value": 23.76 },
+      { "rank": 6, "answer": "Royal Variety Performance (1975)", "aliases": ["royal variety performance 1975", "royal variety"], "value": 22.66 },
+      { "rank": 7, "answer": "This Is Your Life", "aliases": ["this is your life"], "value": 22.22 },
+      { "rank": 8, "answer": "Sunday Night at the London Palladium", "aliases": ["london palladium", "sunday night at the london palladium"], "value": 21.89 },
+      { "rank": 9, "answer": "The Benny Hill Show", "aliases": ["benny hill", "the benny hill show"], "value": 21.67 },
+      { "rank": 10, "answer": "Steptoe and Son", "aliases": ["steptoe and son"], "value": 21.54 }
+    ],
+    "funFact": "'Time on Our Hands' (1996) saw Del Boy and Rodney finally become millionaires in front of 24.35 million UK viewers."
+  },
+  {
+    "id": "top10-uk-tv-soaps-moments-hard-6",
+    "category": "UK",
+    "title": "Top 10 biggest soap opera & drama broadcasts in UK TV history",
+    "difficulty": "hard",
+    "source": "BARB / BFI Audience Figures",
+    "year": 2026,
+    "metricLabel": "million viewers",
+    "items": [
+      { "rank": 1, "answer": "EastEnders (Christmas Day 1986)", "aliases": ["eastenders"], "value": 30.15 },
+      { "rank": 2, "answer": "EastEnders (New Year's Day 1987)", "aliases": ["eastenders"], "value": 28.0 },
+      { "rank": 3, "answer": "Coronation Street (Hilda Ogden's Exit 1987)", "aliases": ["coronation street", "corrie"], "value": 26.65 },
+      { "rank": 4, "answer": "EastEnders (Mark Fowler HIV Reveal 1992)", "aliases": ["eastenders"], "value": 24.3 },
+      { "rank": 5, "answer": "EastEnders (Angie Collapse 1988)", "aliases": ["eastenders"], "value": 24.15 },
+      { "rank": 6, "answer": "EastEnders (Boxing Day 1986)", "aliases": ["eastenders"], "value": 23.55 },
+      { "rank": 7, "answer": "EastEnders (Who Shot Phil? 2001)", "aliases": ["eastenders", "who shot phil"], "value": 23.18 },
+      { "rank": 8, "answer": "Panorama (Diana Interview 1995)", "aliases": ["panorama"], "value": 22.78 },
+      { "rank": 9, "answer": "Dallas (Who Shot J.R.? 1980)", "aliases": ["dallas"], "value": 21.6 },
+      { "rank": 10, "answer": "Coronation Street (Ken & Deirdre Divorce 1992)", "aliases": ["coronation street", "corrie"], "value": 21.6 }
+    ],
+    "funFact": "Hilda Ogden's departure from Coronation Street on Christmas Day 1987 pulled in 26.65 million viewers."
+  },
+  {
+    "id": "top10-uk-surnames-rank25-hard-7",
+    "category": "UK",
+    "title": "Top 10 surnames ranked 11th to 20th in England & Wales",
+    "difficulty": "hard",
+    "source": "ONS / Guild of One-Name Studies",
+    "year": 2026,
+    "metricLabel": "national rank",
+    "items": [
+      { "rank": 1, "answer": "Roberts", "aliases": ["roberts"], "value": 11 },
+      { "rank": 2, "answer": "Robinson", "aliases": ["robinson"], "value": 12 },
+      { "rank": 3, "answer": "Thompson", "aliases": ["thompson"], "value": 13 },
+      { "rank": 4, "answer": "Wright", "aliases": ["wright"], "value": 14 },
+      { "rank": 5, "answer": "Walker", "aliases": ["walker"], "value": 15 },
+      { "rank": 6, "answer": "White", "aliases": ["white"], "value": 16 },
+      { "rank": 7, "answer": "Edwards", "aliases": ["edwards"], "value": 17 },
+      { "rank": 8, "answer": "Hughes", "aliases": ["hughes"], "value": 18 },
+      { "rank": 9, "answer": "Green", "aliases": ["green"], "value": 19 },
+      { "rank": 10, "answer": "Hall", "aliases": ["hall"], "value": 20 }
+    ],
+    "funFact": "Patronymic names ending in '-son' or '-s' (like Roberts, Robinson, Thompson, Edwards, and Hughes) dominate the second ten."
+  },
+  {
+    "id": "top10-uk-rainiest-cities-raindays-medium-5",
+    "category": "UK",
+    "title": "Top 10 UK cities by number of rainy days per year (1 mm+)",
+    "difficulty": "medium",
+    "source": "Met Office Climate Averages (1991–2020)",
+    "year": 2026,
+    "metricLabel": "rainy days/year",
+    "items": [
+      { "rank": 1, "answer": "Paisley", "aliases": ["paisley", "west glasgow"], "value": 174 },
+      { "rank": 2, "answer": "Manchester", "aliases": ["manchester"], "value": 156 },
+      { "rank": 3, "answer": "Bradford", "aliases": ["bradford"], "value": 156 },
+      { "rank": 4, "answer": "Belfast", "aliases": ["belfast"], "value": 156 },
+      { "rank": 5, "answer": "Camborne", "aliases": ["camborne"], "value": 155 },
+      { "rank": 6, "answer": "Cardiff", "aliases": ["cardiff"], "value": 153 },
+      { "rank": 7, "answer": "Swansea", "aliases": ["swansea"], "value": 153 },
+      { "rank": 8, "answer": "Carlisle", "aliases": ["carlisle"], "value": 153 },
+      { "rank": 9, "answer": "Plymouth", "aliases": ["plymouth"], "value": 149 },
+      { "rank": 10, "answer": "Inverness", "aliases": ["inverness"], "value": 148 }
+    ],
+    "funFact": "Manchester's rainy reputation comes from frequency (around 156 wet days a year) rather than heavy downpours."
   }
 ]

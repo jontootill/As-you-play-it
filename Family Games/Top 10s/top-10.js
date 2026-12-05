@@ -97,6 +97,16 @@
     return typeof value === "number" ? value.toLocaleString("en-GB") : value;
   }
 
+  // Years, dates and similar labels should read "1815", not "1,815 year"
+  const YEAR_LIKE = /year|hosted|released|took office|became king|born/i;
+
+  function formatSlotValue(value, label) {
+    if (value === undefined || value === null || value === "") return "";
+    const text = String(label || "");
+    if (YEAR_LIKE.test(text)) return String(value);
+    return `${formatNumber(value)} ${text}`.trim();
+  }
+
   function itemByRank(rank) {
     return state.topic.items.find((item) => item.rank === rank);
   }
@@ -200,9 +210,7 @@
     li.classList.add(revealed ? "slot-revealed" : "slot-found");
     li.querySelector(".slot-answer").textContent = item.answer;
     li.querySelector(".slot-value").textContent =
-      item.value !== undefined
-        ? `${formatNumber(item.value)} ${state.topic.metricLabel || ""}`.trim()
-        : "";
+      formatSlotValue(item.value, state.topic.metricLabel);
   }
 
   // Easy mode: shows either a locked answer, a placed card, or "?"
