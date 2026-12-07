@@ -1,0 +1,492 @@
+/* ==========================================================================
+   ABSOLUTE NONSENSE: FOLIO PARCHMENT THEME
+   ========================================================================== */
+:root {
+  --parchment-light: #f6efe0;
+  --parchment-base: #ece0c8;
+  --parchment-dark: #dfd0b2;
+  --ink-primary: #1e1a16;
+  --ink-muted: #52473b;
+  --gold-accent: #9c7c38;
+  --gold-bright: #b89446;
+  --oxblood: #631d26;
+  --oxblood-dark: #471219;
+  --shadow-ink: rgba(30, 26, 22, 0.16);
+  --rule-faint: rgba(156, 124, 56, 0.4);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Crimson Pro", Georgia, "Times New Roman", serif;
+}
+
+body {
+  background-color: var(--parchment-base);
+  background-image:
+    radial-gradient(circle at 50% 25%, var(--parchment-light) 0%, var(--parchment-base) 65%, var(--parchment-dark) 100%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(90, 70, 45, 0.025) 0px,
+      rgba(90, 70, 45, 0.025) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  color: var(--ink-primary);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: clamp(0.75rem, 3vw, 2.25rem);
+}
+
+.app-container {
+  width: 100%;
+  max-width: 600px;
+  min-height: 88vh;
+  background: rgba(248, 242, 230, 0.82);
+  border: 4px double var(--gold-accent);
+  border-radius: 0;
+  box-shadow:
+    0 12px 32px var(--shadow-ink),
+    inset 0 0 36px rgba(156, 124, 56, 0.12);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ==========================================================================
+   SCREEN STATE MANAGEMENT
+   ========================================================================== */
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: clamp(1.1rem, 3.5vw, 2rem) clamp(0.9rem, 3vw, 1.75rem);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  width: 100%;
+}
+
+.screen.hidden {
+  display: none !important;
+  opacity: 0;
+  transform: scale(0.98);
+  pointer-events: none;
+}
+
+/* Deep Oxblood Interstitial Screen Theme */
+.screen.dark-theme {
+  background: linear-gradient(180deg, var(--oxblood) 0%, var(--oxblood-dark) 100%);
+  color: var(--parchment-light);
+}
+
+/* ==========================================================================
+   TYPOGRAPHY & BUTTONS
+   ========================================================================== */
+.bounce-title {
+  font-family: "Cinzel", Palatino, Georgia, serif;
+  font-size: clamp(1.9rem, 5vw, 2.75rem);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 0.45rem;
+  color: var(--ink-primary);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.tagline {
+  text-align: center;
+  color: var(--ink-muted);
+  font-style: italic;
+  font-size: 1.08rem;
+  margin-bottom: 1.35rem;
+}
+
+.badge {
+  background-color: var(--oxblood);
+  color: var(--parchment-light);
+  font-family: "Cinzel", Georgia, serif;
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.75rem;
+  border-radius: 0;
+  border: 1px solid var(--gold-bright);
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+
+.badge-subtle {
+  background-color: var(--parchment-base);
+  color: var(--ink-muted);
+  border: 1px solid var(--gold-accent);
+  font-family: "Cinzel", Georgia, serif;
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0;
+  text-transform: uppercase;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-accent {
+  width: 100%;
+  padding: 0.85rem 1.15rem;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  border-radius: 0;
+  border: 1px solid var(--gold-accent);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  margin-top: 0.65rem;
+  box-shadow: 0 3px 10px rgba(30, 26, 22, 0.1);
+}
+
+.btn-primary {
+  background-color: var(--oxblood);
+  border-color: var(--oxblood);
+  color: var(--parchment-light);
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background-color: var(--oxblood-dark);
+  border-color: var(--oxblood-dark);
+}
+
+.btn-secondary {
+  background-color: var(--parchment-light);
+  border-color: var(--gold-accent);
+  color: var(--ink-primary);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus-visible {
+  background-color: var(--parchment-base);
+}
+
+.btn-accent {
+  background-color: #fffdf8;
+  border-color: var(--gold-bright);
+  color: var(--oxblood);
+}
+
+.btn-accent:hover,
+.btn-accent:focus-visible {
+  background-color: var(--oxblood);
+  border-color: var(--oxblood);
+  color: var(--parchment-light);
+}
+
+.btn-primary:active,
+.btn-secondary:active,
+.btn-accent:active {
+  transform: translateY(1px);
+}
+
+/* ==========================================================================
+   SCREEN 1: LOBBY
+   ========================================================================== */
+.lobby-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.scenario-card {
+  background: var(--parchment-light);
+  border: 2px solid var(--gold-accent);
+  outline: 1px solid rgba(156, 124, 56, 0.35);
+  outline-offset: -5px;
+  border-radius: 0;
+  padding: clamp(1.1rem, 3vw, 1.65rem);
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1.15rem;
+  box-shadow: 0 4px 14px rgba(30, 26, 22, 0.1);
+}
+
+.scenario-card .badge {
+  background-color: var(--oxblood);
+  color: var(--parchment-light);
+  margin-bottom: 0.55rem;
+}
+
+.scenario-card h2 {
+  font-family: "Cinzel", Palatino, Georgia, serif;
+  font-size: clamp(1.35rem, 3.5vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink-primary);
+  margin: 0.45rem 0;
+}
+
+.scenario-card p {
+  font-size: 1.05rem;
+  color: var(--ink-muted);
+  font-style: italic;
+  margin-bottom: 1rem;
+  line-height: 1.45;
+}
+
+.mode-select {
+  width: 100%;
+  margin-bottom: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.mode-label {
+  font-family: "Cinzel", Georgia, serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.custom-select {
+  padding: 0.7rem 0.85rem;
+  font-family: "Crimson Pro", Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  border: 1px solid var(--gold-accent);
+  border-radius: 0;
+  background: #fffdf8;
+  box-shadow: inset 0 1px 3px rgba(30, 26, 22, 0.08);
+  outline: none;
+}
+
+.custom-select:focus {
+  border-color: var(--oxblood);
+}
+
+/* ==========================================================================
+   SCREEN 2: CARD SELECTION
+   ========================================================================== */
+.game-header {
+  text-align: center;
+  margin-bottom: 1.15rem;
+}
+
+.game-header h2,
+.game-header h1 {
+  font-family: "Cinzel", Georgia, serif;
+  color: var(--ink-primary);
+}
+
+.game-header p {
+  font-style: italic;
+  color: var(--ink-muted);
+  margin-top: 0.35rem;
+  font-size: 1.05rem;
+}
+
+.cards-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  width: 100%;
+}
+
+.choice-card {
+  background: var(--parchment-light);
+  border: 2px solid var(--gold-accent);
+  border-radius: 0;
+  padding: 1.15rem 1.25rem;
+  box-shadow: 0 4px 12px rgba(30, 26, 22, 0.1);
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+  position: relative;
+  text-align: left;
+}
+
+.choice-card:hover,
+.choice-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--oxblood);
+  box-shadow: 0 8px 18px rgba(30, 26, 22, 0.16);
+  background-color: #fffdf8;
+}
+
+.choice-card:active {
+  transform: translateY(1px);
+}
+
+.card-tone-tag {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--oxblood);
+  margin-bottom: 0.35rem;
+  display: block;
+}
+
+.card-text {
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: var(--ink-primary);
+}
+
+/* ==========================================================================
+   SCREEN 3: PASS THE PHONE (INTERSTITIAL)
+   ========================================================================== */
+.pass-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 440px;
+}
+
+.icon-bounce {
+  font-size: 3.25rem;
+  margin-bottom: 0.85rem;
+  color: var(--gold-bright);
+  animation: bounce 1.5s infinite alternate ease-in-out;
+}
+
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-10px); }
+}
+
+.pass-content h2 {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: clamp(1.5rem, 4vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--parchment-light);
+  margin-bottom: 0.5rem;
+}
+
+.pass-content p {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--parchment-base);
+  margin-bottom: 1.25rem;
+}
+
+.screen.dark-theme .btn-primary,
+.screen.dark-theme .btn-accent {
+  border-color: var(--gold-bright);
+}
+
+/* ==========================================================================
+   SCREEN 4: THE BIG REVEAL
+   ========================================================================== */
+.reveal-header {
+  text-align: center;
+  margin-bottom: 0.85rem;
+}
+
+.reveal-header h2 {
+  font-family: "Cinzel", Georgia, serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-primary);
+}
+
+.scenario-subtitle {
+  font-size: 0.98rem;
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+.transcript-box {
+  width: 100%;
+  flex: 1;
+  background: #fffdf8;
+  border: 1px solid var(--gold-accent);
+  border-radius: 0;
+  padding: 1rem;
+  overflow-y: auto;
+  max-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  box-shadow: inset 0 0 18px rgba(156, 124, 56, 0.08);
+}
+
+.transcript-line {
+  background: var(--parchment-light);
+  border: 1px solid rgba(156, 124, 56, 0.55);
+  border-left: 3px solid var(--gold-accent);
+  border-radius: 0;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 2px 6px rgba(30, 26, 22, 0.06);
+  animation: popIn 0.25s ease-out;
+}
+
+.transcript-line.act-divider {
+  background: var(--parchment-base);
+  border: none;
+  border-top: 1px solid var(--gold-accent);
+  border-bottom: 1px solid var(--gold-accent);
+  border-left: none;
+  box-shadow: none;
+  text-align: center;
+  font-family: "Cinzel", Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: var(--oxblood);
+  padding: 0.45rem;
+}
+
+.speaker-tag {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+  display: block;
+}
+
+.speaker-p1 { color: var(--oxblood); }
+.speaker-p2 { color: var(--ink-muted); }
+
+@keyframes popIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.action-tray {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0.35rem;
+  }
+
+  .app-container {
+    min-height: calc(100vh - 0.7rem);
+    border-width: 3px;
+  }
+}
