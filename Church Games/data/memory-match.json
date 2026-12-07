@@ -3,17 +3,17 @@
     {
       "id": "prophets",
       "label": "Prophets (Ancient & Modern)",
-      "matchMode": "name-image"
+      "matchMode": "image-image"
     },
     {
       "id": "apostles",
       "label": "The Twelve Apostles",
-      "matchMode": "name-image"
+      "matchMode": "image-image"
     },
     {
       "id": "temples",
       "label": "Temples",
-      "matchMode": "name-image"
+      "matchMode": "image-image"
     },
     {
       "id": "objects",

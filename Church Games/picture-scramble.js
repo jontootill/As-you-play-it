@@ -36,6 +36,7 @@
   // currentOrder[tileIndex] = originalPieceIndex (0 .. N*N - 1)
   let currentOrder = [];
   let selectedTileIndex = null;
+  let justSnappedSlots = new Set();
   let swaps = 0;
   let solved = false;
 
@@ -156,6 +157,10 @@
     });
   });
 
+  function isTileLocked(slotIdx) {
+    return currentOrder[slotIdx] === slotIdx;
+  }
+
   function createScrambledOrder(count) {
     const solvedOrder = Array.from({ length: count }, (_, i) => i);
     let candidate = shuffle(solvedOrder);
@@ -186,28 +191,37 @@
       const pieceCol = pieceIdx % gridSize;
       const posX = gridSize > 1 ? (pieceCol / denom) * 100 : 0;
       const posY = gridSize > 1 ? (pieceRow / denom) * 100 : 0;
+      const locked = isTileLocked(slotIdx);
 
       const tileBtn = document.createElement("button");
       tileBtn.type = "button";
       tileBtn.className = "ps-tile";
-      if (slotIdx === selectedTileIndex) tileBtn.classList.add("is-selected");
-      if (pieceIdx === slotIdx) tileBtn.classList.add("is-correct");
+      if (!locked && slotIdx === selectedTileIndex) tileBtn.classList.add("is-selected");
+      if (locked) {
+        tileBtn.classList.add("is-correct", "is-locked");
+        if (justSnappedSlots.has(slotIdx)) tileBtn.classList.add("is-snapped");
+        tileBtn.setAttribute("aria-disabled", "true");
+      }
 
       tileBtn.style.backgroundImage = `url("${selectedPicture.image}")`;
       tileBtn.style.backgroundSize = `${gridSize * 100}% ${gridSize * 100}%`;
       tileBtn.style.backgroundPosition = `${posX}% ${posY}%`;
-      tileBtn.setAttribute("aria-label", `Tile ${slotIdx + 1}`);
+      tileBtn.setAttribute(
+        "aria-label",
+        locked ? `Tile ${slotIdx + 1}, locked in place` : `Tile ${slotIdx + 1}`
+      );
 
       tileBtn.addEventListener("click", () => handleTileTap(slotIdx));
       stageEl.appendChild(tileBtn);
     });
 
+    justSnappedSlots.clear();
     placedEl.textContent = `${countPlacedTiles()} / ${totalTiles}`;
     swapsEl.textContent = String(swaps);
   }
 
   function handleTileTap(slotIdx) {
-    if (solved) return;
+    if (solved || isTileLocked(slotIdx)) return;
 
     if (selectedTileIndex === null) {
       selectedTileIndex = slotIdx;
@@ -221,9 +235,14 @@
       return;
     }
 
-    const temp = currentOrder[selectedTileIndex];
-    currentOrder[selectedTileIndex] = currentOrder[slotIdx];
+    const firstIdx = selectedTileIndex;
+    const temp = currentOrder[firstIdx];
+    currentOrder[firstIdx] = currentOrder[slotIdx];
     currentOrder[slotIdx] = temp;
+
+    justSnappedSlots.clear();
+    if (currentOrder[firstIdx] === firstIdx) justSnappedSlots.add(firstIdx);
+    if (currentOrder[slotIdx] === slotIdx) justSnappedSlots.add(slotIdx);
 
     selectedTileIndex = null;
     swaps += 1;
@@ -244,6 +263,7 @@
     const totalTiles = gridSize * gridSize;
     currentOrder = createScrambledOrder(totalTiles);
     selectedTileIndex = null;
+    justSnappedSlots.clear();
     swaps = 0;
     solved = false;
 
