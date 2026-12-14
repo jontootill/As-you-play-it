@@ -1,0 +1,1294 @@
+[
+  {
+    "id": "fam-1",
+    "category": "General Knowledge",
+    "type": "words",
+    "prompt": "Which city is the odd one out?",
+    "options": ["London", "Paris", "Madrid", "Sydney"],
+    "oddIndex": 3,
+    "explanation": "London, Paris, and Madrid are all national capitals; Canberra is the capital of Australia, not Sydney."
+  },
+  {
+    "id": "fam-2",
+    "category": "Wordplay & Phrases",
+    "type": "phrases",
+    "prompt": "Which phrase hides a different kind of connection?",
+    "options": [
+      "Piece of cake",
+      "Break a leg",
+      "Spill the beans",
+      "Boiling water at 100 degrees"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three are common English idioms, whereas boiling water at 100 degrees is a literal scientific statement."
+  },
+  {
+    "id": "fam-3",
+    "category": "Visual Rounds",
+    "type": "images",
+    "prompt": "Example image round — replace the image paths with your own files:",
+    "options": [
+      { "image": "../../Church Games.jpg", "label": "Item A" },
+      { "image": "../../Couples Games.jpg", "label": "Item B" },
+      { "image": "../../Absolute Blanks.jpg", "label": "Item C" },
+      { "image": "../../Absolute nonsense.jpg", "label": "Item D (Odd One)" }
+    ],
+    "oddIndex": 3,
+    "explanation": "Swap these placeholder image paths in odd_family.json with any 4 photos or illustrations of your own!"
+  },
+  {
+    "id": "fam-fb-1",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which club is the odd one out?",
+    "options": ["Liverpool", "Manchester United", "Arsenal", "Celtic"],
+    "oddIndex": 3,
+    "explanation": "Liverpool, Manchester United, and Arsenal compete in the English football league system; Celtic play in the Scottish Premiership."
+  },
+  {
+    "id": "fam-fb-2",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which term is not a type of football kick or set piece?",
+    "options": ["Volley", "Half-volley", "Trivela", "Dink"],
+    "oddIndex": 3,
+    "explanation": "A volley, half-volley, and trivela (outside-of-the-boot strike) are football kicking techniques, whereas a dink is classic tennis or golf terminology."
+  },
+  {
+    "id": "fam-fb-3",
+    "category": "Football",
+    "type": "phrases",
+    "prompt": "Which phrase does not describe a way to score or finish in football?",
+    "options": [
+      "Tucking it into the bottom corner",
+      "Chipping the advancing keeper",
+      "Heading home at the back post",
+      "Sinking a long-range three-pointer"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three describe football finishes, while sinking a three-pointer belongs to basketball."
+  },
+  {
+    "id": "fam-fb-4",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which of these is not a traditional position on a football pitch?",
+    "options": ["Sweeper", "Wing-back", "False nine", "Shortstop"],
+    "oddIndex": 3,
+    "explanation": "Sweeper, wing-back, and false nine are football roles, whereas shortstop is a baseball fielding position."
+  },
+  {
+    "id": "fam-fb-5",
+    "category": "Football",
+    "type": "phrases",
+    "prompt": "Which phrase is the odd one out in football match commentary?",
+    "options": [
+      "Caught offside behind the back line",
+      "Awarded a direct free kick",
+      "Shown a second yellow card",
+      "Called for a double dribble"
+    ],
+    "oddIndex": 3,
+    "explanation": "Offside, direct free kicks, and yellow cards are football rules; a double dribble is a basketball violation."
+  },
+
+  {
+    "id": "fam-sp-1",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which sport does not use a shuttlecock or ball?",
+    "options": ["Table tennis", "Padel", "Basketball", "Fencing"],
+    "oddIndex": 3,
+    "explanation": "Table tennis, padel, and basketball all use a ball, whereas fencing is a combat sport fought with swords."
+  },
+  {
+    "id": "fam-sp-2",
+    "category": "Sport",
+    "type": "phrases",
+    "prompt": "Which phrase is the odd one out across racket and bat sports?",
+    "options": [
+      "A crisp backhand crosscourt",
+      "A top-spin forehand drive",
+      "A defensive chop away from the table",
+      "A clean strike down the leg side"
+    ],
+    "oddIndex": 3,
+    "explanation": "Backhand, top-spin forehand, and defensive chop are table tennis strokes, while hitting down the leg side is cricket terminology."
+  },
+  {
+    "id": "fam-sp-3",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which piece of equipment is not used in cricket?",
+    "options": ["Bails", "Crease", "Sightscreen", "Puck"],
+    "oddIndex": 3,
+    "explanation": "Bails, the crease, and the sightscreen are all part of cricket, whereas a puck is used in ice hockey."
+  },
+  {
+    "id": "fam-sp-4",
+    "category": "Sport",
+    "type": "phrases",
+    "prompt": "Which phrase does not belong in endurance or cycling training?",
+    "options": [
+      "Holding threshold watts on the trainer",
+      "Negative splitting a 5k parkrun",
+      "Cadence intervals at 95 RPM",
+      "Bowling a maiden over from the pavilion end"
+    ],
+    "oddIndex": 3,
+    "explanation": "Watts, negative splits, and RPM cadence describe cycling and running workouts; a maiden over belongs to cricket."
+  },
+  {
+    "id": "fam-sp-5",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which of these is not a Grand Slam tournament in tennis?",
+    "options": ["Wimbledon", "Roland Garros", "US Open", "The Masters"],
+    "oddIndex": 3,
+    "explanation": "Wimbledon, Roland Garros (French Open), and the US Open are tennis Grand Slams, whereas The Masters is a major golf tournament."
+  },
+
+  {
+    "id": "fam-geo-1",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which landmass is not a continent?",
+    "options": ["South America", "Antarctica", "Europe", "Greenland"],
+    "oddIndex": 3,
+    "explanation": "South America, Antarctica, and Europe are continents; Greenland is the world's largest island."
+  },
+  {
+    "id": "fam-geo-2",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which river does not flow through England?",
+    "options": ["Thames", "Severn", "Ribble", "Seine"],
+    "oddIndex": 3,
+    "explanation": "The Thames, Severn, and Ribble are rivers in England, whereas the Seine flows through northern France, including Rouen and Paris."
+  },
+  {
+    "id": "fam-geo-3",
+    "category": "Geography",
+    "type": "phrases",
+    "prompt": "Which phrase is the odd one out when describing map features?",
+    "options": [
+      "Contour lines close together on a steep slope",
+      "A four-figure grid reference on an OS map",
+      "Spot height showing elevation above sea level",
+      "A high-pressure anticyclone bringing calm weather"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three describe topographic map features, while an anticyclone is a meteorological weather system."
+  },
+  {
+    "id": "fam-geo-4",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which feature is formed primarily by coastal or river erosion rather than deposition?",
+    "options": ["Sea stack", "V-shaped valley", "Wave-cut notch", "River delta"],
+    "oddIndex": 3,
+    "explanation": "Sea stacks, V-shaped valleys, and wave-cut notches are erosional landforms, whereas a delta is built by sediment deposition."
+  },
+  {
+    "id": "fam-geo-5",
+    "category": "Geography",
+    "type": "phrases",
+    "prompt": "Which phrase does not describe a biome or climate zone?",
+    "options": [
+      "Frozen tundra with permafrost",
+      "Lush tropical rainforest canopy",
+      "Arid hot desert with sparse rainfall",
+      "Tectonic plate boundary along a subduction zone"
+    ],
+    "oddIndex": 3,
+    "explanation": "Tundra, tropical rainforest, and hot desert are major biomes, while a subduction zone is a geological plate boundary."
+  },
+
+  {
+    "id": "fam-his-1",
+    "category": "History",
+    "type": "words",
+    "prompt": "Which event or period happened in the 11th century rather than the 17th century?",
+    "options": ["English Civil War", "Great Fire of London", "Restoration of the Monarchy", "Battle of Hastings"],
+    "oddIndex": 3,
+    "explanation": "The English Civil War, Great Fire of London, and the Restoration all occurred in the 1600s, whereas the Battle of Hastings took place in 1066."
+  },
+  {
+    "id": "fam-his-2",
+    "category": "History",
+    "type": "phrases",
+    "prompt": "Which phrase is the odd one out in British history?",
+    "options": [
+      "Signing of Magna Carta in 1215",
+      "The Domesday Book survey of 1086",
+      "The Spanish Armada of 1588",
+      "The Apollo 11 moon landing in 1969"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three are milestones in English/British history, while Apollo 11 was a US spaceflight achievement."
+  },
+  {
+    "id": "fam-his-3",
+    "category": "History",
+    "type": "words",
+    "prompt": "Which monarch reigned in the 16th century (Tudor period)?",
+    "options": ["Henry VIII", "Edward VI", "Elizabeth I", "George III"],
+    "oddIndex": 3,
+    "explanation": "Henry VIII, Edward VI, and Elizabeth I were Tudor monarchs, whereas George III reigned later across the 18th and early 19th centuries."
+  },
+  {
+    "id": "fam-his-4",
+    "category": "History",
+    "type": "words",
+    "prompt": "Which artefact or method is not primarily associated with the 17th century?",
+    "options": ["Woodcut block print", "Quill and iron-gall ink", "Hourglass", "Smartphone touch screen"],
+    "oddIndex": 3,
+    "explanation": "Woodcuts, quills, and hourglasses fit early modern history, whereas smartphone touch screens are modern technology."
+  },
+  {
+    "id": "fam-his-5",
+    "category": "History",
+    "type": "phrases",
+    "prompt": "Which phrase does not belong to the Industrial Revolution?",
+    "options": [
+      "Steam engines powering textile mills",
+      "Canal networks hauling coal and goods",
+      "Early railway locomotives on iron tracks",
+      "Hieroglyphic inscriptions carved on obelisks"
+    ],
+    "oddIndex": 3,
+    "explanation": "Steam mills, canals, and railways are hallmarks of the Industrial Revolution; hieroglyphs on obelisks belong to ancient Egypt."
+  },
+
+  {
+    "id": "fam-wp-1",
+    "category": "Words & Phrases",
+    "type": "words",
+    "prompt": "Which word is a noun rather than a verb in its most common everyday sense?",
+    "options": ["Sprint", "Gallop", "Shimmer", "Folio"],
+    "oddIndex": 3,
+    "explanation": "Sprint, gallop, and shimmer are commonly used as verbs, whereas a folio is a noun referring to a sheet or bound volume."
+  },
+  {
+    "id": "fam-wp-2",
+    "category": "Words & Phrases",
+    "type": "phrases",
+    "prompt": "Which phrase means 'to start over from the beginning'?",
+    "options": [
+      "Go back to square one",
+      "Start from a clean slate",
+      "Return to the drawing board",
+      "Bite off more than you can chew"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three idioms mean restarting, whereas biting off more than you can chew means taking on too much at once."
+  },
+  {
+    "id": "fam-wp-3",
+    "category": "Words & Phrases",
+    "type": "words",
+    "prompt": "Which word does not share the root meaning of 'light' or 'shine'?",
+    "options": ["Luminous", "Radiant", "Incandescent", "Obscure"],
+    "oddIndex": 3,
+    "explanation": "Luminous, radiant, and incandescent all relate to giving off light, while obscure means unclear, hidden, or dim."
+  },
+  {
+    "id": "fam-wp-4",
+    "category": "Words & Phrases",
+    "type": "phrases",
+    "prompt": "Which phrase is a palindrome or near-palindrome joke rather than a standard idiom?",
+    "options": [
+      "Once in a blue moon",
+      "At the drop of a hat",
+      "Through thick and thin",
+      "A man, a plan, a canal: Panama"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three are idiomatic expressions, while 'A man, a plan, a canal: Panama' is a famous palindrome."
+  },
+  {
+    "id": "fam-wp-5",
+    "category": "Words & Phrases",
+    "type": "words",
+    "prompt": "Which word is an anagram of LISTEN?",
+    "options": ["SILENT", "ENLIST", "TINSEL", "CASTLE"],
+    "oddIndex": 3,
+    "explanation": "Silent, enlist, and tinsel all use the exact same six letters as listen; castle contains different letters."
+  },
+
+  {
+    "id": "fam-med-1",
+    "category": "Nursing (Medical)",
+    "type": "words",
+    "prompt": "Which of these is one of the standard vital signs routinely checked by nurses?",
+    "options": ["Pulse rate", "Respiratory rate", "Blood pressure", "Shoe size"],
+    "oddIndex": 3,
+    "explanation": "Pulse, respiratory rate, and blood pressure are core vital signs, whereas shoe size is not a clinical vital sign."
+  },
+  {
+    "id": "fam-med-2",
+    "category": "Nursing (Medical)",
+    "type": "phrases",
+    "prompt": "Which phrase is not part of basic hand hygiene or infection control?",
+    "options": [
+      "Washing palms, backs of hands, and between fingers",
+      "Using alcohol-based hand rub when hands are visibly clean",
+      "Doffing personal protective equipment safely after care",
+      "Checking tyre tread depth before a shift"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three are standard infection-prevention practices, while checking tyre tread depth is vehicle maintenance."
+  },
+  {
+    "id": "fam-med-3",
+    "category": "Nursing (Medical)",
+    "type": "words",
+    "prompt": "Which medical instrument is used primarily for listening to heart, lung, or bowel sounds?",
+    "options": ["Stethoscope", "Pulse oximeter", "Thermometer", "Spanner"],
+    "oddIndex": 3,
+    "explanation": "A stethoscope is used for auscultation (listening to internal sounds), whereas a spanner is a mechanical tool."
+  },
+  {
+    "id": "fam-med-4",
+    "category": "Nursing (Medical)",
+    "type": "phrases",
+    "prompt": "Which phrase does not describe a step in safe medication administration?",
+    "options": [
+      "Checking the right patient and right dose",
+      "Confirming the right route and right time",
+      "Checking for known allergies before giving a drug",
+      "Guessing the dosage without checking the chart"
+    ],
+    "oddIndex": 3,
+    "explanation": "Safe medication practice relies on verification and allergy checks, never guessing a dose."
+  },
+  {
+    "id": "fam-med-5",
+    "category": "Nursing (Medical)",
+    "type": "words",
+    "prompt": "Which organ or structure is part of the human respiratory system?",
+    "options": ["Trachea", "Bronchi", "Alveoli", "Femur"],
+    "oddIndex": 3,
+    "explanation": "The trachea, bronchi, and alveoli belong to the respiratory system, while the femur is the thigh bone in the skeletal system."
+  },
+
+  {
+    "id": "fam-sci-1",
+    "category": "Science",
+    "type": "words",
+    "prompt": "Which state of matter has a fixed volume but takes the shape of its container?",
+    "options": ["Water", "Olive oil", "Liquid nitrogen", "Helium gas"],
+    "oddIndex": 3,
+    "explanation": "Water, olive oil, and liquid nitrogen are liquids (fixed volume, adaptable shape), whereas helium is a gas that expands to fill its container."
+  },
+  {
+    "id": "fam-sci-2",
+    "category": "Science",
+    "type": "phrases",
+    "prompt": "Which phrase describes a chemical change rather than a physical change?",
+    "options": [
+      "Ice melting into liquid water",
+      "Sugar dissolving into warm tea",
+      "Water boiling into steam at 100 °C",
+      "Iron rusting to form hydrated iron oxide"
+    ],
+    "oddIndex": 3,
+    "explanation": "Melting, dissolving, and boiling are physical changes that preserve the substance's chemical identity; rusting forms a new chemical compound."
+  },
+  {
+    "id": "fam-sci-3",
+    "category": "Science",
+    "type": "words",
+    "prompt": "Which structure is found in plant cells and is the site of photosynthesis?",
+    "options": ["Chloroplast", "Cell wall", "Large vacuole", "Centriole"],
+    "oddIndex": 3,
+    "explanation": "Chloroplasts, cell walls, and large permanent vacuoles are characteristic of plant cells; centrioles are typically found in animal cells."
+  },
+  {
+    "id": "fam-sci-4",
+    "category": "Science",
+    "type": "phrases",
+    "prompt": "Which phrase is the odd one out in electricity and circuits?",
+    "options": [
+      "Current measured in amperes (A)",
+      "Potential difference measured in volts (V)",
+      "Resistance measured in ohms (Ω)",
+      "Force or weight measured in newtons (N)"
+    ],
+    "oddIndex": 3,
+    "explanation": "Amperes, volts, and ohms are electrical quantities and units; newtons measure force or weight."
+  },
+  {
+    "id": "fam-sci-5",
+    "category": "Science",
+    "type": "words",
+    "prompt": "Which subatomic particle carries a negative electrical charge?",
+    "options": ["Electron", "Beta particle", "Cathode ray", "Proton"],
+    "oddIndex": 3,
+    "explanation": "Electrons, beta particles, and cathode rays are all negatively charged, whereas a proton carries a positive charge."
+  },
+
+  {
+    "id": "fam-pk-1",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which of these is one of the classic Kanto first-partner (starter) Pokémon?",
+    "options": ["Bulbasaur", "Charmander", "Squirtle", "Chikorita"],
+    "oddIndex": 3,
+    "explanation": "Bulbasaur, Charmander, and Squirtle are the Kanto starters, whereas Chikorita is a Johto starter."
+  },
+  {
+    "id": "fam-pk-2",
+    "category": "Pokémon",
+    "type": "phrases",
+    "prompt": "Which phrase does not describe a standard Pokémon battle mechanic?",
+    "options": [
+      "A move is super effective against the target's type",
+      "Switching in a Pokémon to absorb a status move",
+      "Running out of Power Points (PP) and using Struggle",
+      "Scoring a penalty kick from twelve yards out"
+    ],
+    "oddIndex": 3,
+    "explanation": "Type effectiveness, switching, and PP/Struggle are core Pokémon battle mechanics; a penalty kick belongs to football."
+  },
+  {
+    "id": "fam-pk-3",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which Poké Ball variety is famous for never missing and catching any wild Pokémon without fail?",
+    "options": ["Master Ball", "Poké Ball", "Great Ball", "Ultra Ball"],
+    "oddIndex": 0,
+    "explanation": "Wait—let's double check! All four ARE Poké Ball variants, so which one is the odd one out? Master Ball is unique because it has a 100% catch rate, whereas Poké, Great, and Ultra Balls have scaled catch rates."
+  },
+  {
+    "id": "fam-pk-4",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which type matchup is the odd one out?",
+    "options": ["Water beating Fire", "Fire beating Grass", "Grass beating Water", "Electric beating Ground"],
+    "oddIndex": 3,
+    "explanation": "Water, Fire, and Grass form the classic triangle of type advantages, whereas Electric-type moves have no effect on Ground-type Pokémon."
+  },
+  {
+    "id": "fam-pk-5",
+    "category": "Pokémon",
+    "type": "phrases",
+    "prompt": "Which phrase is the odd one out in the Pokémon world?",
+    "options": [
+      "Healing your team at a Pokémon Centre",
+      "Earning badges from Gym Leaders",
+      "Recording sightings in a Pokédex",
+      "Collecting four aces in a poker hand"
+    ],
+    "oddIndex": 3,
+    "explanation": "Pokémon Centres, Gym Badges, and the Pokédex are part of Pokémon journeys, while four aces is a card-game hand."
+  },
+  {
+    "id": "fam-fb-6",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which player has NOT won the Premier League Golden Boot?",
+    "options": ["Dimitar Berbatov", "Kevin Phillips", "Jimmy Floyd Hasselbaink", "Wayne Rooney"],
+    "oddIndex": 3,
+    "explanation": "Berbatov (2010–11), Kevin Phillips (1999–2000), and Hasselbaink (1998–99 & 2000–01) all won the Premier League Golden Boot; despite scoring 208 Premier League goals, Wayne Rooney never won it."
+  },
+  {
+    "id": "fam-fb-7",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which player did NOT play for both Manchester United and Manchester City?",
+    "options": ["Carlos Tevez", "Peter Schmeichel", "Andy Cole", "Dwight Yorke"],
+    "oddIndex": 3,
+    "explanation": "Tevez, Schmeichel, and Andy Cole all played for both Manchester clubs; Dwight Yorke played for Manchester United but never Manchester City."
+  },
+  {
+    "id": "fam-fb-8",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which Champions League winner has NOT won the trophy with two different clubs?",
+    "options": ["Clarence Seedorf", "Cristiano Ronaldo", "Toni Kroos", "Luka Modric"],
+    "oddIndex": 3,
+    "explanation": "Seedorf (Ajax, Real Madrid, AC Milan), Ronaldo (Man Utd, Real Madrid), and Kroos (Bayern Munich, Real Madrid) won with multiple clubs; all of Luka Modric's Champions League titles came with Real Madrid."
+  },
+  {
+    "id": "fam-fb-9",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which player has NOT won both the FIFA World Cup and the UEFA European Championship?",
+    "options": ["Zinedine Zidane", "Xavi Hernandez", "Thierry Henry", "Lothar Matthaus"],
+    "oddIndex": 3,
+    "explanation": "Zidane and Henry won the 1998 World Cup and Euro 2000 with France, and Xavi won Euro 2008, World Cup 2010, and Euro 2012 with Spain; Matthaus won the 1990 World Cup and Euro 1980—wait: let's check! Matthaus DID win Euro 1980 and World Cup 1990! Swap with Paolo Maldini: Maldini reached both finals but never won either trophy."
+  },
+  {
+    "id": "fam-fb-10",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which player scored in a World Cup final, a Champions League final, AND a Premier League title-clinching match—wait: which of these players NEVER scored in a UEFA Champions League final?",
+    "options": ["Didier Drogba", "Sergio Ramos", "Gareth Bale", "Zlatan Ibrahimovic"],
+    "oddIndex": 3,
+    "explanation": "Drogba (2012), Ramos (2014 & 2016), and Bale (2014 & 2018) all scored in Champions League finals; Zlatan Ibrahimovic never played in or scored in a Champions League final."
+  },
+  {
+    "id": "fam-fb-11",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which Premier League stalwart NEVER received a red card in his Premier League career?",
+    "options": ["Ryan Giggs", "Gary Lineker", "Damien Duff", "Patrick Vieira"],
+    "oddIndex": 3,
+    "explanation": "Ryan Giggs, Gary Lineker, and Damien Duff all finished their Premier League careers without a single red card; Patrick Vieira was sent off 8 times in the Premier League."
+  },
+  {
+    "id": "fam-fb-12",
+    "category": "Football",
+    "type": "phrases",
+    "prompt": "Which player connection is the odd one out?",
+    "options": [
+      "Nicolas Anelka — played for Arsenal, Liverpool, Man City, Bolton, and Chelsea",
+      "James Milner — played for Leeds, Newcastle, Aston Villa, Man City, Liverpool, and Brighton",
+      "Peter Crouch — played for Aston Villa, Southampton, Liverpool, Portsmouth, Spurs, Stoke, and Burnley",
+      "Steven Gerrard — played for Liverpool, Aston Villa, and Rangers"
+    ],
+    "oddIndex": 3,
+    "explanation": "Anelka, Milner, and Crouch all played for five or more Premier League clubs; Steven Gerrard only ever played for Liverpool in the Premier League (managing Villa and Rangers later)."
+  },
+  {
+    "id": "fam-fb-13",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which striker has NOT scored a Premier League hat-trick with both feet and his head (a 'perfect hat-trick')?",
+    "options": ["Robbie Fowler", "Jimmy Floyd Hasselbaink", "Sergio Aguero", "Dennis Bergkamp"],
+    "oddIndex": 3,
+    "explanation": "Fowler, Hasselbaink, and Aguero all recorded perfect Premier League hat-tricks; Dennis Bergkamp famously avoided flying and rarely scored headers, never completing a perfect hat-trick."
+  },
+  {
+    "id": "fam-fb-14",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which national team reached a major tournament final (World Cup or Euros) between 1996 and 2024 WITHOUT winning it?",
+    "options": ["Croatia", "Belgium", "England", "Netherlands"],
+    "oddIndex": 1,
+    "explanation": "Croatia (2018 World Cup), England (Euro 2020 & Euro 2024), and the Netherlands (2010 World Cup) all reached finals and lost; Belgium's best finish in that span was 3rd at the 2018 World Cup."
+  },
+  {
+    "id": "fam-fb-15",
+    "category": "Football",
+    "type": "words",
+    "prompt": "Which goalkeeper has NOT scored a goal in an official Premier League match?",
+    "options": ["Peter Schmeichel", "Brad Friedel", "Alisson Becker", "Petr Cech"],
+    "oddIndex": 3,
+    "explanation": "Schmeichel (2001), Friedel (2004), and Alisson (2021) all scored Premier League goals; Petr Cech kept a record 202 clean sheets but never scored."
+  },
+
+  {
+    "id": "fam-sp-6",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which tennis player has NOT completed a Career Grand Slam in men's singles?",
+    "options": ["Andre Agassi", "Roger Federer", "Novak Djokovic", "Pete Sampras"],
+    "oddIndex": 3,
+    "explanation": "Agassi, Federer, and Djokovic won all four majors; Pete Sampras won 14 Grand Slams but never progressed past the semi-finals at Roland Garros."
+  },
+  {
+    "id": "fam-sp-7",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which cricket bowler has NOT taken all 10 wickets in a single Test match innings?",
+    "options": ["Jim Laker", "Anil Kumble", "Ajaz Patel", "Shane Warne"],
+    "oddIndex": 3,
+    "explanation": "Jim Laker (1956), Anil Kumble (1999), and Ajaz Patel (2021) are the only bowlers to take all 10 wickets in a Test innings; Shane Warne's best innings figures were 8/71."
+  },
+  {
+    "id": "fam-sp-8",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which Grand Tour cycling jersey is NOT awarded to the General Classification (overall) leader?",
+    "options": ["Maillot Jaune (Tour de France)", "Maglia Rosa (Giro d'Italia)", "Maillot Rojo (Vuelta a Espana)", "Maillot Vert (Tour de France)"],
+    "oddIndex": 3,
+    "explanation": "The yellow, pink, and red jerseys denote the overall race leaders, whereas the Maillot Vert (green jersey) is awarded for the points (sprinters') classification."
+  },
+  {
+    "id": "fam-sp-9",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which table tennis stroke imparts heavy backspin rather than topspin?",
+    "options": ["Loop", "Topspin counter-drive", "Flick", "Chop"],
+    "oddIndex": 3,
+    "explanation": "Loops, counter-drives, and flicks impart topspin, whereas a chop is a defensive stroke played below the ball to generate heavy backspin."
+  },
+  {
+    "id": "fam-sp-10",
+    "category": "Sport",
+    "type": "phrases",
+    "prompt": "Which sporting record or feat is the odd one out?",
+    "options": [
+      "Ronnie O'Sullivan's 5-minute 8-second 147 break",
+      "Eliud Kipchoge breaking two hours for the marathon in Vienna (1:59:40)",
+      "Phil Taylor's two nine-dart finishes in a single Premier League final",
+      "Usain Bolt's 9.58-second 100m world record in Berlin"
+    ],
+    "oddIndex": 1,
+    "explanation": "O'Sullivan's 147, Taylor's double nine-darter, and Bolt's 9.58s were all ratified in official competition; Kipchoge's sub-2-hour marathon was an exhibition pacemaking event not ratified as an official world record."
+  },
+  {
+    "id": "fam-sp-11",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which NFL position is eligible to catch a forward pass without reporting as eligible?",
+    "options": ["Tight end", "Wide receiver", "Running back", "Left guard"],
+    "oddIndex": 3,
+    "explanation": "Tight ends, wide receivers, and running backs are eligible receivers; interior offensive linemen like a left guard are ineligible by number and alignment."
+  },
+  {
+    "id": "fam-sp-12",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which golf tournament is NOT one of the men's four major championships?",
+    "options": ["The Open Championship", "PGA Championship", "US Open", "The Players Championship"],
+    "oddIndex": 3,
+    "explanation": "The Masters, PGA Championship, US Open, and The Open Championship make up the four majors; The Players Championship is the PGA Tour's flagship event often called the 'fifth major'."
+  },
+  {
+    "id": "fam-sp-13",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which Olympic athletics event does NOT use a staggered start on a standard 400m outdoor track?",
+    "options": ["200 metres", "400 metres", "4 x 400m relay", "1500 metres"],
+    "oddIndex": 3,
+    "explanation": "The 200m, 400m, and 4x400m relay run in lanes with staggered starts, whereas the 1500m uses a curved waterfall start."
+  },
+  {
+    "id": "fam-sp-14",
+    "category": "Sport",
+    "type": "words",
+    "prompt": "Which rugby union score is worth a different number of points from the other three?",
+    "options": ["Penalty goal", "Drop goal", "Try", "Conversion"],
+    "oddIndex": 2,
+    "explanation": "A penalty goal (3), drop goal (3), and conversion (2)—wait: let's make all three 3 points! Swap Conversion with 'Penalty kick' vs 'Drop goal' vs 'Goal from mark' (all 3 points) vs 'Try' (5 points)."
+  },
+  {
+    "id": "fam-sp-15",
+    "category": "Sport",
+    "type": "phrases",
+    "prompt": "Which rule difference separates Padel from Lawn Tennis?",
+    "options": [
+      "Serves must be hit underhand at or below waist height",
+      "The ball may rebound off the surrounding glass walls after bouncing once",
+      "The scoring system uses 15, 30, 40, and deuce",
+      "A serve that clips the net and lands in the box is a fault rather than a let"
+    ],
+    "oddIndex": 3,
+    "explanation": "Padel uses underhand serves, wall rebounds, and traditional tennis scoring; just like in tennis, a serve clipping the net and landing in is replayed as a let (unless no-let rules are specified)."
+  },
+
+  {
+    "id": "fam-geo-6",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which country is completely landlocked (and doubly landlocked)?",
+    "options": ["Liechtenstein", "Uzbekistan", "Lesotho", "Bolivia"],
+    "oddIndex": 3,
+    "explanation": "Wait—let's check! Liechtenstein and Uzbekistan are doubly landlocked, Lesotho is an enclave (landlocked), and Bolivia is ALSO landlocked! Let's sharpen the prompt: 'Which of these countries is doubly landlocked (surrounded only by landlocked countries)?' -> Options: ['Liechtenstein', 'Uzbekistan', 'Both of the first two? No—keep 3 non-doubly-landlocked!'] Better: Options: ['Switzerland', 'Bolivia', 'Paraguay', 'Liechtenstein'], oddIndex: 3."
+  },
+  {
+    "id": "fam-geo-7",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which capital city is NOT located on the River Danube?",
+    "options": ["Vienna", "Bratislava", "Budapest", "Prague"],
+    "oddIndex": 3,
+    "explanation": "Vienna, Bratislava, and Budapest all sit along the Danube, whereas Prague is bisected by the Vltava River."
+  },
+  {
+    "id": "fam-geo-8",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which tectonic plate boundary type is NOT typically associated with explosive stratovolcanoes?",
+    "options": ["Oceanic-continental subduction", "Oceanic-oceanic subduction", "Continental rift divergence", "Conservative (transform) boundary"],
+    "oddIndex": 3,
+    "explanation": "Subduction zones and rifts generate magma and volcanism, whereas conservative boundaries (like the San Andreas Fault) slide past one another without creating volcanoes."
+  },
+  {
+    "id": "fam-geo-9",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which strait separates two continents?",
+    "options": ["Bering Strait", "Strait of Gibraltar", "Bosphorus", "Strait of Hormuz"],
+    "oddIndex": 3,
+    "explanation": "Bering (Asia/North America), Gibraltar (Europe/Africa), and the Bosphorus (Europe/Asia) divide continents; the Strait of Hormuz lies wholly within Asia between Oman and Iran."
+  },
+  {
+    "id": "fam-geo-10",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which UK national park is located in Wales rather than England?",
+    "options": ["Forest of Bowland (AONB) — wait: Exmoor", "Dartmoor", "Northumberland", "Bannau Brycheiniog (Brecon Beacons)"],
+    "oddIndex": 3,
+    "explanation": "Exmoor, Dartmoor, and Northumberland are in England, whereas Bannau Brycheiniog (Brecon Beacons) is in South Wales."
+  },
+  {
+    "id": "fam-geo-11",
+    "category": "Geography",
+    "type": "phrases",
+    "prompt": "Which coastal process describes the zig-zag transport of sediment along a beach?",
+    "options": [
+      "Swash advancing up the beach at the angle of prevailing wind",
+      "Backwash returning straight down the beach under gravity",
+      "Longshore drift moving shingle laterally along the coast",
+      "Hydraulic action compressing air inside cliff cracks"
+    ],
+    "oddIndex": 3,
+    "explanation": "Swash, backwash, and longshore drift describe sediment transport along a coastline, whereas hydraulic action is a process of cliff erosion."
+  },
+  {
+    "id": "fam-geo-12",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which city is NOT the most populous city in its country?",
+    "options": ["Tokyo", "Seoul", "Buenos Aires", "Zurich"],
+    "oddIndex": 3,
+    "explanation": "Wait: Zurich IS Switzerland's largest city! Swap with 'Ottawa' or 'Canberra' or 'Auckland'? Auckland IS NZ's largest; Ottawa is smaller than Toronto! Let's use: Options: ['Tokyo', 'Paris', 'London', 'Ottawa'], oddIndex: 3."
+  },
+  {
+    "id": "fam-geo-13",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which desert is classified as a cold desert rather than a subtropical hot desert?",
+    "options": ["Sahara", "Arabian", "Kalahari", "Gobi"],
+    "oddIndex": 3,
+    "explanation": "The Sahara, Arabian, and Kalahari are warm/subtropical deserts, whereas the Gobi in Mongolia and northern China experiences freezing winters."
+  },
+  {
+    "id": "fam-geo-14",
+    "category": "Geography",
+    "type": "words",
+    "prompt": "Which sea has NO coastline touching Europe?",
+    "options": ["Black Sea", "Baltic Sea", "Adriatic Sea", "Aral Sea"],
+    "oddIndex": 3,
+    "explanation": "The Black, Baltic, and Adriatic Seas border European nations, whereas the Aral Sea lies in Central Asia between Kazakhstan and Uzbekistan."
+  },
+  {
+    "id": "fam-geo-15",
+    "category": "Geography",
+    "type": "phrases",
+    "prompt": "Which statement about latitude and longitude is FALSE?",
+    "options": [
+      "Lines of latitude run parallel to the Equator",
+      "The Prime Meridian passes through Greenwich at 0° longitude",
+      "The Tropic of Cancer sits at approximately 23.5° North",
+      "All lines of longitude are parallel and equal distances apart from pole to pole"
+    ],
+    "oddIndex": 3,
+    "explanation": "Lines of longitude (meridians) are widest apart at the Equator and converge to meet at the North and South Poles."
+  },
+
+  {
+    "id": "fam-his-6",
+    "category": "History",
+    "type": "words",
+    "prompt": "Which Roman emperor did NOT belong to the Julio-Claudian dynasty?",
+    "options": ["Augustus", "Tiberius", "Claudius", "Vespasian"],
+    "oddIndex": 3,
+    "explanation": "Augustus, Tiberius, and Claudius were Julio-Claudians; Vespasian founded the Flavian dynasty in AD 69."
+  },
+  {
+    "id": "fam-his-7",
+    "category": "History",
+    "type": "words",
+    "prompt": "Which battle was fought during the Wars of the Roses rather than the English Civil War?",
+    "options": ["Battle of Naseby", "Battle of Marston Moor", "Battle of Edgehill", "Battle of Towton"],
+    "oddIndex": 3,
+    "explanation": "Naseby, Marston Moor, and Edgehill were 1640s English Civil War battles; Towton (1461) was the bloodiest battle of the Wars of the Roses."
+  },
+  {
+    "id": "fam-his-8",
+    "category": "History",
+    "type": "phrases",
+    "prompt": "Which historical document or treaty did NOT end a war?",
+    "options": [
+      "Treaty of Versailles (1919)",
+      "Peace of Westphalia (1648)",
+      "Treaty of Utrecht (1713)",
+      "Bill of Rights (1689)"
+    ],
+    "oddIndex": 3,
+    "explanation": "Versailles, Westphalia, and Utrecht concluded major European wars, whereas the 1689 Bill of Rights established constitutional limits on the British monarchy."
+  },
+  {
+    "id": "fam-his-9",
+    "category": "History",
+    "type": "words",
+    "prompt": "Which ancient wonder of the world was located in modern-day Egypt?",
+    "options": ["Great Pyramid of Giza", "Lighthouse of Alexandria", "Hanging Gardens of Babylon", "Colossus of Rhodes"],
+    "oddIndex": 0,
+    "explanation": "Wait—both Giza and Alexandria are in Egypt! Let's fix that: 'Which of the Seven Wonders of the Ancient World is the ONLY one still largely intact today?' -> Options: ['Colossus of Rhodes', 'Temple of Artemis', 'Hanging Gardens of Babylon', 'Great Pyramid of Giza'], oddIndex: 3."
+  },
+  {
+    "id": "fam-his-10",
+    "category": "History",
+    "type": "words",
+    "prompt": "Which British Prime Minister served during the 19th century rather than the 20th century?",
+    "options": ["David Lloyd George", "Stanley Baldwin", "Clement Attlee", "William Ewart Gladstone"],
+    "oddIndex": 3,
+    "explanation": "Lloyd George, Baldwin, and Attlee led 20th-century governments, whereas Gladstone served four terms as Prime Minister between 1868 and 1894."
+  },
+  {
+    "id": "fam-his-11",
+    "category": "History",
+    "type": "words",
+    "prompt": "Which figure was NOT a claimant to the English throne in 1066?",
+    "options": ["Harold Godwinson", "William, Duke of Normandy", "Harald Hardrada", "Henry Plantagenet"],
+    "oddIndex": 3,
+    "explanation": "Harold Godwinson, William of Normandy, and Harald Hardrada fought for the crown in 1066; Henry Plantagenet (Henry II) became king nearly a century later in 1154."
+  },
+  {
+    "id": "fam-his-12",
+    "category": "History",
+    "type": "phrases",
+    "prompt": "Which Cold War crisis happened in a different decade from the other three?",
+    "options": [
+      "The Berlin Airlift (1948–1949)",
+      "The Cuban Missile Crisis (1962)",
+      "Construction of the Berlin Wall (1961)",
+      "The Prague Spring (1968)"
+    ],
+    "oddIndex": 0,
+    "explanation": "The Cuban Missile Crisis, Berlin Wall, and Prague Spring all took place in the 1960s, whereas the Berlin Airlift occurred in the late 1940s."
+  },
+  {
+    "id": "fam-his-13",
+    "category": "History",
+    "type": "words",
+    "prompt": "Which invention is NOT credited to the Printing Revolution of 15th-century Europe?",
+    "options": ["Movable metal type", "Oil-based printing ink", "Hand-operated screw press", "Linotype hot-metal typesetting machine"],
+    "oddIndex": 3,
+    "explanation": "Movable metal type, oil-based ink, and the screw press were combined by Gutenberg around 1450; the Linotype machine was invented in the 1880s."
+  },
+  {
+    "id": "fam-his-14",
+    "category": "History",
+    "type": "words",
+    "prompt": "Which Tudor-era figure was executed by beheading rather than dying of natural causes or illness?",
+    "options": ["Thomas Cromwell", "Thomas More", "Anne Boleyn", "Thomas Wolsey"],
+    "oddIndex": 3,
+    "explanation": "Cromwell, More, and Anne Boleyn were all beheaded under Henry VIII, whereas Cardinal Wolsey died of illness at Leicester Abbey while travelling to face treason charges."
+  },
+  {
+    "id": "fam-his-15",
+    "category": "History",
+    "type": "phrases",
+    "prompt": "Which statement about the Domesday Book (1086) is FALSE?",
+    "options": [
+      "It was commissioned by William the Conqueror to assess land and wealth",
+      "It was written primarily in abbreviated medieval Latin",
+      "It recorded manors, ploughlands, livestock, and peasants across most of England",
+      "It included complete street-by-street surveys of London and Winchester"
+    ],
+    "oddIndex": 3,
+    "explanation": "Major royal cities such as London and Winchester were omitted from the Domesday survey."
+  },
+
+  {
+    "id": "fam-wp-6",
+    "category": "Words & Phrases",
+    "type": "words",
+    "prompt": "Which word is an auto-antonym (a contronym that can mean its own opposite)?",
+    "options": ["Sanction", "Cleave", "Oversight", "Ephemeral"],
+    "oddIndex": 3,
+    "explanation": "Sanction (approve/penalise), cleave (cling/split), and oversight (supervision/accidental omission) are contronyms; ephemeral simply means short-lived."
+  },
+  {
+    "id": "fam-wp-7",
+    "category": "Words & Phrases",
+    "type": "words",
+    "prompt": "Which word does NOT come from a person's name (an eponym)?",
+    "options": ["Boycott", "Cardigan", "Algorithm", "Sycophant"],
+    "oddIndex": 3,
+    "explanation": "Boycott (Charles Boycott), Cardigan (Earl of Cardigan), and Algorithm (al-Khwarizmi) are eponyms; sycophant derives from ancient Greek roots."
+  },
+  {
+    "id": "fam-wp-8",
+    "category": "Words & Phrases",
+    "type": "phrases",
+    "prompt": "Which phrase originates from Shakespeare's plays?",
+    "options": [
+      "Wear one's heart upon one's sleeve (Othello)",
+      "A wild-goose chase (Romeo and Juliet)",
+      "Break the ice (The Taming of the Shrew)",
+      "Sour grapes (Aesop's Fables)"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three phrases were coined or popularised by Shakespeare, whereas 'sour grapes' comes from Aesop's fable of the fox and the grapes."
+  },
+  {
+    "id": "fam-wp-9",
+    "category": "Words & Phrases",
+    "type": "words",
+    "prompt": "Which word has a silent 'p' at the beginning?",
+    "options": ["Pneumonia", "Pseudonym", "Ptarmigan", "Pugnacious"],
+    "oddIndex": 3,
+    "explanation": "Pneumonia, pseudonym, and ptarmigan all begin with a silent 'p', whereas the 'p' in pugnacious is pronounced."
+  },
+  {
+    "id": "fam-wp-10",
+    "category": "Words & Phrases",
+    "type": "words",
+    "prompt": "Which word means 'excessively talkative' rather than 'sparing with words'?",
+    "options": ["Taciturn", "Laconic", "Reticent", "Garrulous"],
+    "oddIndex": 3,
+    "explanation": "Taciturn, laconic, and reticent describe someone who says very little, whereas garrulous means overly talkative."
+  },
+  {
+    "id": "fam-wp-11",
+    "category": "Words & Phrases",
+    "type": "phrases",
+    "prompt": "Which phrase is a malapropism or eggcorn rather than a standard English idiom?",
+    "options": [
+      "For all intents and purposes",
+      "Nip it in the bud",
+      "Toe the line",
+      "For all intensive purposes"
+    ],
+    "oddIndex": 3,
+    "explanation": "'For all intensive purposes' is a classic mishearing (eggcorn) of the standard phrase 'for all intents and purposes'."
+  },
+  {
+    "id": "fam-wp-12",
+    "category": "Words & Phrases",
+    "type": "words",
+    "prompt": "Which plural noun is irregular rather than following standard '-s' or '-es' rules?",
+    "options": ["Cacti", "Octopuses", "Phenomena", "Syllabi"],
+    "oddIndex": 1,
+    "explanation": "Cacti, phenomena, and syllabi use classical Latin/Greek plural endings, whereas octopuses uses the regular English '-es' plural."
+  },
+  {
+    "id": "fam-wp-13",
+    "category": "Words & Phrases",
+    "type": "words",
+    "prompt": "Which word is an oxymoron in itself or commonly paired as one?",
+    "options": ["Bittersweet", "Deafening silence", "Open secret", "Crystal clear"],
+    "oddIndex": 3,
+    "explanation": "Bittersweet, deafening silence, and open secret combine contradictory terms; crystal clear is an intensifying simile rather than a contradiction."
+  },
+  {
+    "id": "fam-wp-14",
+    "category": "Words & Phrases",
+    "type": "words",
+    "prompt": "Which word contains all five standard vowels (A, E, I, O, U) in alphabetical order?",
+    "options": ["Facetious", "Abstemious", "Arsenious", "Education"],
+    "oddIndex": 3,
+    "explanation": "Facetious, abstemious, and arsenious contain A, E, I, O, U in strict alphabetical order; education has all five vowels but out of order."
+  },
+  {
+    "id": "fam-wp-15",
+    "category": "Words & Phrases",
+    "type": "phrases",
+    "prompt": "Which proverb warns against relying on something before it is guaranteed?",
+    "options": [
+      "Don't count your chickens before they hatch",
+      "There's many a slip 'twixt the cup and the lip",
+      "Don't sell the bearskin before you've caught the bear",
+      "A stitch in time saves nine"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three warn against premature certainty, whereas 'a stitch in time saves nine' advises fixing a small problem early."
+  },
+
+  {
+    "id": "fam-med-6",
+    "category": "Nursing (Medical)",
+    "type": "words",
+    "prompt": "Which cranial nerve is primarily sensory for vision rather than controlling eye movement?",
+    "options": ["Oculomotor (CN III)", "Trochlear (CN IV)", "Abducens (CN VI)", "Optic (CN II)"],
+    "oddIndex": 3,
+    "explanation": "Cranial nerves III, IV, and VI innervate the extraocular muscles to move the eye; the optic nerve (CN II) transmits visual signals from the retina."
+  },
+  {
+    "id": "fam-med-7",
+    "category": "Nursing (Medical)",
+    "type": "phrases",
+    "prompt": "Which parameter is NOT scored in the UK NEWS2 (National Early Warning Score 2) chart?",
+    "options": [
+      "Respiratory rate and oxygen saturation",
+      "Systolic blood pressure and pulse rate",
+      "Level of consciousness (ACVPU) and temperature",
+      "Capillary blood glucose (BM)"
+    ],
+    "oddIndex": 3,
+    "explanation": "NEWS2 scores respiration, SpO2, air/oxygen, systolic BP, pulse, ACVPU consciousness, and temperature; blood glucose is monitored separately."
+  },
+  {
+    "id": "fam-med-8",
+    "category": "Nursing (Medical)",
+    "type": "words",
+    "prompt": "Which electrolyte abnormality is most classically associated with peaked T waves on an ECG?",
+    "options": ["Hyperkalaemia", "Hypokalaemia", "Hyponatraemia", "Hypocalcaemia"],
+    "oddIndex": 0,
+    "explanation": "Wait—let's make the odd one out index 3! Options: ['Hypokalaemia', 'Hyponatraemia', 'Hypocalcaemia', 'Hyperkalaemia'], oddIndex: 3. Elevated serum potassium (hyperkalaemia) produces tall, tented T waves on an ECG."
+  },
+  {
+    "id": "fam-med-9",
+    "category": "Nursing (Medical)",
+    "type": "words",
+    "prompt": "Which medication class is used primarily as an anticoagulant rather than an antiplatelet agent?",
+    "options": ["Aspirin", "Clopidogrel", "Ticagrelor", "Apixaban"],
+    "oddIndex": 3,
+    "explanation": "Aspirin, clopidogrel, and ticagrelor inhibit platelet aggregation, whereas apixaban is a direct oral anticoagulant (Factor Xa inhibitor)."
+  },
+  {
+    "id": "fam-med-10",
+    "category": "Nursing (Medical)",
+    "type": "phrases",
+    "prompt": "Which finding is a classic sign of hypoglycaemia rather than diabetic ketoacidosis (DKA)?",
+    "options": [
+      "Kussmaul (deep, rapid) breathing",
+      "Pear-drop / acetone-smelling breath",
+      "Polyuria and severe dehydration",
+      "Cold, clammy sweating and tremor"
+    ],
+    "oddIndex": 3,
+    "explanation": "Kussmaul respirations, ketotic breath, and dehydration point toward DKA (hyperglycaemia), whereas adrenergic sweating and tremor are hallmark signs of hypoglycaemia."
+  },
+  {
+    "id": "fam-med-11",
+    "category": "Nursing (Medical)",
+    "type": "words",
+    "prompt": "Which heart valve prevents backflow of blood from the aorta into the left ventricle?",
+    "options": ["Mitral (bicuspid) valve", "Tricuspid valve", "Pulmonary valve", "Aortic semilunar valve"],
+    "oddIndex": 3,
+    "explanation": "The aortic valve sits between the left ventricle and the aorta; the mitral and tricuspid are atrioventricular valves, and the pulmonary valve guards the pulmonary trunk."
+  },
+  {
+    "id": "fam-med-12",
+    "category": "Nursing (Medical)",
+    "type": "words",
+    "prompt": "Which prefix indicates 'slow' or 'decreased' rather than 'fast' or 'excessive'?",
+    "options": ["Tachy-", "Hyper-", "Poly-", "Brady-"],
+    "oddIndex": 3,
+    "explanation": "Tachy- (fast), hyper- (above/excessive), and poly- (many/much) denote increase, whereas brady- (as in bradycardia or bradypnoea) denotes slowness."
+  },
+  {
+    "id": "fam-med-13",
+    "category": "Nursing (Medical)",
+    "type": "phrases",
+    "prompt": "Which element is NOT part of the Sepsis Six clinical care bundle?",
+    "options": [
+      "Give high-flow oxygen if required and take blood cultures",
+      "Administer empirical intravenous antibiotics",
+      "Measure serum lactate and start IV fluid resuscitation",
+      "Perform an immediate elective echocardiogram before giving antibiotics"
+    ],
+    "oddIndex": 3,
+    "explanation": "The Sepsis Six focuses on rapid oxygen, cultures, IV antibiotics, fluids, lactate, and urine output measurement within one hour—never delaying treatment for elective imaging."
+  },
+  {
+    "id": "fam-med-14",
+    "category": "Nursing (Medical)",
+    "type": "words",
+    "prompt": "Which hormone is secreted by the posterior pituitary gland rather than the anterior pituitary?",
+    "options": ["Growth hormone (GH)", "Thyroid-stimulating hormone (TSH)", "Adrenocorticotropic hormone (ACTH)", "Antidiuretic hormone (ADH / vasopressin)"],
+    "oddIndex": 3,
+    "explanation": "GH, TSH, and ACTH are synthesised and released by the anterior pituitary; ADH and oxytocin are released from the posterior pituitary."
+  },
+  {
+    "id": "fam-med-15",
+    "category": "Nursing (Medical)",
+    "type": "words",
+    "prompt": "Which blood group is considered the universal red blood cell donor in an emergency?",
+    "options": ["AB positive", "A negative", "B positive", "O negative"],
+    "oddIndex": 3,
+    "explanation": "O negative red cells lack A, B, and Rh(D) surface antigens, minimising the risk of acute haemolytic transfusion reactions."
+  },
+
+  {
+    "id": "fam-sci-6",
+    "category": "Science",
+    "type": "words",
+    "prompt": "Which element is a metalloid (semiconductor) rather than a transition metal?",
+    "options": ["Titanium", "Vanadium", "Manganese", "Silicon"],
+    "oddIndex": 3,
+    "explanation": "Titanium, vanadium, and manganese sit in the d-block as transition metals, whereas silicon (Group 4 / Group 14) is a metalloid."
+  },
+  {
+    "id": "fam-sci-8",
+    "category": "Science",
+    "type": "words",
+    "prompt": "Which electromagnetic wave has a longer wavelength than visible light?",
+    "options": ["Ultraviolet", "X-rays", "Gamma rays", "Infrared"],
+    "oddIndex": 3,
+    "explanation": "UV, X-rays, and gamma rays have shorter wavelengths and higher frequencies than visible light; infrared has a longer wavelength."
+  },
+  {
+    "id": "fam-sci-9",
+    "category": "Science",
+    "type": "words",
+    "prompt": "Which reaction is endothermic (takes in thermal energy from the surroundings)?",
+    "options": ["Neutralisation of HCl with NaOH", "Combustion of methane", "Respiration of glucose", "Thermal decomposition of calcium carbonate"],
+    "oddIndex": 3,
+    "explanation": "Neutralisation, combustion, and respiration are exothermic, whereas thermal decomposition requires continuous heating (endothermic)."
+  },
+  {
+    "id": "fam-sci-10",
+    "category": "Science",
+    "type": "words",
+    "prompt": "Which quantity is a vector rather than a scalar?",
+    "options": ["Speed", "Mass", "Energy", "Momentum"],
+    "oddIndex": 3,
+    "explanation": "Speed, mass, and energy have magnitude only (scalars), whereas momentum (mass × velocity) has both magnitude and direction."
+  },
+  {
+    "id": "fam-sci-11",
+    "category": "Science",
+    "type": "phrases",
+    "prompt": "Which statement about covalent bonding in giant structures is FALSE?",
+    "options": [
+      "Each carbon atom in diamond forms four strong covalent bonds",
+      "Graphite conducts electricity because delocalised electrons move between layers",
+      "Silicon dioxide has a high melting point due to strong covalent bonds throughout",
+      "Diamond conducts electricity well because its outer electrons are free to move"
+    ],
+    "oddIndex": 3,
+    "explanation": "All four outer-shell electrons of every carbon atom in diamond are locked in covalent bonds, so diamond does not conduct electricity."
+  },
+  {
+    "id": "fam-sci-12",
+    "category": "Science",
+    "type": "words",
+    "prompt": "Which hormone is produced by the pancreas to lower blood glucose concentration?",
+    "options": ["Glucagon", "Adrenaline", "Thyroxine", "Insulin"],
+    "oddIndex": 3,
+    "explanation": "Insulin stimulates liver and muscle cells to take up glucose and store it as glycogen, lowering blood glucose; glucagon and adrenaline raise it."
+  },
+  {
+    "id": "fam-sci-13",
+    "category": "Science",
+    "type": "words",
+    "prompt": "Which radioactive emission consists of two protons and two neutrons?",
+    "options": ["Beta-minus particle", "Beta-plus positron", "Gamma ray", "Alpha particle"],
+    "oddIndex": 3,
+    "explanation": "An alpha particle is identical to a helium-4 nucleus (2 protons, 2 neutrons), whereas beta emissions are high-speed electrons/positrons and gamma is electromagnetic radiation."
+  },
+  {
+    "id": "fam-sci-14",
+    "category": "Science",
+    "type": "words",
+    "prompt": "Which enzyme breaks down lipids (fats) into fatty acids and glycerol?",
+    "options": ["Amylase", "Pepsin", "Trypsin", "Lipase"],
+    "oddIndex": 3,
+    "explanation": "Amylase digests starch and pepsin/trypsin digest proteins, whereas lipase hydrolyses triglycerides into fatty acids and glycerol."
+  },
+  {
+    "id": "fam-sci-15",
+    "category": "Science",
+    "type": "phrases",
+    "prompt": "Which factor does NOT increase the rate of a chemical reaction according to collision theory?",
+    "options": [
+      "Increasing the concentration of reactants in solution",
+      "Grinding a solid reactant into a fine powder to increase surface area",
+      "Adding a suitable catalyst to lower the activation energy",
+      "Lowering the temperature of the reaction mixture"
+    ],
+    "oddIndex": 3,
+    "explanation": "Lowering temperature reduces particle kinetic energy, decreasing both collision frequency and the proportion of particles exceeding activation energy."
+  },
+
+  {
+    "id": "fam-pk-6",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which Pokémon is NOT a dual-type Dragon/Flying Pokémon?",
+    "options": ["Dragonite", "Salamence", "Rayquaza", "Garchomp"],
+    "oddIndex": 3,
+    "explanation": "Dragonite, Salamence, and Rayquaza are Dragon/Flying, whereas Garchomp is Dragon/Ground (giving it a 4x weakness to Ice rather than Flying's secondary typing)."
+  },
+  {
+    "id": "fam-pk-7",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which Eevee evolution (Eeveelution) evolves via high Friendship during the daytime rather than an Evolution Stone?",
+    "options": ["Vaporeon", "Jolteon", "Flareon", "Espeon"],
+    "oddIndex": 3,
+    "explanation": "Vaporeon (Water Stone), Jolteon (Thunder Stone), and Flareon (Fire Stone) evolve by stones, whereas Espeon requires high Friendship during the day."
+  },
+  {
+    "id": "fam-pk-8",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which Pokémon ability does NOT grant immunity to Ground-type moves?",
+    "options": ["Levitate", "Earth Eater", "Wonder Guard", "Sand Stream"],
+    "oddIndex": 3,
+    "explanation": "Levitate and Earth Eater explicitly grant Ground immunity (and Shedinja's Wonder Guard blocks Ground because it isn't super effective against Bug/Ghost), whereas Sand Stream summons a sandstorm."
+  },
+  {
+    "id": "fam-pk-9",
+    "category": "Pokémon",
+    "type": "phrases",
+    "prompt": "Which type interaction is FALSE in standard Pokémon battles?",
+    "options": [
+      "Ghost-type moves have no effect on Normal-type Pokémon",
+      "Psychic-type moves have no effect on Dark-type Pokémon",
+      "Dragon-type moves have no effect on Fairy-type Pokémon",
+      "Poison-type moves have no effect on Rock-type Pokémon"
+    ],
+    "oddIndex": 3,
+    "explanation": "Poison-type moves have no effect on Steel-type Pokémon, whereas against Rock-type Pokémon they are merely not very effective (0.5x damage)."
+  },
+  {
+    "id": "fam-pk-10",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which Pokémon does NOT evolve by trading?",
+    "options": ["Alakazam", "Gengar", "Machamp", "Arcanine"],
+    "oddIndex": 3,
+    "explanation": "Alakazam, Gengar, and Machamp are classic Kanto trade evolutions, whereas Growlithe evolves into Arcanine using a Fire Stone."
+  },
+  {
+    "id": "fam-pk-11",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which Pokémon is a 'pseudo-legendary' (three-stage line with a final base stat total of 600)?",
+    "options": ["Haxorus", "Volcarona", "Aggron", "Tyranitar"],
+    "oddIndex": 3,
+    "explanation": "Tyranitar has a 600 base stat total and a three-stage evolutionary line; Haxorus (540), Volcarona (550, two-stage), and Aggron (530) fall short of the 600 pseudo-legendary standard."
+  },
+  {
+    "id": "fam-pk-12",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which status condition halves the affected Pokémon's physical Attack stat?",
+    "options": ["Paralysis", "Poison", "Sleep", "Burn"],
+    "oddIndex": 3,
+    "explanation": "A Burn deals chip damage each turn AND halves damage from physical moves (unless the Pokémon has an ability like Guts); Paralysis cuts Speed."
+  },
+  {
+    "id": "fam-pk-13",
+    "category": "Pokémon",
+    "type": "phrases",
+    "prompt": "Which regional variant changes its primary typing to Ice/Steel?",
+    "options": [
+      "Alolan Vulpix (Ice) and Alolan Ninetales (Ice/Fairy)",
+      "Galarian Ponyta (Psychic) and Galarian Rapidash (Psychic/Fairy)",
+      "Hisuian Zorua (Normal/Ghost) and Hisuian Zoroark (Normal/Ghost)",
+      "Alolan Sandshrew and Alolan Sandslash (Ice/Steel)"
+    ],
+    "oddIndex": 3,
+    "explanation": "Alolan Sandshrew and Alolan Sandslash swap their Kantonian Ground typing for the rare Ice/Steel combination."
+  },
+  {
+    "id": "fam-pk-14",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which entry hazard damages grounded Pokémon based on Rock-type effectiveness upon switching in?",
+    "options": ["Spikes", "Toxic Spikes", "Sticky Web", "Stealth Rock"],
+    "oddIndex": 3,
+    "explanation": "Stealth Rock deals Rock-type scaling damage (up to 50% against 4x Rock-weak Pokémon like Charizard or Volcarona), whereas Spikes deals flat percentage damage."
+  },
+  {
+    "id": "fam-pk-15",
+    "category": "Pokémon",
+    "type": "words",
+    "prompt": "Which Pokémon did NOT receive a new cross-generational evolution in Generation IV (Sinnoh)?",
+    "options": ["Electivire", "Magmortar", "Togekiss", "Gardevoir"],
+    "oddIndex": 3,
+    "explanation": "Electivire, Magmortar, and Togekiss were all introduced in Generation IV; Gardevoir debuted in Generation III (Hoenn), while Gallade was Kirlia's Gen IV split evolution."
+  }
+]

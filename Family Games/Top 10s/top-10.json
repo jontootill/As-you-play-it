@@ -4531,5 +4531,1421 @@
       { "rank": 10, "answer": "Inverness", "aliases": ["inverness"], "value": 148 }
     ],
     "funFact": "Manchester's rainy reputation comes from frequency (around 156 wet days a year) rather than heavy downpours."
+  },
+  {
+    "id": "top10-premier-league-top-scorers-easy-1",
+    "category": "Football",
+    "title": "Top 10 all-time Premier League goalscorers (as of December 2026)",
+    "difficulty": "easy",
+    "source": "Premier League / NBC Sports",
+    "year": 2026,
+    "metricLabel": "goals",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Alan Shearer",
+        "aliases": [
+          "alan shearer",
+          "shearer"
+        ],
+        "value": 260
+      },
+      {
+        "rank": 2,
+        "answer": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "value": 213
+      },
+      {
+        "rank": 3,
+        "answer": "Wayne Rooney",
+        "aliases": [
+          "wayne rooney",
+          "rooney"
+        ],
+        "value": 208
+      },
+      {
+        "rank": 4,
+        "answer": "Mohamed Salah",
+        "aliases": [
+          "mohamed salah",
+          "salah",
+          "mo salah",
+          "mohammed salah"
+        ],
+        "value": 193
+      },
+      {
+        "rank": 5,
+        "answer": "Andy Cole",
+        "aliases": [
+          "andy cole",
+          "cole",
+          "andrew cole"
+        ],
+        "value": 187
+      },
+      {
+        "rank": 6,
+        "answer": "Sergio Agüero",
+        "aliases": [
+          "sergio agüero",
+          "sergio aguero",
+          "agüero",
+          "aguero",
+          "kun aguero"
+        ],
+        "value": 184
+      },
+      {
+        "rank": 7,
+        "answer": "Frank Lampard",
+        "aliases": [
+          "frank lampard",
+          "lampard"
+        ],
+        "value": 177
+      },
+      {
+        "rank": 8,
+        "answer": "Thierry Henry",
+        "aliases": [
+          "thierry henry",
+          "henry"
+        ],
+        "value": 175
+      },
+      {
+        "rank": 9,
+        "answer": "Robbie Fowler",
+        "aliases": [
+          "robbie fowler",
+          "fowler"
+        ],
+        "value": 163
+      },
+      {
+        "rank": 10,
+        "answer": "Jermain Defoe",
+        "aliases": [
+          "jermain defoe",
+          "defoe"
+        ],
+        "value": 162
+      }
+    ],
+    "funFact": "Alan Shearer's record of 260 has stood since 2006. Salah left Liverpool in 2026 on 193 goals, more than any other overseas player, and Erling Haaland is the closest active player on 125."
+  },
+  {
+    "id": "top10-england-top-scorers-easy-2",
+    "category": "Football",
+    "title": "Top 10 all-time England men's goalscorers (as of November 2026)",
+    "difficulty": "easy",
+    "source": "The FA / England Football",
+    "year": 2026,
+    "metricLabel": "goals",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "value": 93
+      },
+      {
+        "rank": 2,
+        "answer": "Wayne Rooney",
+        "aliases": [
+          "wayne rooney",
+          "rooney"
+        ],
+        "value": 53
+      },
+      {
+        "rank": 3,
+        "answer": "Bobby Charlton",
+        "aliases": [
+          "bobby charlton",
+          "charlton",
+          "sir bobby charlton"
+        ],
+        "value": 49
+      },
+      {
+        "rank": 4,
+        "answer": "Gary Lineker",
+        "aliases": [
+          "gary lineker",
+          "lineker"
+        ],
+        "value": 48
+      },
+      {
+        "rank": 5,
+        "answer": "Jimmy Greaves",
+        "aliases": [
+          "jimmy greaves",
+          "greaves"
+        ],
+        "value": 44
+      },
+      {
+        "rank": 6,
+        "answer": "Michael Owen",
+        "aliases": [
+          "michael owen",
+          "owen"
+        ],
+        "value": 40
+      },
+      {
+        "rank": 7,
+        "answer": "Tom Finney",
+        "aliases": [
+          "tom finney",
+          "finney",
+          "sir tom finney"
+        ],
+        "value": 30
+      },
+      {
+        "rank": 8,
+        "answer": "Nat Lofthouse",
+        "aliases": [
+          "nat lofthouse",
+          "lofthouse"
+        ],
+        "value": 30
+      },
+      {
+        "rank": 9,
+        "answer": "Alan Shearer",
+        "aliases": [
+          "alan shearer",
+          "shearer"
+        ],
+        "value": 30
+      },
+      {
+        "rank": 10,
+        "answer": "Vivian Woodward",
+        "aliases": [
+          "vivian woodward",
+          "woodward"
+        ],
+        "value": 29
+      }
+    ],
+    "funFact": "Harry Kane scored his 93rd England goal from the penalty spot in the 3-2 win in Spain on 15 November 2026. Tom Finney, Nat Lofthouse and Alan Shearer are tied on 30 goals each."
+  },
+  {
+    "id": "top10-ballon-dor-2026-easy-3",
+    "category": "Football",
+    "title": "Top 10 in the 2026 men's Ballon d'Or voting",
+    "difficulty": "easy",
+    "source": "France Football",
+    "year": 2026,
+    "metricLabel": "points",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "value": 1055
+      },
+      {
+        "rank": 2,
+        "answer": "Kylian Mbappé",
+        "aliases": [
+          "kylian mbappé",
+          "kylian mbappe",
+          "mbappé",
+          "mbappe"
+        ],
+        "value": 1027
+      },
+      {
+        "rank": 3,
+        "answer": "Lamine Yamal",
+        "aliases": [
+          "lamine yamal",
+          "yamal"
+        ],
+        "value": 881
+      },
+      {
+        "rank": 4,
+        "answer": "Rodri",
+        "aliases": [
+          "rodri"
+        ],
+        "value": 726
+      },
+      {
+        "rank": 5,
+        "answer": "Lionel Messi",
+        "aliases": [
+          "lionel messi",
+          "messi"
+        ],
+        "value": 612
+      },
+      {
+        "rank": 6,
+        "answer": "Khvicha Kvaratskhelia",
+        "aliases": [
+          "khvicha kvaratskhelia",
+          "kvaratskhelia",
+          "kvara"
+        ],
+        "value": 541
+      },
+      {
+        "rank": 7,
+        "answer": "Ousmane Dembélé",
+        "aliases": [
+          "ousmane dembélé",
+          "ousmane dembele",
+          "dembélé",
+          "dembele"
+        ],
+        "value": 418
+      },
+      {
+        "rank": 8,
+        "answer": "Erling Haaland",
+        "aliases": [
+          "erling haaland",
+          "haaland"
+        ],
+        "value": 378
+      },
+      {
+        "rank": 9,
+        "answer": "Michael Olise",
+        "aliases": [
+          "michael olise",
+          "olise"
+        ],
+        "value": 296
+      },
+      {
+        "rank": 10,
+        "answer": "Fabián Ruiz",
+        "aliases": [
+          "fabián ruiz",
+          "fabian ruiz",
+          "ruiz"
+        ],
+        "value": 201
+      }
+    ],
+    "funFact": "Harry Kane won by just 28 points, the first Englishman to win the Ballon d'Or since Michael Owen in 2001. Kane received 40 first-place votes and Mbappé 23."
+  },
+  {
+    "id": "top10-world-cup-2026-top-scorers-easy-4",
+    "category": "Football",
+    "title": "Top 10 goalscorers at the 2026 World Cup",
+    "difficulty": "easy",
+    "source": "FIFA / Sky Sports",
+    "year": 2026,
+    "metricLabel": "goals",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Kylian Mbappé",
+        "aliases": [
+          "kylian mbappé",
+          "kylian mbappe",
+          "mbappé",
+          "mbappe"
+        ],
+        "value": 10
+      },
+      {
+        "rank": 2,
+        "answer": "Lionel Messi",
+        "aliases": [
+          "lionel messi",
+          "messi"
+        ],
+        "value": 8
+      },
+      {
+        "rank": 3,
+        "answer": "Jude Bellingham",
+        "aliases": [
+          "jude bellingham",
+          "bellingham"
+        ],
+        "value": 7
+      },
+      {
+        "rank": 4,
+        "answer": "Erling Haaland",
+        "aliases": [
+          "erling haaland",
+          "haaland"
+        ],
+        "value": 7
+      },
+      {
+        "rank": 5,
+        "answer": "Ousmane Dembélé",
+        "aliases": [
+          "ousmane dembélé",
+          "ousmane dembele",
+          "dembélé",
+          "dembele"
+        ],
+        "value": 6
+      },
+      {
+        "rank": 6,
+        "answer": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "value": 6
+      },
+      {
+        "rank": 7,
+        "answer": "Mikel Oyarzabal",
+        "aliases": [
+          "mikel oyarzabal",
+          "oyarzabal"
+        ],
+        "value": 5
+      },
+      {
+        "rank": 8,
+        "answer": "Ismaïla Sarr",
+        "aliases": [
+          "ismaïla sarr",
+          "ismaila sarr",
+          "sarr"
+        ],
+        "value": 4
+      },
+      {
+        "rank": 9,
+        "answer": "Julián Quiñones",
+        "aliases": [
+          "julián quiñones",
+          "julian quinones",
+          "quiñones",
+          "quinones"
+        ],
+        "value": 4
+      },
+      {
+        "rank": 10,
+        "answer": "Vinícius Júnior",
+        "aliases": [
+          "vinícius júnior",
+          "vinicius junior",
+          "júnior",
+          "junior",
+          "vinicius jr",
+          "vini jr",
+          "vinicius"
+        ],
+        "value": 4
+      }
+    ],
+    "funFact": "Kylian Mbappé became the first player to win the World Cup Golden Boot twice. Bellingham's seven goals are the most by an England player at a single World Cup, and Kane overtook Gary Lineker as England's all-time World Cup top scorer."
+  },
+  {
+    "id": "top10-champions-league-all-time-scorers-easy-5",
+    "category": "Football",
+    "title": "Top 10 all-time Champions League goalscorers (excluding qualifying; as of December 2026)",
+    "difficulty": "easy",
+    "source": "UEFA / Opta",
+    "year": 2026,
+    "metricLabel": "goals",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Cristiano Ronaldo",
+        "aliases": [
+          "cristiano ronaldo",
+          "ronaldo",
+          "cr7"
+        ],
+        "value": 140
+      },
+      {
+        "rank": 2,
+        "answer": "Lionel Messi",
+        "aliases": [
+          "lionel messi",
+          "messi"
+        ],
+        "value": 129
+      },
+      {
+        "rank": 3,
+        "answer": "Robert Lewandowski",
+        "aliases": [
+          "robert lewandowski",
+          "lewandowski"
+        ],
+        "value": 109
+      },
+      {
+        "rank": 4,
+        "answer": "Karim Benzema",
+        "aliases": [
+          "karim benzema",
+          "benzema"
+        ],
+        "value": 90
+      },
+      {
+        "rank": 5,
+        "answer": "Kylian Mbappé",
+        "aliases": [
+          "kylian mbappé",
+          "kylian mbappe",
+          "mbappé",
+          "mbappe"
+        ],
+        "value": 78
+      },
+      {
+        "rank": 6,
+        "answer": "Raúl",
+        "aliases": [
+          "raúl",
+          "raul",
+          "raul gonzalez",
+          "raúl gonzález"
+        ],
+        "value": 71
+      },
+      {
+        "rank": 7,
+        "answer": "Erling Haaland",
+        "aliases": [
+          "erling haaland",
+          "haaland"
+        ],
+        "value": 63
+      },
+      {
+        "rank": 8,
+        "answer": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "value": 58
+      },
+      {
+        "rank": 9,
+        "answer": "Thomas Müller",
+        "aliases": [
+          "thomas müller",
+          "thomas muller",
+          "müller",
+          "muller"
+        ],
+        "value": 57
+      },
+      {
+        "rank": 10,
+        "answer": "Ruud van Nistelrooy",
+        "aliases": [
+          "ruud van nistelrooy",
+          "nistelrooy",
+          "van nistelrooy"
+        ],
+        "value": 56
+      }
+    ],
+    "funFact": "Ronaldo and Messi were the first two players to pass 100 Champions League goals, and Lewandowski has since joined them. Mbappé, Haaland, Kane and Lewandowski are still playing, so their totals will keep rising."
+  },
+  {
+    "id": "top10-premier-league-appearances-medium-1",
+    "category": "Football",
+    "title": "Top 10 most Premier League appearances of all time",
+    "difficulty": "medium",
+    "source": "Premier League",
+    "year": 2026,
+    "metricLabel": "appearances",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "James Milner",
+        "aliases": [
+          "james milner",
+          "milner"
+        ],
+        "value": 658
+      },
+      {
+        "rank": 2,
+        "answer": "Gareth Barry",
+        "aliases": [
+          "gareth barry",
+          "barry"
+        ],
+        "value": 653
+      },
+      {
+        "rank": 3,
+        "answer": "Ryan Giggs",
+        "aliases": [
+          "ryan giggs",
+          "giggs"
+        ],
+        "value": 632
+      },
+      {
+        "rank": 4,
+        "answer": "Frank Lampard",
+        "aliases": [
+          "frank lampard",
+          "lampard"
+        ],
+        "value": 609
+      },
+      {
+        "rank": 5,
+        "answer": "David James",
+        "aliases": [
+          "david james",
+          "james"
+        ],
+        "value": 572
+      },
+      {
+        "rank": 6,
+        "answer": "Gary Speed",
+        "aliases": [
+          "gary speed",
+          "speed"
+        ],
+        "value": 535
+      },
+      {
+        "rank": 7,
+        "answer": "Emile Heskey",
+        "aliases": [
+          "emile heskey",
+          "heskey"
+        ],
+        "value": 516
+      },
+      {
+        "rank": 8,
+        "answer": "Mark Schwarzer",
+        "aliases": [
+          "mark schwarzer",
+          "schwarzer"
+        ],
+        "value": 514
+      },
+      {
+        "rank": 9,
+        "answer": "Jamie Carragher",
+        "aliases": [
+          "jamie carragher",
+          "carragher"
+        ],
+        "value": 508
+      },
+      {
+        "rank": 10,
+        "answer": "Phil Neville",
+        "aliases": [
+          "phil neville",
+          "neville",
+          "philip neville"
+        ],
+        "value": 505
+      }
+    ],
+    "funFact": "James Milner passed Gareth Barry's record in February 2026 and retired that summer after 24 Premier League seasons. Steven Gerrard and Rio Ferdinand are just outside the top 10 on 504 each."
+  },
+  {
+    "id": "top10-premier-league-assists-medium-2",
+    "category": "Football",
+    "title": "Top 10 most Premier League assists of all time",
+    "difficulty": "medium",
+    "source": "Premier League / NBC Sports",
+    "year": 2026,
+    "metricLabel": "assists",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Ryan Giggs",
+        "aliases": [
+          "ryan giggs",
+          "giggs"
+        ],
+        "value": 162
+      },
+      {
+        "rank": 2,
+        "answer": "Kevin De Bruyne",
+        "aliases": [
+          "kevin de bruyne",
+          "bruyne",
+          "kdb",
+          "de bruyne",
+          "debruyne"
+        ],
+        "value": 119
+      },
+      {
+        "rank": 3,
+        "answer": "Cesc Fàbregas",
+        "aliases": [
+          "cesc fàbregas",
+          "cesc fabregas",
+          "fàbregas",
+          "fabregas"
+        ],
+        "value": 111
+      },
+      {
+        "rank": 4,
+        "answer": "Wayne Rooney",
+        "aliases": [
+          "wayne rooney",
+          "rooney"
+        ],
+        "value": 103
+      },
+      {
+        "rank": 5,
+        "answer": "Frank Lampard",
+        "aliases": [
+          "frank lampard",
+          "lampard"
+        ],
+        "value": 102
+      },
+      {
+        "rank": 6,
+        "answer": "Dennis Bergkamp",
+        "aliases": [
+          "dennis bergkamp",
+          "bergkamp"
+        ],
+        "value": 94
+      },
+      {
+        "rank": 7,
+        "answer": "Mohamed Salah",
+        "aliases": [
+          "mohamed salah",
+          "salah",
+          "mo salah"
+        ],
+        "value": 94
+      },
+      {
+        "rank": 8,
+        "answer": "David Silva",
+        "aliases": [
+          "david silva",
+          "silva"
+        ],
+        "value": 93
+      },
+      {
+        "rank": 9,
+        "answer": "Steven Gerrard",
+        "aliases": [
+          "steven gerrard",
+          "gerrard",
+          "steve gerrard"
+        ],
+        "value": 92
+      },
+      {
+        "rank": 10,
+        "answer": "James Milner",
+        "aliases": [
+          "james milner",
+          "milner"
+        ],
+        "value": 90
+      }
+    ],
+    "funFact": "Ryan Giggs is 43 assists clear of Kevin De Bruyne. Bruno Fernandes broke the single-season record in 2025-26 with 21 assists."
+  },
+  {
+    "id": "top10-premier-league-goals-in-a-season-medium-3",
+    "category": "Football",
+    "title": "Top 10 most goals in a Premier League season (best season for each player)",
+    "difficulty": "medium",
+    "source": "Premier League / Opta",
+    "year": 2026,
+    "metricLabel": "goals",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Erling Haaland",
+        "aliases": [
+          "erling haaland",
+          "haaland"
+        ],
+        "value": 36
+      },
+      {
+        "rank": 2,
+        "answer": "Andy Cole",
+        "aliases": [
+          "andy cole",
+          "cole",
+          "andrew cole"
+        ],
+        "value": 34
+      },
+      {
+        "rank": 3,
+        "answer": "Alan Shearer",
+        "aliases": [
+          "alan shearer",
+          "shearer"
+        ],
+        "value": 34
+      },
+      {
+        "rank": 4,
+        "answer": "Mohamed Salah",
+        "aliases": [
+          "mohamed salah",
+          "salah",
+          "mo salah"
+        ],
+        "value": 32
+      },
+      {
+        "rank": 5,
+        "answer": "Luis Suárez",
+        "aliases": [
+          "luis suárez",
+          "luis suarez",
+          "suárez",
+          "suarez"
+        ],
+        "value": 31
+      },
+      {
+        "rank": 6,
+        "answer": "Cristiano Ronaldo",
+        "aliases": [
+          "cristiano ronaldo",
+          "ronaldo"
+        ],
+        "value": 31
+      },
+      {
+        "rank": 7,
+        "answer": "Thierry Henry",
+        "aliases": [
+          "thierry henry",
+          "henry"
+        ],
+        "value": 30
+      },
+      {
+        "rank": 8,
+        "answer": "Kevin Phillips",
+        "aliases": [
+          "kevin phillips",
+          "phillips"
+        ],
+        "value": 30
+      },
+      {
+        "rank": 9,
+        "answer": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "value": 30
+      },
+      {
+        "rank": 10,
+        "answer": "Robin van Persie",
+        "aliases": [
+          "robin van persie",
+          "persie",
+          "van persie",
+          "rvp"
+        ],
+        "value": 30
+      }
+    ],
+    "funFact": "Haaland scored 36 in 2022-23, in 35 games. Cole (1993-94) and Shearer (1994-95) scored 34 each when the league still had 42 games. Henry, Phillips, Kane and van Persie all peaked on 30."
+  },
+  {
+    "id": "top10-ballon-dor-winners-1996-2006-medium-4",
+    "category": "Football",
+    "title": "The ten different Ballon d'Or winners from 1996 to 2006, in order",
+    "difficulty": "medium",
+    "source": "France Football",
+    "year": 2026,
+    "metricLabel": "year won",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Matthias Sammer",
+        "aliases": [
+          "matthias sammer",
+          "sammer"
+        ],
+        "value": 1996
+      },
+      {
+        "rank": 2,
+        "answer": "Ronaldo Nazário",
+        "aliases": [
+          "ronaldo nazário",
+          "ronaldo nazario",
+          "ronaldo",
+          "r9",
+          "brazilian ronaldo"
+        ],
+        "value": 1997
+      },
+      {
+        "rank": 3,
+        "answer": "Zinedine Zidane",
+        "aliases": [
+          "zinedine zidane",
+          "zidane",
+          "zizou"
+        ],
+        "value": 1998
+      },
+      {
+        "rank": 4,
+        "answer": "Rivaldo",
+        "aliases": [
+          "rivaldo"
+        ],
+        "value": 1999
+      },
+      {
+        "rank": 5,
+        "answer": "Luís Figo",
+        "aliases": [
+          "luís figo",
+          "luis figo",
+          "figo"
+        ],
+        "value": 2000
+      },
+      {
+        "rank": 6,
+        "answer": "Michael Owen",
+        "aliases": [
+          "michael owen",
+          "owen"
+        ],
+        "value": 2001
+      },
+      {
+        "rank": 7,
+        "answer": "Pavel Nedvěd",
+        "aliases": [
+          "pavel nedvěd",
+          "pavel nedved",
+          "nedvěd",
+          "nedved"
+        ],
+        "value": 2003
+      },
+      {
+        "rank": 8,
+        "answer": "Andriy Shevchenko",
+        "aliases": [
+          "andriy shevchenko",
+          "shevchenko",
+          "andrei shevchenko",
+          "sheva"
+        ],
+        "value": 2004
+      },
+      {
+        "rank": 9,
+        "answer": "Ronaldinho",
+        "aliases": [
+          "ronaldinho"
+        ],
+        "value": 2005
+      },
+      {
+        "rank": 10,
+        "answer": "Fabio Cannavaro",
+        "aliases": [
+          "fabio cannavaro",
+          "cannavaro"
+        ],
+        "value": 2006
+      }
+    ],
+    "funFact": "Ronaldo won it again in 2002, so there were eleven awards in this period but only ten different winners. Owen's 2001 win was the last by an Englishman until Harry Kane in 2026."
+  },
+  {
+    "id": "top10-world-cup-all-time-scorers-medium-5",
+    "category": "Football",
+    "title": "All-time men's World Cup top scorers (as of the end of the 2026 World Cup)",
+    "difficulty": "medium",
+    "source": "FIFA / Reuters",
+    "year": 2026,
+    "metricLabel": "goals",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Kylian Mbappé",
+        "aliases": [
+          "kylian mbappé",
+          "kylian mbappe",
+          "mbappé",
+          "mbappe"
+        ],
+        "value": 22
+      },
+      {
+        "rank": 2,
+        "answer": "Lionel Messi",
+        "aliases": [
+          "lionel messi",
+          "messi"
+        ],
+        "value": 21
+      },
+      {
+        "rank": 3,
+        "answer": "Miroslav Klose",
+        "aliases": [
+          "miroslav klose",
+          "klose"
+        ],
+        "value": 16
+      },
+      {
+        "rank": 4,
+        "answer": "Ronaldo Nazário",
+        "aliases": [
+          "ronaldo nazário",
+          "ronaldo nazario",
+          "ronaldo",
+          "r9",
+          "brazilian ronaldo"
+        ],
+        "value": 15
+      },
+      {
+        "rank": 5,
+        "answer": "Gerd Müller",
+        "aliases": [
+          "gerd müller",
+          "gerd muller",
+          "müller",
+          "muller"
+        ],
+        "value": 14
+      },
+      {
+        "rank": 6,
+        "answer": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "value": 14
+      },
+      {
+        "rank": 7,
+        "answer": "Just Fontaine",
+        "aliases": [
+          "just fontaine",
+          "fontaine"
+        ],
+        "value": 13
+      },
+      {
+        "rank": 8,
+        "answer": "Pelé",
+        "aliases": [
+          "pelé",
+          "pele"
+        ],
+        "value": 12
+      },
+      {
+        "rank": 9,
+        "answer": "Sándor Kocsis",
+        "aliases": [
+          "sándor kocsis",
+          "sandor kocsis",
+          "kocsis"
+        ],
+        "value": 11
+      },
+      {
+        "rank": 9,
+        "answer": "Jürgen Klinsmann",
+        "aliases": [
+          "jürgen klinsmann",
+          "jurgen klinsmann",
+          "klinsmann"
+        ],
+        "value": 11
+      },
+      {
+        "rank": 9,
+        "answer": "Cristiano Ronaldo",
+        "aliases": [
+          "cristiano ronaldo",
+          "cristiano",
+          "cr7"
+        ],
+        "value": 11
+      }
+    ],
+    "funFact": "This list has 11 names because Kocsis, Klinsmann and Cristiano Ronaldo are tied on 11 for ninth place. Mbappé passed Messi in the 2026 third-place game, and Messi had earlier passed Klose."
+  },
+  {
+    "id": "top10-premier-league-scorers-11-to-20-hard-1",
+    "category": "Football",
+    "title": "Premier League all-time goalscorers ranked 11th to 20th (as of 12 December 2026)",
+    "difficulty": "hard",
+    "source": "NBC Sports / Premier League",
+    "year": 2026,
+    "metricLabel": "goals",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Michael Owen",
+        "aliases": [
+          "michael owen",
+          "owen"
+        ],
+        "value": 150
+      },
+      {
+        "rank": 2,
+        "answer": "Les Ferdinand",
+        "aliases": [
+          "les ferdinand",
+          "ferdinand"
+        ],
+        "value": 149
+      },
+      {
+        "rank": 3,
+        "answer": "Teddy Sheringham",
+        "aliases": [
+          "teddy sheringham",
+          "sheringham",
+          "edward sheringham"
+        ],
+        "value": 146
+      },
+      {
+        "rank": 4,
+        "answer": "Jamie Vardy",
+        "aliases": [
+          "jamie vardy",
+          "vardy"
+        ],
+        "value": 145
+      },
+      {
+        "rank": 5,
+        "answer": "Robin van Persie",
+        "aliases": [
+          "robin van persie",
+          "persie",
+          "van persie",
+          "rvp"
+        ],
+        "value": 144
+      },
+      {
+        "rank": 6,
+        "answer": "Jimmy Floyd Hasselbaink",
+        "aliases": [
+          "jimmy floyd hasselbaink",
+          "hasselbaink",
+          "jimmy hasselbaink"
+        ],
+        "value": 127
+      },
+      {
+        "rank": 7,
+        "answer": "Son Heung-min",
+        "aliases": [
+          "son heung-min",
+          "heung-min",
+          "son",
+          "heung-min son",
+          "sonny"
+        ],
+        "value": 127
+      },
+      {
+        "rank": 8,
+        "answer": "Robbie Keane",
+        "aliases": [
+          "robbie keane",
+          "keane"
+        ],
+        "value": 126
+      },
+      {
+        "rank": 9,
+        "answer": "Nicolas Anelka",
+        "aliases": [
+          "nicolas anelka",
+          "anelka"
+        ],
+        "value": 125
+      },
+      {
+        "rank": 10,
+        "answer": "Erling Haaland",
+        "aliases": [
+          "erling haaland",
+          "haaland"
+        ],
+        "value": 125
+      }
+    ],
+    "funFact": "These are the players in 11th to 20th place on the all-time list. Haaland is the only active player here, so his total will keep rising. Hasselbaink and Son are level on 127, and Anelka and Haaland are level on 125."
+  },
+  {
+    "id": "top10-premier-league-clean-sheets-hard-2",
+    "category": "Football",
+    "title": "Top 10 goalkeepers with the most Premier League clean sheets",
+    "difficulty": "hard",
+    "source": "Premier League / Opta",
+    "year": 2026,
+    "metricLabel": "clean sheets",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Petr Čech",
+        "aliases": [
+          "petr čech",
+          "petr cech",
+          "čech",
+          "cech"
+        ],
+        "value": 202
+      },
+      {
+        "rank": 2,
+        "answer": "David James",
+        "aliases": [
+          "david james",
+          "james"
+        ],
+        "value": 169
+      },
+      {
+        "rank": 3,
+        "answer": "Mark Schwarzer",
+        "aliases": [
+          "mark schwarzer",
+          "schwarzer"
+        ],
+        "value": 152
+      },
+      {
+        "rank": 4,
+        "answer": "David de Gea",
+        "aliases": [
+          "david de gea",
+          "gea",
+          "de gea",
+          "degea"
+        ],
+        "value": 147
+      },
+      {
+        "rank": 5,
+        "answer": "David Seaman",
+        "aliases": [
+          "david seaman",
+          "seaman"
+        ],
+        "value": 141
+      },
+      {
+        "rank": 6,
+        "answer": "Nigel Martyn",
+        "aliases": [
+          "nigel martyn",
+          "martyn"
+        ],
+        "value": 137
+      },
+      {
+        "rank": 7,
+        "answer": "Pepe Reina",
+        "aliases": [
+          "pepe reina",
+          "reina",
+          "jose reina"
+        ],
+        "value": 136
+      },
+      {
+        "rank": 8,
+        "answer": "Edwin van der Sar",
+        "aliases": [
+          "edwin van der sar",
+          "sar",
+          "van der sar"
+        ],
+        "value": 132
+      },
+      {
+        "rank": 9,
+        "answer": "Brad Friedel",
+        "aliases": [
+          "brad friedel",
+          "friedel"
+        ],
+        "value": 132
+      },
+      {
+        "rank": 10,
+        "answer": "Tim Howard",
+        "aliases": [
+          "tim howard",
+          "howard"
+        ],
+        "value": 132
+      }
+    ],
+    "funFact": "Petr Čech kept 202 clean sheets in 443 games, 33 clear of David James in second. Van der Sar, Friedel and Howard are tied on 132. Some data providers differ by one clean sheet for Schwarzer and Seaman."
+  },
+  {
+    "id": "top10-champions-league-goals-in-a-season-hard-5",
+    "category": "Football",
+    "title": "Most goals in a single Champions League campaign (best season for each player)",
+    "difficulty": "hard",
+    "source": "UEFA",
+    "year": 2026,
+    "metricLabel": "goals",
+    "items": [
+      {
+        "rank": 1,
+        "answer": "Cristiano Ronaldo",
+        "aliases": [
+          "cristiano ronaldo",
+          "ronaldo",
+          "cr7"
+        ],
+        "value": 17
+      },
+      {
+        "rank": 2,
+        "answer": "Kylian Mbappé",
+        "aliases": [
+          "kylian mbappé",
+          "kylian mbappe",
+          "mbappé",
+          "mbappe"
+        ],
+        "value": 15
+      },
+      {
+        "rank": 3,
+        "answer": "Robert Lewandowski",
+        "aliases": [
+          "robert lewandowski",
+          "lewandowski"
+        ],
+        "value": 15
+      },
+      {
+        "rank": 4,
+        "answer": "Karim Benzema",
+        "aliases": [
+          "karim benzema",
+          "benzema"
+        ],
+        "value": 15
+      },
+      {
+        "rank": 5,
+        "answer": "Lionel Messi",
+        "aliases": [
+          "lionel messi",
+          "messi"
+        ],
+        "value": 14
+      },
+      {
+        "rank": 6,
+        "answer": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "value": 14
+      },
+      {
+        "rank": 7,
+        "answer": "Ruud van Nistelrooy",
+        "aliases": [
+          "ruud van nistelrooy",
+          "nistelrooy",
+          "van nistelrooy"
+        ],
+        "value": 14
+      },
+      {
+        "rank": 8,
+        "answer": "José Altafini",
+        "aliases": [
+          "josé altafini",
+          "jose altafini",
+          "altafini"
+        ],
+        "value": 14
+      },
+      {
+        "rank": 9,
+        "answer": "Raphinha",
+        "aliases": [
+          "raphinha"
+        ],
+        "value": 13
+      },
+      {
+        "rank": 10,
+        "answer": "Serhou Guirassy",
+        "aliases": [
+          "serhou guirassy",
+          "guirassy"
+        ],
+        "value": 13
+      }
+    ],
+    "funFact": "Ronaldo scored 17 in 2013-14. Mbappé and Kane scored 15 and 14 in 2025-26, and Kane's 14 is the Bayern record bar Lewandowski's 15. Altafini's 14 came in 1962-63."
   }
 ]

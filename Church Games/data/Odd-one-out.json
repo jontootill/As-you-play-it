@@ -1,0 +1,476 @@
+[
+  {
+    "id": "ch-1",
+    "category": "Book of Mormon",
+    "type": "words",
+    "prompt": "Which person does not belong with the other three?",
+    "options": ["Nephi", "Sam", "Laman", "Mosiah"],
+    "oddIndex": 3,
+    "explanation": "Nephi, Sam, and Laman were sons of Lehi and Sariah; Mosiah was a later king in Zarahemla."
+  },
+  {
+    "id": "ch-2",
+    "category": "Scripture Phrases",
+    "type": "phrases",
+    "prompt": "Which phrase does not belong with the other three?",
+    "options": [
+      "I will go and do the things which the Lord hath commanded",
+      "Men are, that they might have joy",
+      "When ye are in the service of your fellow beings ye are only in the service of your God",
+      "In the beginning God created the heaven and the earth"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three quotes are from the Book of Mormon (1 Nephi 3:7, 2 Nephi 2:25, Mosiah 2:17), while the fourth is Genesis 1:1."
+  },
+  {
+    "id": "ch-3",
+    "category": "Book of Mormon",
+    "type": "words",
+    "prompt": "Which object or symbol is the odd one out?",
+    "options": ["Liahona", "Urim and Thummim", "Sword of Laban", "Ark of the Covenant"],
+    "oddIndex": 3,
+    "explanation": "The Liahona, Urim and Thummim, and Sword of Laban were shown to the Three Witnesses; the Ark of the Covenant remained in ancient Israel."
+  },
+  {
+    "id": "ch-bom-1",
+    "category": "Book of Mormon",
+    "type": "words",
+    "prompt": "Which group of plates was NOT abridged by Mormon into the main narrative?",
+    "options": ["Plates of Nephi (Large)", "Plates of Ether", "Plates of Zeniff", "Small Plates of Nephi"],
+    "oddIndex": 3,
+    "explanation": "Mormon abridged the Large Plates of Nephi and included records like Zeniff's, and Moroni abridged the Plates of Ether, whereas the Small Plates of Nephi were appended unabridged by Mormon."
+  },
+  {
+    "id": "ch-bom-2",
+    "category": "Book of Mormon",
+    "type": "words",
+    "prompt": "Which missionary son of Mosiah did NOT accompany Ammon on his mission to the Lamanites?",
+    "options": ["Aaron", "Omner", "Himni", "Corianton"],
+    "oddIndex": 3,
+    "explanation": "Ammon, Aaron, Omner, and Himni were the four sons of King Mosiah; Corianton was the youngest son of Alma the Younger."
+  },
+  {
+    "id": "ch-bom-3",
+    "category": "Book of Mormon",
+    "type": "phrases",
+    "prompt": "Which Book of Mormon event took place in the Old World rather than the Americas?",
+    "options": [
+      "Christ appearing to the multitude at the temple in Bountiful",
+      "King Benjamin addressing his people from a wooden tower",
+      "Captain Moroni raising the Title of Liberty",
+      "Nephi building a ship on the shore of the land Bountiful"
+    ],
+    "oddIndex": 3,
+    "explanation": "The first three events happened in the Americas, while Nephi built his ship on the Arabian coast before crossing the ocean."
+  },
+  {
+    "id": "ch-bom-4",
+    "category": "Book of Mormon",
+    "type": "words",
+    "prompt": "Which figure was a chief judge of the Nephites rather than a king?",
+    "options": ["Benjamin", "Mosiah", "Noah", "Pahoran"],
+    "oddIndex": 3,
+    "explanation": "Benjamin, Mosiah, and Noah reigned as kings, whereas Pahoran served as chief judge after the reign of the judges began."
+  },
+  {
+    "id": "ch-bom-5",
+    "category": "Book of Mormon",
+    "type": "phrases",
+    "prompt": "Which Lehi vision symbol is matched with the WRONG interpretation?",
+    "options": [
+      "The tree of life — represents the love of God",
+      "The rod of iron — represents the word of God",
+      "The mists of darkness — represent the temptations of the devil",
+      "The great and spacious building — represents the house of Israel"
+    ],
+    "oddIndex": 3,
+    "explanation": "In Nephi's vision, the great and spacious building represents the pride and vain imaginations of the world, not the house of Israel."
+  },
+
+  {
+    "id": "ch-dc-1",
+    "category": "Doctrine and Covenants",
+    "type": "words",
+    "prompt": "Which location is NOT where major sections of the Doctrine and Covenants were received?",
+    "options": ["Fayette, New York", "Kirtland, Ohio", "Nauvoo, Illinois", "Bountiful, Utah"],
+    "oddIndex": 3,
+    "explanation": "Revelations in the Doctrine and Covenants were received across New York, Pennsylvania, Ohio, Missouri, and Illinois, before the Saints migrated to Utah."
+  },
+  {
+    "id": "ch-dc-2",
+    "category": "Doctrine and Covenants",
+    "type": "words",
+    "prompt": "Which section is an Official Declaration rather than a numbered section?",
+    "options": ["Section 76 (The Vision)", "Section 89 (Word of Wisdom)", "Section 121 (Liberty Jail)", "Manifesto on Plural Marriage (1890)"],
+    "oddIndex": 3,
+    "explanation": "Sections 76, 89, and 121 are numbered sections, whereas the 1890 Manifesto is recorded as Official Declaration 1."
+  },
+  {
+    "id": "ch-dc-3",
+    "category": "Doctrine and Covenants",
+    "type": "phrases",
+    "prompt": "Which angelic messenger appeared in the Kirtland Temple on April 3, 1836, to restore specific priesthood keys?",
+    "options": [
+      "Moses — keys of the gathering of Israel",
+      "Elias — dispensation of the gospel of Abraham",
+      "Elijah — sealing keys to turn the hearts of the fathers to the children",
+      "Moroni — keys of the Book of Mormon plates"
+    ],
+    "oddIndex": 3,
+    "explanation": "Moses, Elias, and Elijah each appeared in the Kirtland Temple in Section 110; Moroni's visits occurred earlier in Palmyra and Manchester."
+  },
+  {
+    "id": "ch-dc-4",
+    "category": "Doctrine and Covenants",
+    "type": "words",
+    "prompt": "Which individual was NOT one of the Three Witnesses to the Book of Mormon?",
+    "options": ["Oliver Cowdery", "David Whitmer", "Martin Harris", "Hyrum Smith"],
+    "oddIndex": 3,
+    "explanation": "Cowdery, Whitmer, and Harris were the Three Witnesses (D&C 17); Hyrum Smith was one of the Eight Witnesses."
+  },
+  {
+    "id": "ch-dc-5",
+    "category": "Doctrine and Covenants",
+    "type": "phrases",
+    "prompt": "Which topic is NOT part of the health guidance taught in Section 89?",
+    "options": [
+      "Avoiding alcohol, tobacco, and hot drinks",
+      "Using wholesome herbs and fruits in their season",
+      "Eating meat sparingly and with thanksgiving",
+      "Observing a strict twenty-four-hour fast every week"
+    ],
+    "oddIndex": 3,
+    "explanation": "Section 89 covers dietary substances and wholesome foods, whereas fasting practices are taught elsewhere in the scriptures."
+  },
+
+  {
+    "id": "ch-nt-1",
+    "category": "New Testament",
+    "type": "words",
+    "prompt": "Which book is one of the three Synoptic Gospels?",
+    "options": ["Matthew", "Mark", "Luke", "Acts"],
+    "oddIndex": 3,
+    "explanation": "Matthew, Mark, and Luke are the Synoptic Gospels; the Book of Acts is a historical account of the early Church written by Luke."
+  },
+  {
+    "id": "ch-nt-2",
+    "category": "New Testament",
+    "type": "words",
+    "prompt": "Which disciple was NOT part of Jesus's inner circle of three at the Mount of Transfiguration?",
+    "options": ["Peter", "James", "John", "Andrew"],
+    "oddIndex": 3,
+    "explanation": "Jesus took Peter, James, and John up the Mount of Transfiguration; Andrew was Peter's brother but was not present there."
+  },
+  {
+    "id": "ch-nt-3",
+    "category": "New Testament",
+    "type": "phrases",
+    "prompt": "Which parable was NOT taught in Luke chapter 15 about lost things being found?",
+    "options": [
+      "The parable of the lost sheep",
+      "The parable of the lost silver coin",
+      "The parable of the prodigal son",
+      "The parable of the ten virgins"
+    ],
+    "oddIndex": 3,
+    "explanation": "Luke 15 groups the lost sheep, lost coin, and prodigal son together; the parable of the ten virgins is found in Matthew 25."
+  },
+  {
+    "id": "ch-nt-4",
+    "category": "New Testament",
+    "type": "words",
+    "prompt": "Which epistle was written by Paul rather than another Apostle?",
+    "options": ["1 Peter", "James", "Jude", "Romans"],
+    "oddIndex": 3,
+    "explanation": "1 Peter, James, and Jude are General Epistles written by other leaders, while Romans is Paul's longest epistle."
+  },
+  {
+    "id": "ch-nt-5",
+    "category": "New Testament",
+    "type": "phrases",
+    "prompt": "Which miracle occurred during Jesus's Galilean ministry rather than in Judea?",
+    "options": [
+      "Turning water into wine at Cana",
+      "Feeding the five thousand near the Sea of Galilee",
+      "Calming the storm on the Sea of Galilee",
+      "Raising Lazarus from the tomb in Bethany"
+    ],
+    "oddIndex": 3,
+    "explanation": "Cana and the Sea of Galilee are in northern Galilee, whereas Bethany sits just outside Jerusalem in Judea."
+  },
+
+  {
+    "id": "ch-ot-1",
+    "category": "Old Testament",
+    "type": "words",
+    "prompt": "Which prophet was NOT one of the three Hebrew youths cast into Nebuchadnezzar's fiery furnace?",
+    "options": ["Shadrach", "Meshach", "Abed-nego", "Daniel"],
+    "oddIndex": 3,
+    "explanation": "Shadrach, Meshach, and Abed-nego were thrown into the fiery furnace; Daniel was later cast into the lions' den under Darius."
+  },
+  {
+    "id": "ch-ot-2",
+    "category": "Old Testament",
+    "type": "words",
+    "prompt": "Which book belongs to the Pentateuch (the five books of Moses)?",
+    "options": ["Joshua", "Judges", "Ruth", "Deuteronomy"],
+    "oddIndex": 3,
+    "explanation": "Deuteronomy is the fifth book of the Pentateuch; Joshua, Judges, and Ruth follow in the historical books."
+  },
+  {
+    "id": "ch-ot-3",
+    "category": "Old Testament",
+    "type": "phrases",
+    "prompt": "Which plague of Egypt is the odd one out?",
+    "options": [
+      "Turning the waters of the Nile into blood",
+      "Swarms of frogs, lice, and flies",
+      "Three days of thick darkness across the land",
+      "A forty-day flood covering the highest mountains"
+    ],
+    "oddIndex": 3,
+    "explanation": "Blood, insects/frogs, and darkness were among the ten plagues of Egypt in Exodus, whereas the forty-day flood occurred in Noah's day."
+  },
+  {
+    "id": "ch-ot-4",
+    "category": "Old Testament",
+    "type": "words",
+    "prompt": "Which king ruled over a united Israel before the kingdom split into Israel and Judah?",
+    "options": ["Rehoboam", "Jeroboam", "Hezekiah", "Solomon"],
+    "oddIndex": 3,
+    "explanation": "Saul, David, and Solomon ruled the united monarchy; the kingdom divided under Solomon's son Rehoboam."
+  },
+  {
+    "id": "ch-ot-5",
+    "category": "Old Testament",
+    "type": "phrases",
+    "prompt": "Which Old Testament prophet is matched with the WRONG signature event?",
+    "options": [
+      "Elijah — calling down fire on Mount Carmel",
+      "Jonah — preaching repentance in Nineveh",
+      "Moses — receiving the stone tablets on Mount Sinai",
+      "Isaiah — building the ark to survive the deluge"
+    ],
+    "oddIndex": 3,
+    "explanation": "Noah built the ark in Genesis, whereas Isaiah prophesied centuries later in Jerusalem."
+  },
+
+  {
+    "id": "ch-pr-1",
+    "category": "Prophets",
+    "type": "words",
+    "prompt": "Which President of the Church was born in the 20th century rather than the 19th century?",
+    "options": ["Heber J. Grant", "George Albert Smith", "David O. McKay", "Thomas S. Monson"],
+    "oddIndex": 3,
+    "explanation": "Grant (1856), George Albert Smith (1870), and McKay (1873) were born in the 1800s; Thomas S. Monson was born in 1927."
+  },
+  {
+    "id": "ch-pr-2",
+    "category": "Prophets",
+    "type": "words",
+    "prompt": "Which ancient prophet was translated (taken up without tasting death)?",
+    "options": ["Enoch", "Elijah", "Moses", "Noah"],
+    "oddIndex": 3,
+    "explanation": "Scripture and Restoration teachings note that Enoch, Elijah, and Moses were translated, whereas Noah lived to age 950 and died."
+  },
+  {
+    "id": "ch-pr-3",
+    "category": "Prophets",
+    "type": "phrases",
+    "prompt": "Which Church President led the Saints during a different era from the other three?",
+    "options": [
+      "Brigham Young — leading the pioneer exodus to the Salt Lake Valley",
+      "John Taylor — presiding during the 1880s federal anti-polygamy enforcement",
+      "Wilford Woodruff — issuing the 1890 Manifesto",
+      "Gordon B. Hinckley — launching the global small-temple building initiative"
+    ],
+    "oddIndex": 3,
+    "explanation": "Young, Taylor, and Woodruff were 19th-century pioneer-era Presidents, whereas Gordon B. Hinckley served from 1995 to 2008."
+  },
+  {
+    "id": "ch-pr-4",
+    "category": "Prophets",
+    "type": "words",
+    "prompt": "Which prophet did NOT serve as a medical doctor or surgeon before full-time Church service?",
+    "options": ["Russell M. Nelson", "Dale G. Renlund", "Gregory A. Schwitzer", "Dallin H. Oaks"],
+    "oddIndex": 3,
+    "explanation": "Nelson (heart surgeon), Renlund (cardiologist), and Schwitzer (physician) practised medicine, whereas President Dallin H. Oaks had a career in law and as a Utah Supreme Court justice."
+  },
+  {
+    "id": "ch-pr-5",
+    "category": "Prophets",
+    "type": "phrases",
+    "prompt": "Which modern prophet is matched with the WRONG notable background?",
+    "options": [
+      "Dieter F. Uchtdorf — commercial airline captain and Luftwaffe pilot",
+      "Henry B. Eyring — Stanford business professor and Ricks College president",
+      "Howard W. Hunter — corporate attorney and first Church President born in the 1900s",
+      "Spencer W. Kimball — professional symphony orchestra conductor"
+    ],
+    "oddIndex": 3,
+    "explanation": "Spencer W. Kimball worked in banking, insurance, and real estate in Arizona before his apostolic call, not as an orchestra conductor."
+  },
+
+  {
+    "id": "ch-ap-1",
+    "category": "Twelve Apostles",
+    "type": "words",
+    "prompt": "Which leader currently serves in the First Presidency rather than the Quorum of the Twelve Apostles?",
+    "options": ["Dieter F. Uchtdorf", "David A. Bednar", "Quentin L. Cook", "D. Todd Christofferson"],
+    "oddIndex": 3,
+    "explanation": "President D. Todd Christofferson serves as Second Counselor in the First Presidency alongside President Dallin H. Oaks and President Henry B. Eyring, while Uchtdorf, Bednar, and Cook sit in the Quorum of the Twelve."
+  },
+  {
+    "id": "ch-ap-2",
+    "category": "Twelve Apostles",
+    "type": "words",
+    "prompt": "Which member of the Quorum of the Twelve Apostles was born outside the United States?",
+    "options": ["Ronald A. Rasband", "Gary E. Stevenson", "Dale G. Renlund", "Patrick Kearon"],
+    "oddIndex": 3,
+    "explanation": "Elder Patrick Kearon was born in Carlisle, England, whereas Rasband, Stevenson, and Renlund were born in Utah."
+  },
+  {
+    "id": "ch-ap-3",
+    "category": "Twelve Apostles",
+    "type": "words",
+    "prompt": "Which Apostle was called to the Quorum of the Twelve most recently (in February 2026)?",
+    "options": ["Patrick Kearon", "Gérald Caussé", "Ulisses Soares", "Clark G. Gilbert"],
+    "oddIndex": 3,
+    "explanation": "Elder Clark G. Gilbert was called and ordained as an Apostle in February 2026, following Elder Gérald Caussé (November 2025) and Elder Patrick Kearon (December 2023)."
+  },
+  {
+    "id": "ch-ap-4",
+    "category": "Twelve Apostles",
+    "type": "words",
+    "prompt": "Which Apostle served as Presiding Bishop of the Church immediately before being called to the Quorum of the Twelve?",
+    "options": ["Gerrit W. Gong", "Neil L. Andersen", "David A. Bednar", "Gérald Caussé"],
+    "oddIndex": 3,
+    "explanation": "Both Elder Gérald Caussé (2015–2025) and Elder Gary E. Stevenson (2012–2015) served as Presiding Bishop prior to their apostolic calls, unlike Gong, Andersen, and Bednar."
+  },
+  {
+    "id": "ch-ap-5",
+    "category": "Twelve Apostles",
+    "type": "phrases",
+    "prompt": "Which detail about a current member of the Quorum of the Twelve is FALSE?",
+    "options": [
+      "Dieter F. Uchtdorf serves as Acting President of the Quorum of the Twelve Apostles",
+      "Ulisses Soares was the first Apostle called from South America (Brazil)",
+      "Gerrit W. Gong was the first Asian-American Apostle in the Quorum of the Twelve",
+      "Neil L. Andersen currently serves as President of Brigham Young University"
+    ],
+    "oddIndex": 3,
+    "explanation": "Elder Neil L. Andersen has served full-time as an Apostle since 2009; Elder Clark G. Gilbert previously served as president of BYU–Idaho and BYU–Pathway Worldwide."
+  },
+
+  {
+    "id": "ch-ev-1",
+    "category": "Church Events",
+    "type": "words",
+    "prompt": "Which meeting takes place semiannually in April and October for the worldwide Church?",
+    "options": ["Stake Conference", "Ward Council", "Sacrament Meeting", "General Conference"],
+    "oddIndex": 3,
+    "explanation": "General Conference gathers members worldwide every April and October, whereas the other meetings are local ward or stake gatherings."
+  },
+  {
+    "id": "ch-ev-2",
+    "category": "Church Events",
+    "type": "phrases",
+    "prompt": "Which temple event happens BEFORE a temple is dedicated for regular ordinance work?",
+    "options": [
+      "Public open house tours for neighbours and visitors",
+      "A youth cultural or devotional celebration",
+      "Placement of the cornerstone during the dedicatory session",
+      "Performing proxy endowments and sealings inside the temple"
+    ],
+    "oddIndex": 3,
+    "explanation": "Open houses, youth devotionals, and the cornerstone ceremony accompany dedication, whereas proxy temple ordinances begin only after dedication."
+  },
+  {
+    "id": "ch-ev-3",
+    "category": "Church Events",
+    "type": "words",
+    "prompt": "Which event typically occurs during the first Sunday of each month in local wards?",
+    "options": ["Fast and Testimony Meeting", "Bearing personal testimonies from the pulpit", "Collecting fast offerings for the poor and needy", "Annual Ward Primary Program"],
+    "oddIndex": 3,
+    "explanation": "Fast Sunday, bearing testimonies, and gathering fast offerings happen monthly on the first Sunday, whereas the Primary sacrament meeting presentation is held once a year."
+  },
+  {
+    "id": "ch-ev-4",
+    "category": "Church Events",
+    "type": "words",
+    "prompt": "Which milestone is an ordinance rather than a social or educational programme?",
+    "options": ["FSY (For the Strength of Youth) conference", "Trek pioneer reenactment", "Seminary graduation", "Baptism and confirmation"],
+    "oddIndex": 3,
+    "explanation": "FSY, Trek, and Seminary are youth programmes, whereas baptism and confirmation are saving priesthood ordinances."
+  },
+  {
+    "id": "ch-ev-5",
+    "category": "Church Events",
+    "type": "phrases",
+    "prompt": "Which second-hour Sunday class schedule pairing is accurate under the current two-hour Sunday block?",
+    "options": [
+      "First and third Sundays — Sunday School for youth and adults",
+      "Second and fourth Sundays — Relief Society, Elders Quorum, and Aaronic Priesthood / Young Women",
+      "Fifth Sundays — meetings planned under the direction of the bishopric",
+      "Every single Sunday — separate forty-five-minute High Priests Group and Sunday School classes"
+    ],
+    "oddIndex": 3,
+    "explanation": "Under the two-hour Sunday schedule, second-hour classes alternate between Sunday School (1st/3rd) and quorums/classes (2nd/4th), with High Priests combined into the Elders Quorum."
+  },
+
+  {
+    "id": "ch-prh-1",
+    "category": "Priesthood",
+    "type": "words",
+    "prompt": "Which office belongs to the Melchizedek Priesthood rather than the Aaronic Priesthood?",
+    "options": ["Deacon", "Teacher", "Priest", "Elder"],
+    "oddIndex": 3,
+    "explanation": "Deacon, Teacher, and Priest (along with Bishop) are offices of the Aaronic Priesthood; Elder is an office of the Melchizedek Priesthood."
+  },
+  {
+    "id": "ch-prh-2",
+    "category": "Priesthood",
+    "type": "words",
+    "prompt": "Which duty is authorised for a Priest in the Aaronic Priesthood?",
+    "options": ["Blessing the sacrament", "Baptising by immersion", "Ordaining other Priests, Teachers, and Deacons", "Confirming a newly baptised member and bestowing the Holy Ghost"],
+    "oddIndex": 3,
+    "explanation": "Priests may bless the sacrament, baptise, and ordain Aaronic offices, whereas confirming and bestowing the gift of the Holy Ghost requires the Melchizedek Priesthood."
+  },
+  {
+    "id": "ch-prh-3",
+    "category": "Priesthood",
+    "type": "phrases",
+    "prompt": "Which priesthood leader holds keys to preside over a local ecclesiastical unit?",
+    "options": [
+      "A Bishop presiding over a ward",
+      "A Stake President presiding over a stake",
+      "A Mission President presiding over a mission",
+      "An Elders Quorum Counselor assisting the quorum president"
+    ],
+    "oddIndex": 3,
+    "explanation": "Bishops, Stake Presidents, and Mission Presidents receive priesthood keys to preside; counselors support a president who holds those keys."
+  },
+  {
+    "id": "ch-prh-4",
+    "category": "Priesthood",
+    "type": "words",
+    "prompt": "Which ordinance is normally performed using consecrated pure olive oil?",
+    "options": ["Administering to the sick", "Naming and blessing a baby", "Baptism by immersion", "Sacrament of the Lord's Supper"],
+    "oddIndex": 0,
+    "explanation": "Administering to the sick includes anointing the head with consecrated olive oil followed by sealing the anointing; baby blessings, baptisms, and the sacrament do not use oil."
+  },
+  {
+    "id": "ch-prh-5",
+    "category": "Priesthood",
+    "type": "phrases",
+    "prompt": "Which statement about priesthood authority and keys is TRUE?",
+    "options": [
+      "A Deacon holds the priesthood keys to direct the passing of the sacrament",
+      "A Teacher holds the keys to oversee all home-centred ministering",
+      "Priesthood keys are the right to direct the use of the priesthood within a specific stewardship",
+      "Every ordained Elder holds the same presiding keys as a Stake President"
+    ],
+    "oddIndex": 2,
+    "explanation": "All worthy ordained men hold priesthood authority, while presiding officers (such as bishops, stake presidents, and quorum presidents) receive priesthood keys to direct that work."
+  }
+]
