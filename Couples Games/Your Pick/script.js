@@ -3,16 +3,33 @@ let player1 = { name: "Player 1", gender: "female" };
 let player2 = { name: "Player 2", gender: "male" };
 let currentHeat = "vanilla";
 let currentQuestion = null;
+let currentQuestionHeat = "vanilla";
 let player1Choice = null;
 let player2Choice = null;
 let currentPlayer = null;
 let roundCount = 0;
 const MAX_ROUNDS = 4;
 
+const ALL_POOL_KEYS = [
+  "expressions",
+  "goofy",
+  "bodyParts",
+  "outfits",
+  "wardrobe",
+  "food",
+  "setting",
+  "props",
+  "activities",
+  // Legacy fallbacks if any old pool names remain
+  "people",
+  "objects"
+];
+
 let usedQuestions = {
   vanilla: [],
   medium: [],
-  spicy: []
+  spicy: [],
+  mixed: []
 };
 
 // ========== GENDER BUTTONS ==========
@@ -54,61 +71,84 @@ document.getElementById("start-btn").addEventListener("click", () => {
   loadNewQuestion();
 });
 
-// ========== HELPER: Get pools by heat rule ==========
+// ========== HELPERS ==========
+function mergePoolSources(...sources) {
+  const merged = {};
+  ALL_POOL_KEYS.forEach(key => {
+    merged[key] = sources.flatMap(src => (src && Array.isArray(src[key]) ? src[key] : []));
+  });
+  return merged;
+}
+
 // - vanilla: only vanilla
 // - medium: only medium
 // - spicy: medium + spicy combined
+// - mixed: all levels combined
 function getPoolsForHeat(heat) {
-  const empty = { people: [], objects: [], activities: [], outfits: [] };
-  const v = imagePools.vanilla || empty;
-  const m = imagePools.medium || empty;
-  const s = imagePools.spicy || empty;
+  const v = imagePools.vanilla || {};
+  const m = imagePools.medium || {};
+  const s = imagePools.spicy || {};
 
-  if (heat === "vanilla") {
-    return {
-      people: v.people || [],
-      objects: v.objects || [],
-      activities: v.activities || [],
-      outfits: v.outfits || []
-    };
+  if (heat === "vanilla") return mergePoolSources(v);
+  if (heat === "medium") return mergePoolSources(m);
+  if (heat === "mixed") return mergePoolSources(v, m, s);
+
+  return mergePoolSources(m, s);
+}
+
+function formatText(template, { playerName, partnerName, choiceText = "" }) {
+  if (!template) return "";
+  return template
+    .replace(/\{player\}/g, playerName)
+    .replace(/\{partner\}/g, partnerName)
+    .replace(/\{choice\}/g, choiceText);
+}
+
+function getQuestionBank(heat) {
+  if (heat === "mixed") {
+    return ["vanilla", "medium", "spicy"].flatMap(level =>
+      (questions[level] || []).map((q, idx) => ({
+        ...q,
+        _sourceHeat: level,
+        _key: `${level}-${idx}`
+      }))
+    );
   }
 
-  if (heat === "medium") {
-    return {
-      people: m.people || [],
-      objects: m.objects || [],
-      activities: m.activities || [],
-      outfits: m.outfits || []
-    };
-  }
+  return (questions[heat] || []).map((q, idx) => ({
+    ...q,
+    _sourceHeat: heat,
+    _key: `${heat}-${idx}`
+  }));
+}
 
-  // spicy: combines medium + spicy
-  return {
-    people: [...(m.people || []), ...(s.people || [])],
-    objects: [...(m.objects || []), ...(s.objects || [])],
-    activities: [...(m.activities || []), ...(s.activities || [])],
-    outfits: [...(m.outfits || []), ...(s.outfits || [])]
-  };
+function resetGameToStart() {
+  roundCount = 0;
+  usedQuestions = { vanilla: [], medium: [], spicy: [], mixed: [] };
+  document.getElementById("game-screen").classList.add("hidden");
+  document.getElementById("reveal-screen").classList.add("hidden");
+  document.getElementById("start-screen").classList.remove("hidden");
 }
 
 // ========== LOAD QUESTION ==========
 function loadNewQuestion() {
-  const pool = questions[currentHeat];
-  if (!pool || pool.length === 0) {
+  const bank = getQuestionBank(currentHeat);
+  if (bank.length === 0) {
     alert("No questions yet for this heat level!");
     return;
   }
 
-  const availableIndexes = pool
-    .map((_, i) => i)
-    .filter(i => !usedQuestions[currentHeat].includes(i));
+  const usedForHeat = usedQuestions[currentHeat] || [];
+  const available = bank.filter(item => !usedForHeat.includes(item._key));
+  const list = available.length > 0 ? available : bank;
+  const chosen = list[Math.floor(Math.random() * list.length)];
 
-  const list = availableIndexes.length > 0 ? availableIndexes : pool.map((_, i) => i);
-  const chosenIndex = list[Math.floor(Math.random() * list.length)];
-  currentQuestion = pool[chosenIndex];
+  currentQuestion = chosen;
+  currentQuestionHeat = chosen._sourceHeat || currentHeat;
 
-  if (!usedQuestions[currentHeat].includes(chosenIndex)) {
-    usedQuestions[currentHeat].push(chosenIndex);
+  if (!usedQuestions[currentHeat]) usedQuestions[currentHeat] = [];
+  if (!usedQuestions[currentHeat].includes(chosen._key)) {
+    usedQuestions[currentHeat].push(chosen._key);
   }
 
   player1Choice = null;
@@ -118,9 +158,13 @@ function loadNewQuestion() {
   updateStatus();
   document.getElementById("reveal-btn").disabled = true;
 
-  document.getElementById("question-text").textContent = currentQuestion.question;
+  document.getElementById("question-text").textContent = formatText(currentQuestion.question, {
+    playerName: player1.name,
+    partnerName: player2.name
+  });
+
   document.getElementById("current-heat").textContent =
-    currentHeat.charAt(0).toUpperCase() + currentHeat.slice(1);
+    currentQuestionHeat.charAt(0).toUpperCase() + currentQuestionHeat.slice(1);
 
   document.getElementById("turn-section").classList.remove("hidden");
   document.getElementById("options-container").classList.add("hidden");
@@ -143,7 +187,8 @@ document.getElementById("p2-turn-btn").addEventListener("click", () => {
 
 function startPlayerTurn(playerKey) {
   currentPlayer = playerKey;
-  const player = playerKey === "p1" ? player1 : player2;
+  const activePlayer = playerKey === "p1" ? player1 : player2;
+  const partnerPlayer = playerKey === "p1" ? player2 : player1;
 
   document.getElementById("turn-section").classList.add("hidden");
   document.getElementById("options-container").classList.remove("hidden");
@@ -151,37 +196,60 @@ function startPlayerTurn(playerKey) {
   const container = document.getElementById("options-container");
   container.innerHTML = "";
 
-  // Get the correct combined pools for this heat
-  const heatPools = getPoolsForHeat(currentHeat);
+  const heatPools = getPoolsForHeat(currentQuestionHeat);
+  const opposite = activePlayer.gender === "male" ? "female" : "male";
+  const seenSrc = new Set();
 
-  // Collect all possible images from the pools this question allows
-  let possibleImages = [];
-  currentQuestion.pools.forEach(poolName => {
-    if (heatPools[poolName]) {
-      possibleImages = possibleImages.concat(heatPools[poolName]);
-    }
+  function collectValidFromPool(poolName) {
+    const rawList = Array.isArray(heatPools[poolName]) ? heatPools[poolName] : [];
+    return rawList.filter(img => {
+      if (!img || !img.src || seenSrc.has(img.src)) return false;
+      const genderOk = img.gender === opposite || img.gender === "neutral";
+      if (!genderOk) return false;
+      seenSrc.add(img.src);
+      return true;
+    });
+  }
+
+  // 1. Pull from pools requested by this question
+  let candidateImages = [];
+  (currentQuestion.pools || []).forEach(poolName => {
+    candidateImages = candidateImages.concat(collectValidFromPool(poolName));
   });
 
-  // Filter by gender: opposite + neutral
-  const opposite = player.gender === "male" ? "female" : "male";
-  possibleImages = possibleImages.filter(img =>
-    img.gender === opposite || img.gender === "neutral"
-  );
+  // 2. Top up from other populated pools if a new pool doesn't have enough images yet
+  const targetCount = currentQuestion.count || 3;
+  if (candidateImages.length < targetCount) {
+    ALL_POOL_KEYS.forEach(poolName => {
+      if (candidateImages.length < targetCount) {
+        candidateImages = candidateImages.concat(collectValidFromPool(poolName));
+      }
+    });
+  }
 
-  // Shuffle and pick
-  const shuffled = [...possibleImages].sort(() => Math.random() - 0.5);
-  const selected = shuffled.slice(0, currentQuestion.count || 3);
+  if (candidateImages.length === 0) {
+    container.innerHTML = `<p>No matching images available for this round.</p>`;
+    return;
+  }
+
+  const shuffled = [...candidateImages].sort(() => Math.random() - 0.5);
+  const selected = shuffled.slice(0, targetCount);
 
   selected.forEach(img => {
-  const card = document.createElement("div");
-  card.className = "option-card";
-  card.innerHTML = `
-    <img src="${img.src}" alt="${img.label}">
-    <div class="option-label">${img.label}</div>
-  `;
-  card.addEventListener("click", () => selectOption(img));
-  container.appendChild(card);
-});
+    const formattedLabel = formatText(img.label, {
+      playerName: activePlayer.name,
+      partnerName: partnerPlayer.name
+    });
+
+    const card = document.createElement("div");
+    card.className = "option-card";
+    card.innerHTML = `
+      <img src="${img.src}" alt="${formattedLabel}">
+      <div class="option-label">${formattedLabel}</div>
+    `;
+    card.addEventListener("click", () => selectOption({ ...img, formattedLabel }));
+    container.appendChild(card);
+  });
 }
 
 function selectOption(option) {
@@ -214,19 +282,37 @@ function updateStatus() {
 }
 
 // ========== REVEAL ==========
+function buildRevealLine(player, partner, choice) {
+  const template = currentQuestion.reveal || "";
+  const choiceText = choice.formattedLabel || choice.label || "";
+
+  if (template.includes("{player}") || template.includes("{partner}") || template.includes("{choice}")) {
+    return formatText(template, {
+      playerName: player.name,
+      partnerName: partner.name,
+      choiceText
+    });
+  }
+
+  return `<strong>${player.name}</strong> ${template} ${choiceText}`.trim();
+}
+
 document.getElementById("reveal-btn").addEventListener("click", () => {
   document.getElementById("game-screen").classList.add("hidden");
   document.getElementById("reveal-screen").classList.remove("hidden");
 
+  const p1Line = buildRevealLine(player1, player2, player1Choice);
+  const p2Line = buildRevealLine(player2, player1, player2Choice);
+
   const content = document.getElementById("reveal-content");
   content.innerHTML = `
     <div class="reveal-block">
-      <p><strong>${player1.name}</strong> ${currentQuestion.reveal} ${player1Choice.label}</p>
-      <img src="${player1Choice.src}" alt="Choice">
+      <p>${p1Line}</p>
+      <img src="${player1Choice.src}" alt="${player1Choice.formattedLabel || player1Choice.label}">
     </div>
     <div class="reveal-block">
-      <p><strong>${player2.name}</strong> ${currentQuestion.reveal} ${player2Choice.label}</p>
-      <img src="${player2Choice.src}" alt="Choice">
+      <p>${p2Line}</p>
+      <img src="${player2Choice.src}" alt="${player2Choice.formattedLabel || player2Choice.label}">
     </div>
   `;
 });
@@ -236,11 +322,7 @@ document.getElementById("next-btn").addEventListener("click", () => {
   roundCount++;
 
   if (roundCount >= MAX_ROUNDS) {
-    roundCount = 0;
-    usedQuestions = { vanilla: [], medium: [], spicy: [] };
-    document.getElementById("reveal-screen").classList.add("hidden");
-    document.getElementById("game-screen").classList.add("hidden");
-    document.getElementById("start-screen").classList.remove("hidden");
+    resetGameToStart();
     return;
   }
 
@@ -251,19 +333,13 @@ document.getElementById("next-btn").addEventListener("click", () => {
 
 // ========== CHANGE HEAT ==========
 document.getElementById("change-heat-btn").addEventListener("click", () => {
-  const levels = ["vanilla", "medium", "spicy"];
-  currentHeat = levels[(levels.indexOf(currentHeat) + 1) % 3];
+  const levels = ["vanilla", "medium", "spicy", "mixed"];
+  currentHeat = levels[(levels.indexOf(currentHeat) + 1) % levels.length];
   loadNewQuestion();
 });
 
-// ========== HOME LINK (if you have it) ==========
+// ========== HOME LINK ==========
 const homeLink = document.getElementById("home-link");
 if (homeLink) {
-  homeLink.addEventListener("click", () => {
-    roundCount = 0;
-    usedQuestions = { vanilla: [], medium: [], spicy: [] };
-    document.getElementById("game-screen").classList.add("hidden");
-    document.getElementById("reveal-screen").classList.add("hidden");
-    document.getElementById("start-screen").classList.remove("hidden");
-  });
+  homeLink.addEventListener("click", resetGameToStart);
 }
