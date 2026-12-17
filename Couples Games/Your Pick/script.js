@@ -1,6 +1,6 @@
 // ========== STATE ==========
-let player1 = { name: "Player 1", gender: "female" };
-let player2 = { name: "Player 2", gender: "male" };
+let player1 = { name: "Becky", gender: "female" };
+let player2 = { name: "Jon", gender: "male" };
 let currentHeat = "vanilla";
 let currentQuestion = null;
 let currentQuestionHeat = "vanilla";
@@ -8,7 +8,7 @@ let player1Choice = null;
 let player2Choice = null;
 let currentPlayer = null;
 let roundCount = 0;
-const MAX_ROUNDS = 4;
+const MAX_ROUNDS = 5;
 
 const ALL_POOL_KEYS = [
   "expressions",
@@ -190,6 +190,12 @@ function startPlayerTurn(playerKey) {
   const activePlayer = playerKey === "p1" ? player1 : player2;
   const partnerPlayer = playerKey === "p1" ? player2 : player1;
 
+  // Update the displayed question so {player} and {partner} match whoever is choosing now
+  document.getElementById("question-text").textContent = formatText(currentQuestion.question, {
+    playerName: activePlayer.name,
+    partnerName: partnerPlayer.name
+  });
+
   document.getElementById("turn-section").classList.add("hidden");
   document.getElementById("options-container").classList.remove("hidden");
 
@@ -199,11 +205,14 @@ function startPlayerTurn(playerKey) {
   const heatPools = getPoolsForHeat(currentQuestionHeat);
   const opposite = activePlayer.gender === "male" ? "female" : "male";
   const seenSrc = new Set();
+  const otherChoiceSrc =
+    playerKey === "p1" ? player2Choice?.src : player1Choice?.src;
 
-  function collectValidFromPool(poolName) {
+  function collectValidFromPool(poolName, skipSrc = null) {
     const rawList = Array.isArray(heatPools[poolName]) ? heatPools[poolName] : [];
     return rawList.filter(img => {
       if (!img || !img.src || seenSrc.has(img.src)) return false;
+      if (skipSrc && img.src === skipSrc) return false;
       const genderOk = img.gender === opposite || img.gender === "neutral";
       if (!genderOk) return false;
       seenSrc.add(img.src);
@@ -211,18 +220,28 @@ function startPlayerTurn(playerKey) {
     });
   }
 
-  // 1. Pull from pools requested by this question
+  const targetCount = currentQuestion.count || 3;
+
+  // 1. Prefer unused images from the question's pools (excluding partner's already-picked image first)
   let candidateImages = [];
   (currentQuestion.pools || []).forEach(poolName => {
-    candidateImages = candidateImages.concat(collectValidFromPool(poolName));
+    candidateImages = candidateImages.concat(collectValidFromPool(poolName, otherChoiceSrc));
   });
 
-  // 2. Top up from other populated pools if a new pool doesn't have enough images yet
-  const targetCount = currentQuestion.count || 3;
+  // 2. Top up from other populated pools if needed
   if (candidateImages.length < targetCount) {
     ALL_POOL_KEYS.forEach(poolName => {
       if (candidateImages.length < targetCount) {
-        candidateImages = candidateImages.concat(collectValidFromPool(poolName));
+        candidateImages = candidateImages.concat(collectValidFromPool(poolName, otherChoiceSrc));
+      }
+    });
+  }
+
+  // 3. If still short (e.g., very small pool), allow the other player's picked image as a fallback
+  if (candidateImages.length < targetCount && otherChoiceSrc) {
+    (currentQuestion.pools || []).forEach(poolName => {
+      if (candidateImages.length < targetCount) {
+        candidateImages = candidateImages.concat(collectValidFromPool(poolName, null));
       }
     });
   }

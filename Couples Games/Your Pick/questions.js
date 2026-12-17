@@ -138,43 +138,38 @@ vanilla: {
 
     // Sensual & alluring expressions (new additions to replace body parts moved out of `people`)
   expressions: [
-    { src: "images/medium/people/sultry-gaze-female.jpeg", gender: "female", label: "{partner}'s slow, lingering gaze" },
-    { src: "images/medium/people/sultry-gaze-male.jpeg", gender: "male", label: "{partner}'s slow, lingering gaze" },
-    { src: "images/medium/people/lip-bite-female.jpeg", gender: "female", label: "{partner} biting their lip" },
-    { src: "images/medium/people/lip-bite-male.jpeg", gender: "male", label: "{partner} biting their lip" },
-    { src: "images/medium/people/bedroom-eyes-female.jpeg", gender: "female", label: "{partner}'s half-lidded glance" },
-    { src: "images/medium/people/bedroom-eyes-male.jpeg", gender: "male", label: "{partner}'s half-lidded glance" },
-    { src: "images/medium/people/smirk-female.jpeg", gender: "female", label: "{partner}'s knowing smirk" },
-    { src: "images/medium/people/smirk-male.jpeg", gender: "male", label: "{partner}'s knowing smirk" }
+    { src: "images/medium/expressions/sultry-gaze-female.jpeg", gender: "female", label: "{partner}'s slow, lingering gaze" },
+    { src: "images/medium/expressions/sultry-gaze-male.jpeg", gender: "male", label: "{partner}'s slow, lingering gaze" },
+    { src: "images/medium/expressions/smirk-female.jpeg", gender: "female", label: "{partner}'s knowing smirk" },
+    { src: "images/medium/expressions/smirk-male.jpeg", gender: "male", label: "{partner}'s knowing smirk" }
   ],
 
   // Playful, cheeky & comedy looks
   goofy: [
-    { src: "images/medium/people/hairy-male.jpeg", gender: "male", label: "this wonderfully hairy look" },
-    { src: "images/medium/people/hairy-female.jpeg", gender: "female", label: "this wonderfully hairy look" },
-    { src: "images/medium/outfits/y-fronts-male.jpeg", gender: "male", label: "{partner} in budgie smugglers" },
-    { src: "images/medium/outfits/man-wearing-mankini.jpeg", gender: "male", label: "{partner} in a bold mankini" },
-    { src: "images/medium/outfits/man-wearing-yfronts.jpeg", gender: "male", label: "{partner} in classic y-fronts" }
+    { src: "images/medium/goofy/hairy-male.jpeg", gender: "male", label: "this wonderfully hairy look" },
+    { src: "images/medium/goofy/hairy-female.jpeg", gender: "female", label: "this wonderfully hairy look" },
+    { src: "images/medium/goofy/y-fronts-male.jpeg", gender: "male", label: "{partner} in budgie smugglers" },
+    { src: "images/medium/goofy/man-wearing-mankini.jpeg", gender: "male", label: "{partner} in a bold mankini" },
+    { src: "images/medium/goofy/man-wearing-yfronts.jpeg", gender: "male", label: "{partner} in classic y-fronts" }
   ],
 
   // Existing + new sensual body parts
   bodyParts: [
-    { src: "images/medium/people/neck-kiss-female.jpeg", gender: "female", label: "{partner}'s soft neck" },
-    { src: "images/medium/people/neck-kiss-male.jpeg", gender: "male", label: "{partner}'s soft neck" },
-    { src: "images/medium/people/lower-back-female.jpeg", gender: "female", label: "{partner}'s lower back" },
-    { src: "images/medium/people/lower-back-male.jpeg", gender: "male", label: "{partner}'s lower back" },
-    { src: "images/medium/body-parts/collarbone-female.jpeg", gender: "female", label: "{partner}'s collarbone" },
-    { src: "images/medium/body-parts/collarbone-male.jpeg", gender: "male", label: "{partner}'s collarbone" },
-    { src: "images/medium/body-parts/waist-female.jpeg", gender: "female", label: "{partner}'s waist" },
-    { src: "images/medium/body-parts/waist-male.jpeg", gender: "male", label: "{partner}'s waist" },
-    { src: "images/medium/body-parts/ear-jawline-female.jpeg", gender: "female", label: "{partner}'s ear and jawline" },
-    { src: "images/medium/body-parts/ear-jawline-male.jpeg", gender: "male", label: "{partner}'s ear and jawline" },
-    { src: "images/medium/body-parts/inner-wrist-female.jpeg", gender: "female", label: "{partner}'s wrist and pulse point" },
-    { src: "images/medium/body-parts/inner-wrist-male.jpeg", gender: "male", label: "{partner}'s wrist and pulse point" },
-    { src: "images/medium/people/nude-female-back.jpeg", gender: "female", label: "my behind" },
-    { src: "images/medium/people/nude-male-back.jpeg", gender: "male", label: "my behind" },
-    { src: "images/medium/people/hairy-male.jpeg", gender: "male", label: "this hairy man" },
-    { src: "images/medium/people/hairy-female.jpeg", gender: "female", label: "this hairy woman" }
+    { src: "images/medium/bodyparts/neck-kiss-female.jpeg", gender: "female", label: "{partner}'s soft neck" },
+    { src: "images/medium/bodyparts/neck-kiss-male.jpeg", gender: "male", label: "{partner}'s soft neck" },
+    { src: "images/medium/bodyparts/lower-back-female.jpeg", gender: "female", label: "{partner}'s lower back" },
+    { src: "images/medium/bodyparts/lower-back-male.jpeg", gender: "male", label: "{partner}'s lower back" },
+    { src: "images/medium/bodyparts/collarbone-female.jpeg", gender: "female", label: "{partner}'s collarbone" },
+    { src: "images/medium/bodyparts/collarbone-male.jpeg", gender: "male", label: "{partner}'s collarbone" },
+    { src: "images/medium/bodyparts/waist-female.jpeg", gender: "female", label: "{partner}'s waist" },
+    { src: "images/medium/bodyparts/waist-male.jpeg", gender: "male", label: "{partner}'s waist" },
+    { src: "images/medium/bodyparts/ear-jawline-female.jpeg", gender: "female", label: "{partner}'s ear and jawline" },
+    { src: "images/medium/bodyparts/ear-jawline-male.jpeg", gender: "male", label: "{partner}'s ear and jawline" },
+    { src: "images/medium/bodyparts/inner-wrist.jpeg", gender: "neutral", label: "{partner}'s wrist and pulse point" },
+    { src: "images/medium/bodyparts/nude-female-back.jpeg", gender: "female", label: "my behind" },
+    { src: "images/medium/bodyparts/nude-male-back.jpeg", gender: "male", label: "my behind" },
+    { src: "images/medium/bodyparts/hairy-male.jpeg", gender: "male", label: "this hairy man" },
+    { src: "images/medium/bodyparts/hairy-female.jpeg", gender: "female", label: "this hairy woman" }
   ],
     
   // Worn sensual & playful outfits
@@ -186,30 +181,26 @@ vanilla: {
     { src: "images/medium/outfits/man-wearing-lingerie.jpeg", gender: "male", label: "{partner} in bold lingerie" },
     { src: "images/medium/outfits/hairy-woman-in-lingerie.jpeg", gender: "female", label: "{partner} in lingerie and full confidence" },
     { src: "images/medium/outfits/silk-robe-female.jpeg", gender: "female", label: "{partner} in a loose silk robe" },
-    { src: "images/medium/outfits/man-wearing-mankini.jpeg", gender: "male", label: "me wearing a mankini" },
-    { src: "images/medium/outfits/woman-wearing-nothing.jpeg", gender: "female", label: "me wearing nothing" },
-    { src: "images/medium/outfits/man-wearing-nothing.jpeg", gender: "male", label: "me wearing nothing" },
-    { src: "images/medium/outfits/hairy-woman-in-lingerie.jpeg", gender: "female", label: "{partner} in lingerie and full confidence" },
-    { src: "images/medium/outfits/open-shirt-male.jpeg", gender: "male", label: "{partner} in an open-collared linen shirt" }
+    { src: "images/medium/outfits/man-wearing-mankini.jpeg", gender: "male", label: "me wearing a mankini" }
   ],
 
   // Unworn garments & accessories to put on
   wardrobe: [
-    { src: "images/medium/objects/lingerie.jpeg", gender: "female", label: "this delicate lingerie set for {partner}" },
-    { src: "images/medium/objects/necklace.jpeg", gender: "female", label: "this delicate necklace for {partner}" },
+    { src: "images/medium/wardrobe/lingerie.jpeg", gender: "female", label: "this delicate lingerie set for {partner}" },
+    { src: "images/medium/wardrobe/necklace.jpeg", gender: "female", label: "this delicate necklace for {partner}" },
     { src: "images/medium/wardrobe/silk-robe.jpeg", gender: "neutral", label: "a draped silk robe for {partner}" },
     { src: "images/medium/wardrobe/boxer-briefs.jpeg", gender: "male", label: "fitted satin boxers for {partner}" },
+    { src: "images/medium/wardrobe/thong.jpeg", gender: "neutral", label: "tiny thong for {partner}" },
     { src: "images/medium/wardrobe/strappy-heels.jpeg", gender: "female", label: "a pair of strappy heels for {partner}" }
   ],
   
   // Existing + new sensual food & drink
   food: [
-    { src: "images/medium/objects/chocolate.jpeg", gender: "neutral", label: "this box of dark chocolates" },
-    { src: "images/medium/objects/ice-cubes.jpeg", gender: "neutral", label: "these melting ice cubes" },
-    { src: "images/medium/food/red-wine.jpeg", gender: "neutral", label: "two glasses of deep red wine" },
+    { src: "images/medium/food/chocolate.jpeg", gender: "neutral", label: "this box of dark chocolates" },
+    { src: "images/medium/food/ice-cubes.jpeg", gender: "neutral", label: "these melting ice cubes" },
     { src: "images/medium/food/drizzled-honey.jpeg", gender: "neutral", label: "a jar of warm honey" },
     { src: "images/medium/food/chocolate-strawberries.jpeg", gender: "neutral", label: "chocolate-dipped strawberries" },
-    { src: "images/medium/food/whipped-cream.jpeg", gender: "neutral", label: "a bowl of fresh whipped cream" }
+    { src: "images/medium/food/ice-cream.jpeg", gender: "neutral", label: "a bowl of fresh ice cream" }
   ],
 
   // New sensual atmospheric settings (no people)
@@ -218,20 +209,19 @@ vanilla: {
     { src: "images/medium/setting/steamy-shower.jpeg", gender: "neutral", label: "a warm, glass-walled steamy shower" },
     { src: "images/medium/setting/hotel-balcony.jpeg", gender: "neutral", label: "a private hotel balcony at night" },
     { src: "images/medium/setting/fireplace-rug.jpeg", gender: "neutral", label: "a soft rug in front of a glowing fire" },
-    { src: "images/medium/setting/backseat-night.jpeg", gender: "neutral", label: "the backseat of a parked car at dusk" },
+    { src: "images/medium/setting/backseat-car.jpeg", gender: "neutral", label: "the backseat of a parked car at dusk" },
     { src: "images/medium/setting/hot-tub-stars.jpeg", gender: "neutral", label: "a bubbling hot tub under the stars" }
   ],
 
-  // Existing sensory props
   props: [
-    { src: "images/medium/objects/silk-blindfold.jpeg", gender: "neutral", label: "this silk blindfold" },
-    { src: "images/medium/objects/perfume.jpeg", gender: "neutral", label: "this favourite perfume" },
-    { src: "images/medium/objects/satin-ribbon.jpeg", gender: "neutral", label: "this satin ribbon" },
-    { src: "images/medium/objects/dice.jpeg", gender: "neutral", label: "these playful dice" },
-    { src: "images/medium/objects/rose-petals.jpeg", gender: "neutral", label: "these scattered rose petals" },
-    { src: "images/medium/objects/candlelight.jpeg", gender: "neutral", label: "this flickering candle" },
-    { src: "images/medium/objects/feather.jpeg", gender: "neutral", label: "this soft feather" },
-    { src: "images/medium/objects/handcuffs.jpeg", gender: "neutral", label: "these playful restraints" }
+    { src: "images/medium/props/silk-blindfold.jpeg", gender: "neutral", label: "this silk blindfold" },
+    { src: "images/medium/props/perfume.jpeg", gender: "neutral", label: "this favourite perfume" },
+    { src: "images/medium/props/satin-ribbon.jpeg", gender: "neutral", label: "this satin ribbon" },
+    { src: "images/medium/props/dice.jpeg", gender: "neutral", label: "these playful dice" },
+    { src: "images/medium/props/rose-petals.jpeg", gender: "neutral", label: "these scattered rose petals" },
+    { src: "images/medium/props/candlelight.jpeg", gender: "neutral", label: "this flickering candle" },
+    { src: "images/medium/props/feather.jpeg", gender: "neutral", label: "this soft feather" },
+    { src: "images/medium/props/handcuffs.jpeg", gender: "neutral", label: "these playful restraints" }
   ],
 
   activities: [
@@ -255,34 +245,56 @@ vanilla: {
   },
 
   spicy: {
-    people: [
-    { src: "images/spicy/people/spread-legs-female.jpeg", gender: "female", label: "my open legs" },
-    { src: "images/spicy/people/rock-hard-penis.jpeg", gender: "male", label: "my rock hard penis" },
-    { src: "images/spicy/people/wet-vagina.jpeg", gender: "female", label: "my wet vagina" },
-    { src: "images/spicy/people/bum-up.jpeg", gender: "neutral", label: "my bum in the air" },
-    { src: "images/spicy/people/mouth-ready.jpeg", gender: "female", label: "my open mouth ready" },
-    { src: "images/spicy/people/small-penis-male.jpeg", gender: "male", label: "this man with a small penis" },
-    { src: "images/spicy/people/large-penis-male.jpeg", gender: "male", label: "this man with a large penis" }
+    expressions: [
+    { src: "images/spicy/expressions/spread-legs-female.jpeg", gender: "female", label: "my open legs" },
+    { src: "images/spicy/expressions/bum-up.jpeg", gender: "neutral", label: "my bum in the air" },
+    { src: "images/spicy/expressions/mouth-ready.jpeg", gender: "female", label: "my open mouth ready" },
+    { src: "images/spicy/expressions/seductive-lying-female.jpeg", gender: "female", label: "me lying seductively" },
+    { src: "images/spicy/expressions/seductive-lying-male.jpeg", gender: "male", label: "me lying seductively" },
+    { src: "images/spicy/expressions/arching-moaning.jpeg", gender: "female", label: "my arched back moaning" },
+    { src: "images/spicy/expressions/small-penis-male.jpeg", gender: "male", label: "this man with a small penis" },
+    { src: "images/spicy/expressions/large-penis-male.jpeg", gender: "male", label: "this man with a large penis" }
   ],
     outfits: [
     { src: "images/spicy/outfits/topless-large-breasted-female.jpeg", gender: "female", label: "this topless woman with large breasts" },
     { src: "images/spicy/outfits/topless-muscular-male.jpeg", gender: "male", label: "this topless muscular man" },
     { src: "images/spicy/outfits/topless-small-breasted-female.jpeg", gender: "female", label: "this topless woman with small breasts" },
-    
+    { src: "images/spicy/outfits/woman-wearing-nothing.jpeg", gender: "female", label: "me wearing nothing" },
+    { src: "images/spicy/outfits/woman-in-garter-belt.jpeg", gender: "female", label: "{partner} wearing a garter belt" },
+    { src: "images/spicy/outfits/woman-wearing-bikini-bottom.jpeg", gender: "female", label: "{partner} only wearing a bikini bottom" },
+    { src: "images/spicy/outfits/man-wearing-jockstrap.jpeg", gender: "male", label: "{partner} wearing a jockstrap" },
+    { src: "images/spicy/outfits/female-collar.jpeg", gender: "female", label: "{partner} wearing a a collar" },
+    { src: "images/spicy/outfits/male-harness.jpeg", gender: "male", label: "{partner} wearing a harness" },
+    { src: "images/spicy/outfits/man-wearing-nothing.jpeg", gender: "male", label: "me wearing nothing" }
   ],
-    objects: [
-    { src: "images/spicy/objects/thick-dildo.jpeg", gender: "female", label: "this thick dildo" },
-    { src: "images/spicy/objects/vibrator-wand.jpeg", gender: "neutral", label: "this vibrator wand" },
-    { src: "images/spicy/objects/butt-plug.jpeg", gender: "neutral", label: "this butt plug" },
-    { src: "images/spicy/objects/nipple-clamps.jpeg", gender: "neutral", label: "these metal nipple clamps" },
-    { src: "images/spicy/objects/anal-beads.jpeg", gender: "neutral", label: "these anal beads" },
-    { src: "images/spicy/objects/condom.jpeg", gender: "male", label: "this condom" }
+    bodyparts: [
+    { src: "images/spicy/bodyparts/rock-hard-penis.jpeg", gender: "male", label: "my rock hard penis" },
+    { src: "images/spicy/bodyparts/nipples.jpeg", gender: "female", label: "{player}'s nipples" },
+    { src: "images/spicy/bodyparts/swollen-clitoris.jpeg", gender: "female", label: "{player}'s swollen clitoris" },
+    { src: "images/spicy/bodyparts/female-bumhole.jpeg", gender: "female", label: "{player}'s tight bumhole" },
+    { src: "images/spicy/bodyparts/male-bumhole.jpeg", gender: "male", label: "{player}'s tight bumhole" },
+    { src: "images/spicy/bodyparts/full-balls.jpeg", gender: "male", label: "{player}'s full balls" },
+    { src: "images/spicy/bodyparts/wet-vagina.jpeg", gender: "female", label: "my wet vagina" },
+  ],
+    wardrobe: [
+    { src: "images/spicy/wardrobe/silk-bow.jpeg", gender: "neutral", label: "this silk bow" },
+    { src: "images/spicy/wardrobe/nipple-clamps.jpeg", gender: "neutral", label: "these metal nipple clamps" },
+    { src: "images/spicy/wardrobe/vibrating-penis-ring.jpeg", gender: "male", label: "this vibrating penis ring" },
+    { src: "images/spicy/wardrobe/penis-ring.jpeg", gender: "male", label: "this penis ring" },
+    { src: "images/spicy/wardrobe/wrist-cuffs.jpeg", gender: "neutral", label: "these wrist cuffs" },
+    { src: "images/spicy/wardrobe/condom.jpeg", gender: "male", label: "this condom" }
+  ],
+    props: [
+    { src: "images/spicy/props/thick-dildo.jpeg", gender: "female", label: "this thick dildo" },
+    { src: "images/spicy/props/vibrator-wand.jpeg", gender: "neutral", label: "this vibrator wand" },
+    { src: "images/spicy/props/butt-plug.jpeg", gender: "neutral", label: "this butt plug" },
+    { src: "images/spicy/props/collar-leash.jpeg", gender: "neutral", label: "this collar and leash" },
+    { src: "images/spicy/props/whip.jpeg", gender: "neutral", label: "this whip" },
+    { src: "images/spicy/props/nipple-clamps.jpeg", gender: "neutral", label: "these metal nipple clamps" },
+    { src: "images/spicy/props/anal-beads.jpeg", gender: "neutral", label: "these anal beads" },
+    { src: "images/spicy/props/condom.jpeg", gender: "male", label: "this condom" }
   ],
     activities: [
-    { src: "images/spicy/activities/seductive-lying-female.jpeg", gender: "female", label: "me lying seductively" },
-    { src: "images/spicy/activities/seductive-lying-male.jpeg", gender: "male", label: "me lying seductively" },
-    { src: "images/spicy/activities/arching-moaning.jpeg", gender: "female", label: "my arched back moaning" },
-    { src: "images/spicy/activities/holding-penis.jpeg", gender: "male", label: "my penis being held" },
     { src: "images/spicy/activities/touching-labia.jpeg", gender: "female", label: "touching my labia" },
     { src: "images/spicy/activities/woman-oral.jpeg", gender: "female", label: "giving oral" },
     { src: "images/spicy/activities/man-oral.jpeg", gender: "male", label: "giving oral" },
@@ -308,308 +320,479 @@ vanilla: {
 // ========== QUESTIONS ==========
 const questions = {
   vanilla: [
-    {
-  question: "Which would you rather kiss right now?",
-  pools: ["people", "objects"],
-  count: 3,
-  reveal: "would most like to kiss"
-},
-{
-  question: "Which would you most want to wake up next to?",
-  pools: ["people", "objects"],
-  count: 3,
-  reveal: "would most want to wake up next to"
-},
-{
-  question: "Which would you most want to do with me if we had a completely free afternoon?",
-  pools: ["activities", "objects", "people"],
-  count: 3,
-  reveal: "would most want to do"
-},
-{
-  question: "Which would make you laugh the most if it appeared right now?",
-  pools: ["people", "objects", "activities", "outfits"],
-  count: 3,
-  reveal: "would make you laugh the most"
-},
-{
-  question: "Which would you most want to find waiting for you on the sofa?",
-  pools: ["people", "objects"],
-  count: 3,
-  reveal: "would most want to find on the sofa"
-},
-{
-  question: "Which would you most want me to bring you in bed?",
-  pools: ["objects", "people", "outfits"],
-  count: 3,
-  reveal: "would most want me to bring you in bed"
-},
-{
-  question: "Which would you most want to do together in complete silence?",
-  pools: ["activities", "outfits"],
-  count: 3,
-  reveal: "would most want to do in silence"
-},
-{
-  question: "Which would you most want to turn into a silly tradition?",
-  pools: ["activities", "objects", "outfits"],
-  count: 3,
-  reveal: "would most want to turn into a silly tradition"
-},
-{
-  question: "Which would you most want to wake up and find next to you?",
-  pools: ["people", "objects", "outfits"],
-  count: 3,
-  reveal: "would most want to wake up next to"
-},
-{
-  question: "Which would you most want me to do while making ridiculous faces?",
-  pools: ["activities"],
-  count: 3,
-  reveal: "would most want me to do while making ridiculous faces"
-},
-{
-  question: "Which would you most want to share when making a sandcastle?",
-  pools: ["objects", "activities", "outfits"],
-  count: 3,
-  reveal: "would most want to share when making a sandcastle"
-},
-{
-  question: "Which would you most want to do if we both became five years old again for one hour?",
-  pools: ["activities", "objects", "people", "outfits"],
-  count: 3,
-  reveal: "would most want to do as five-year-olds"
-},
-{
-  question: "Which would you most want me to wear for you?",
-  pools: ["outfits"],
-  count: 3,
-  reveal: "would most want me to wear"
-},
-{
-  question: "Which would you most want to do with me on a lazy Sunday?",
-  pools: ["activities", "outfits"],
-  count: 3,
-  reveal: "would most want to do"
-},
-{
-  question: "Which would you most want me to surprise you with?",
-  pools: ["objects", "activities", "outfits"],
-  count: 3,
-  reveal: "would most want me to surprise you with"
-},
-{
-  question: "Which would you most want to hold right now?",
-  pools: ["people", "objects"],
-  count: 3,
-  reveal: "would most want to hold"
-},
-{
-  question: "Which would you most want to look at together tonight?",
-  pools: ["people", "objects", "activities", "outfits"],
-  count: 3,
-  reveal: "would most want to look at "
-},
-{
-  question: "Which would you most want me to leave on the pillow for you?",
-  pools: ["objects"],
-  count: 3,
-  reveal: "would most want me to leave on the pillow"
-},
-{
-  question: "Which would you most want to share with me right now?",
-  pools: ["objects", "activities"],
-  count: 3,
-  reveal: "would most want to share"
-},
-{
-  question: "Which would you most want to see when you walk in the door?",
-  pools: ["people", "objects", "outfits"],
-  count: 3,
-  reveal: "would most want to see this when they walk in the door"
-},
-{
-  question: "Which would you most want us to do the next time it rains?",
-  pools: ["activities", "objects", "outfits"],
-  count: 3,
-  reveal: "would most want us to do"
-},
-{
-  question: "Which would you most want to fall asleep next to?",
-  pools: ["people", "objects", "outfits"],
-  count: 3,
-  reveal: "would most want to fall asleep next to"
-},
-{
-  question: "Which would you most want me to steal from you and wear?",
-  pools: ["objects", "outfits"],
-  count: 3,
-  reveal: "would most want you to steal and wear"
-},
-{
-  question: "Which would you most want to do the second we get a free evening?",
-  pools: ["activities", "objects", "outfits"],
-  count: 3,
-  reveal: "would most want to do"
-},
-{
-  question: "Which would you most want to feel against your skin right now?",
-  pools: ["objects", "outfits"],
-  count: 3,
-  reveal: "would most want to feel against your skin"
-},
-{
-  question: "Which would you most want me to do while you’re cooking?",
-  pools: ["activities", "people", "outfits"],
-  count: 3,
-  reveal: "would most want you to do this while they’re cooking:"
-},
-{
-  question: "Which would you most want to recreate with me?",
-  pools: ["activities", "objects", "outfits"],
-  count: 3,
-  reveal: "would most want to recreate"
-},
-{
-  question: "Which would you most want to see across the table from you?",
-  pools: ["people", "objects", "outfits"],
-  count: 3,
-  reveal: "would most want to see across the table"
-},
-{
-  question: "Which would you most want waiting for you when you get home?",
-  pools: ["people", "objects", "activities", "outfits"],
-  count: 3,
-  reveal: "would most want waiting for them when they get home"
-},
-{
-  question: "Which would you most want to do with me right now if we had no plans?",
-  pools: ["activities", "objects", "people", "outfits"],
-  count: 3,
-  reveal: "would most want to do"
-}
-  ],
+  {
+    question: "Which would {player} rather kiss right now?",
+    pools: ["bodyParts", "expressions"],
+    count: 3,
+    reveal: "{player} would most like to kiss {choice}"
+  },
+  {
+    question: "Which would {player} most want to wake up next to?",
+    pools: ["expressions", "bodyParts", "setting"],
+    count: 3,
+    reveal: "{player} would most want to wake up next to {choice}"
+  },
+  {
+    question: "Which would {player} most want to do with {partner} on a completely free afternoon?",
+    pools: ["activities", "setting", "food"],
+    count: 3,
+    reveal: "{player} would most want to spend the afternoon with {choice}"
+  },
+  {
+    question: "Which would make {player} laugh the most if it appeared right now?",
+    pools: ["goofy", "props", "outfits"],
+    count: 3,
+    reveal: "{player} thinks {choice} would make them laugh the most"
+  },
+  {
+    question: "Which would {player} most want to find waiting on the sofa?",
+    pools: ["expressions", "food", "props", "setting"],
+    count: 3,
+    reveal: "{player} would most want to find {choice} waiting on the sofa"
+  },
+  {
+    question: "Which would {player} most want {partner} to bring them in bed?",
+    pools: ["food", "props", "wardrobe"],
+    count: 3,
+    reveal: "{player} would most want {partner} to bring them {choice} in bed"
+  },
+  {
+    question: "Which would {player} most want to do with {partner} in complete silence?",
+    pools: ["activities", "setting"],
+    count: 3,
+    reveal: "{player} would most want to enjoy {choice} in complete silence"
+  },
+  {
+    question: "Which would {player} most want to turn into a silly tradition with {partner}?",
+    pools: ["activities", "props", "goofy", "food"],
+    count: 3,
+    reveal: "{player} would most want to turn {choice} into a silly tradition with {partner}"
+  },
+  {
+    question: "Which would {player} most want {partner} to do while making ridiculous faces?",
+    pools: ["activities", "goofy"],
+    count: 3,
+    reveal: "{player} would most want {partner} to do {choice} while making ridiculous faces"
+  },
+  {
+    question: "Which would {player} most want to share with {partner} while making a sandcastle?",
+    pools: ["food", "props", "activities"],
+    count: 3,
+    reveal: "{player} would most want to share {choice} while making a sandcastle"
+  },
+  {
+    question: "Which would {player} most want to do if both became five years old again for an hour?",
+    pools: ["activities", "props", "goofy"],
+    count: 3,
+    reveal: "{player} would most want {choice} as five-year-olds with {partner}"
+  },
+  {
+    question: "Which would {player} most want {partner} to wear tonight?",
+    pools: ["outfits", "wardrobe"],
+    count: 3,
+    reveal: "{player} would most want to see {choice}"
+  },
+  {
+    question: "Which would {player} most want to do with {partner} on a lazy Sunday?",
+    pools: ["activities", "setting", "food"],
+    count: 3,
+    reveal: "{player} would most want {choice} on a lazy Sunday"
+  },
+  {
+    question: "Which would {player} most want {partner} to surprise them with?",
+    pools: ["food", "props", "wardrobe", "setting"],
+    count: 3,
+    reveal: "{player} would most want {partner} to surprise them with {choice}"
+  },
+  {
+    question: "Which would {player} most want to hold right now?",
+    pools: ["bodyParts", "props", "expressions"],
+    count: 3,
+    reveal: "{player} would most want to hold {choice}"
+  },
+  {
+    question: "Which would {player} most want to look at with {partner} tonight?",
+    pools: ["expressions", "outfits", "setting"],
+    count: 3,
+    reveal: "{player} would most want to look at {choice}"
+  },
+  {
+    question: "Which would {player} most want {partner} to leave on their pillow?",
+    pools: ["props", "food", "wardrobe"],
+    count: 3,
+    reveal: "{player} would most want {partner} to leave {choice} on their pillow"
+  },
+  {
+    question: "Which would {player} most want to share with {partner} right now?",
+    pools: ["food", "setting", "activities"],
+    count: 3,
+    reveal: "{player} would most want to share {choice} with {partner}"
+  },
+  {
+    question: "Which would {player} most want to see when walking through the front door?",
+    pools: ["expressions", "outfits", "setting", "food"],
+    count: 3,
+    reveal: "{player} would most want to see {choice} when walking in the door"
+  },
+  {
+    question: "Which would {player} most want to do with {partner} the next time it rains?",
+    pools: ["activities", "setting", "food"],
+    count: 3,
+    reveal: "{player} would most want {choice} on a rainy day"
+  },
+  {
+    question: "Which would {player} most want to fall asleep next to?",
+    pools: ["expressions", "bodyParts", "setting", "props"],
+    count: 3,
+    reveal: "{player} would most want to fall asleep next to {choice}"
+  },
+  {
+    question: "Which would {player} most want {partner} to steal and wear?",
+    pools: ["wardrobe", "outfits"],
+    count: 3,
+    reveal: "{player} would most want {partner} to steal and wear {choice}"
+  },
+  {
+    question: "Which would {player} most want to do the second they get a free evening with {partner}?",
+    pools: ["activities", "setting", "food"],
+    count: 3,
+    reveal: "{player} would most want {choice} on a free evening"
+  },
+  {
+    question: "Which would {player} most want to feel against their skin right now?",
+    pools: ["bodyParts", "wardrobe", "props"],
+    count: 3,
+    reveal: "{player} would most want to feel {choice} against their skin"
+  },
+  {
+    question: "Which would {player} most want {partner} to do while cooking?",
+    pools: ["activities", "goofy", "expressions"],
+    count: 3,
+    reveal: "{player} would most want {partner} doing {choice} while cooking"
+  },
+  {
+    question: "Which would {player} most want to recreate with {partner}?",
+    pools: ["activities", "setting", "outfits"],
+    count: 3,
+    reveal: "{player} would most want to recreate {choice}"
+  },
+  {
+    question: "Which would {player} most want to see across the table from them?",
+    pools: ["expressions", "food", "outfits"],
+    count: 3,
+    reveal: "{player} would most want to see {choice} across the table"
+  },
+  {
+    question: "Which would {player} most want waiting for them when getting home?",
+    pools: ["expressions", "setting", "food", "outfits"],
+    count: 3,
+    reveal: "{player} would most want {choice} waiting for them at home"
+  },
+  {
+    question: "Which would {player} most want to do with {partner} right now if there were no plans?",
+    pools: ["activities", "setting", "food", "props"],
+    count: 3,
+    reveal: "{player} would most want {choice} right now"
+  },
 
-  medium: [{
-    question: "Which would you most want to kiss first?",
-    pools: ["people", "objects"],
+  {
+    question: "Where should {partner} place a soft kiss on {player} first?",
+    pools: ["bodyParts"],
     count: 3,
-    reveal: "would most want to kiss first"
+    reveal: "{player} wants {partner} to kiss {choice} first"
   },
   {
-    question: "Which would you most want my hands on right now?",
-    pools: ["people", "objects"],
+    question: "Which setting feels most like the ideal date night for {player}?",
+    pools: ["setting"],
     count: 3,
-    reveal: "would most want your hands on"
+    reveal: "{player} picked {choice} as the ideal date night setting"
   },
   {
-    question: "Which would you most want me to wear to bed tonight?",
-    pools: ["outfits"],
+    question: "Which treat would {player} most want to feed to {partner}?",
+    pools: ["food"],
     count: 3,
-    reveal: "would most want you to wear to bed"
+    reveal: "{player} wants to feed {choice} to {partner}"
   },
   {
-    question: "Which would you most want to feel against you right now?",
-    pools: ["people", "objects"],
+    question: "Which look from {partner} makes {player} smile immediately?",
+    pools: ["expressions", "goofy"],
     count: 3,
-    reveal: "would most want to feel against them:"
+    reveal: "{player} says {choice} makes them smile straight away"
   },
   {
-    question: "Which would you most want me to do the moment we’re alone?",
-    pools: ["people", "activities", "outfits"],
+    question: "Which should be laid out on the bed for {partner} tonight?",
+    pools: ["wardrobe", "props"],
     count: 3,
-    reveal: "would most want you to do"
+    reveal: "{player} would lay out {choice} on the bed for {partner}"
   },
   {
-    question: "Which would you most want to explore with your mouth?",
-    pools: ["people", "objects"],
+    question: "Which part of {partner} does {player} love touching the most?",
+    pools: ["bodyParts"],
     count: 3,
-    reveal: "would most want to explore with their mouth"
+    reveal: "{player} loves touching {choice} the most"
   },
   {
-    question: "Which would you most want me to leave on while everything else comes off?",
-    pools: ["objects", "outfits"],
+    question: "Which cozy spot would {player} pick for a slow evening in with {partner}?",
+    pools: ["setting", "food"],
     count: 3,
-    reveal: "would most want you to leave on"
+    reveal: "{player} would pick {choice} for a cosy evening in"
   },
   {
-    question: "Which would you most want to do when no one’s watching?",
-    pools: ["activities", "outfits"],
+    question: "Which outfit would {player} secretly hope {partner} wears all evening?",
+    pools: ["outfits", "wardrobe"],
     count: 3,
-    reveal: "would most want to do"
-  },
-  {
-    question: "Which would you most want to feel my breath on?",
-    pools: ["people", "objects"],
-    count: 3,
-    reveal: "would most want to feel your breath on"
-  },
-  {
-    question: "Which would you most want to start with tonight?",
-    pools: ["people", "activities", "objects", "outfits"],
-    count: 3,
-    reveal: "would most want to start with"
+    reveal: "{player} secretly hopes to see {choice} all evening"
   }
 ],
-  spicy: [{
-    question: "Which would you most want my mouth on first?",
-    pools: ["people", "objects"],
+
+medium: [
+  // ===== ORIGINAL 10 (UPDATED POOLS & PLACEHOLDERS) =====
+  {
+    question: "Which would {player} most want to kiss first?",
+    pools: ["bodyParts", "expressions"],
     count: 3,
-    reveal: "would most want your mouth on first"
+    reveal: "{player} would most want to kiss {choice} first"
   },
   {
-    question: "Which would you most want to do to me right now?",
+    question: "Which would {player} most want {partner}'s hands on right now?",
+    pools: ["bodyParts", "props", "wardrobe"],
+    count: 3,
+    reveal: "{player} would most want {partner}'s hands on {choice}"
+  },
+  {
+    question: "Which would {player} most want {partner} to wear to bed tonight?",
+    pools: ["outfits", "wardrobe"],
+    count: 3,
+    reveal: "{player} would most want to see {choice} in bed tonight"
+  },
+  {
+    question: "Which would {player} most want to feel against them right now?",
+    pools: ["bodyParts", "props", "food", "wardrobe"],
+    count: 3,
+    reveal: "{player} would most want to feel {choice} against them"
+  },
+  {
+    question: "Which would {player} most want {partner} to do the moment they’re alone?",
+    pools: ["activities", "expressions", "outfits"],
+    count: 3,
+    reveal: "{player} would most want {choice} the moment they’re alone"
+  },
+  {
+    question: "Which would {player} most want to explore with their mouth?",
+    pools: ["bodyParts", "food"],
+    count: 3,
+    reveal: "{player} would most want to explore {choice} with their mouth"
+  },
+  {
+    question: "Which would {player} most want {partner} to leave on while everything else comes off?",
+    pools: ["wardrobe", "outfits", "props"],
+    count: 3,
+    reveal: "{player} would most want {partner} to leave on {choice}"
+  },
+  {
+    question: "Which would {player} most want to do with {partner} when no one’s watching?",
+    pools: ["activities", "setting"],
+    count: 3,
+    reveal: "{player} would most want {choice} when no one’s watching"
+  },
+  {
+    question: "Which would {player} most want to feel {partner}'s breath on?",
+    pools: ["bodyParts"],
+    count: 3,
+    reveal: "{player} would most want to feel {partner}'s breath on {choice}"
+  },
+  {
+    question: "Which would {player} most want to start with tonight?",
+    pools: ["activities", "bodyParts", "props", "food", "setting"],
+    count: 3,
+    reveal: "{player} would most want to start tonight with {choice}"
+  },
+
+  {
+    question: "Which look from {partner} would make {player} lose focus immediately?",
+    pools: ["expressions", "outfits"],
+    count: 3,
+    reveal: "{player} says {choice} would make them lose focus immediately"
+  },
+  {
+    question: "Which setting makes {player} want to pull {partner} closer?",
+    pools: ["setting"],
+    count: 3,
+    reveal: "{player} says {choice} makes them want to pull {partner} closer"
+  },
+  {
+    question: "Which treat would {player} most want to taste off {partner}'s skin?",
+    pools: ["food"],
+    count: 3,
+    reveal: "{player} would most want to taste {choice} off {partner}"
+  },
+  {
+    question: "Which prop would {player} most want {partner} to use tonight?",
+    pools: ["props", "food", "wardrobe"],
+    count: 3,
+    reveal: "{player} would most want {partner} to use {choice} tonight"
+  },
+  {
+    question: "Where should {partner} linger the longest when kissing {player}?",
+    pools: ["bodyParts"],
+    count: 3,
+    reveal: "{player} wants {partner} to linger longest on {choice}"
+  },
+  {
+    question: "Which should be waiting on the bed when {player} walks in?",
+    pools: ["wardrobe", "props", "food"],
+    count: 3,
+    reveal: "{player} would love to find {choice} waiting on the bed"
+  },
+  {
+    question: "Which daring moment would give {player} the biggest thrill with {partner}?",
+    pools: ["activities", "setting"],
+    count: 3,
+    reveal: "{player} picked {choice} for the biggest thrill"
+  },
+  {
+    question: "Which cheeky look from {partner} would still make {player} laugh in the middle of the moment?",
+    pools: ["goofy", "outfits"],
+    count: 3,
+    reveal: "{player} says {choice} would crack them up mid-moment"
+  },
+  {
+    question: "Which would {player} most want to slowly peel off {partner} tonight?",
+    pools: ["outfits", "wardrobe", "food"],
+    count: 3,
+    reveal: "{player} would most want to slowly peel off {choice}"
+  },
+  {
+    question: "Which combination sounds most like {player}'s ideal late-night plan with {partner}?",
+    pools: ["setting", "activities", "food", "props"],
+    count: 3,
+    reveal: "{player}'s ideal late-night plan is {choice}"
+  }
+],
+
+
+  spicy: [
+  // ===== ORIGINAL 10 (UPDATED POOLS & PLACEHOLDERS) =====
+  {
+    question: "Which would {player} most want {partner}'s mouth on first?",
+    pools: ["bodyParts"],
+    count: 3,
+    reveal: "{player} would most want {partner}'s mouth on {choice} first"
+  },
+  {
+    question: "Which would {player} most want to do to {partner} right now?",
     pools: ["activities"],
     count: 3,
-    reveal: "would most want to do to you:"
+    reveal: "{player} would most want {choice} right now"
   },
   {
-    question: "Which would you most want to feel inside you / around you?",
-    pools: ["objects"],
+    question: "Which would {player} most want to feel against or around them tonight?",
+    pools: ["props", "wardrobe", "bodyParts"],
     count: 3,
-    reveal: "would most want to feel"
+    reveal: "{player} would most want to feel {choice}"
   },
   {
-    question: "Which would you most want me to do with my hands?",
-    pools: ["activities", "objects"],
+    question: "Which would {player} most want {partner} to do with their hands?",
+    pools: ["activities", "props", "bodyParts"],
     count: 3,
-    reveal: "would most want you to do with you hands"
+    reveal: "{player} would most want {partner}'s hands doing {choice}"
   },
   {
-    question: "Which position would you most want to try in the next 30 minutes?",
+    question: "Which move or position would {player} most want to try in the next 30 minutes?",
     pools: ["activities"],
     count: 3,
-    reveal: "would most want to try"
+    reveal: "{player} would most want to try {choice} in the next 30 minutes"
   },
   {
-    question: "Which would you most want to taste right now?",
-    pools: ["objects"],
+    question: "Which would {player} most want to taste right now?",
+    pools: ["food", "bodyParts"],
     count: 3,
-    reveal: "would most want to taste"
+    reveal: "{player} would most want to taste {choice} right now"
   },
   {
-    question: "Which would you most want me to wear while I’m doing it?",
-    pools: ["outfits", "objects"],
+    question: "Which would {player} most want {partner} to wear while things heat up?",
+    pools: ["outfits", "wardrobe", "props"],
     count: 3,
-    reveal: "would most want you to wear"
+    reveal: "{player} would most want {partner} in {choice}"
   },
   {
-    question: "Which would you most want to do until one of us can’t take it anymore?",
+    question: "Which would {player} most want to keep doing until neither can take it anymore?",
     pools: ["activities"],
     count: 3,
-    reveal: "would most want "
+    reveal: "{player} would most want {choice} until neither can take it anymore"
   },
   {
-    question: "Which would you most want me to leave marks on?",
-    pools: ["people", "objects", "outfits"],
+    question: "Where would {player} most want {partner} to leave their mark?",
+    pools: ["bodyParts"],
     count: 3,
-    reveal: "would most want you to leave marks on"
+    reveal: "{player} would most want {partner} to leave a mark on {choice}"
   },
   {
-    question: "Which would you most want to do with the lights on?",
-    pools: ["people", "activities", "outfits"],
+    question: "Which would {player} most want to do with the lights fully on?",
+    pools: ["activities", "outfits", "bodyParts"],
     count: 3,
-    reveal: "would most want to do with the lights on"
+    reveal: "{player} would most want {choice} with the lights on"
+  },
+
+  {
+    question: "Which prop would {player} most want {partner} to bring into the bedroom tonight?",
+    pools: ["props", "food", "wardrobe", "goofy"],
+    count: 3,
+    reveal: "{player} wants {partner} to bring {choice} into the bedroom"
+  },
+  {
+    question: "Which setting makes {player} want to push {partner} straight onto the nearest surface?",
+    pools: ["setting"],
+    count: 3,
+    reveal: "{player} says {choice} brings out their boldest side"
+  },
+  {
+    question: "Which expression on {partner}'s face drives {player} completely wild?",
+    pools: ["expressions"],
+    count: 3,
+    reveal: "{player} says {choice} drives them completely wild"
+  },
+  {
+    question: "Which should {partner} use to tease {player} before getting down to business?",
+    pools: ["props", "food", "goofy"],
+    count: 3,
+    reveal: "{player} wants {partner} to tease them with {choice}"
+  },
+  {
+    question: "Where does {player} want {partner}'s hands to stay pinned tonight?",
+    pools: ["bodyParts", "setting", "food"],
+    count: 3,
+    reveal: "{player} wants {partner}'s hands on {choice}"
+  },
+  {
+    question: "Which outfit does {player} want to rip straight off {partner}?",
+    pools: ["outfits", "wardrobe"],
+    count: 3,
+    reveal: "{player} wants to rip {choice} straight off"
+  },
+  {
+    question: "Which secret fantasy does {player} most want to act out with {partner}?",
+    pools: ["activities", "setting", "props"],
+    count: 3,
+    reveal: "{player}'s pick to act out next is {choice}"
+  },
+  {
+    question: "Which part of {partner} can {player} never get enough of?",
+    pools: ["bodyParts", "expressions"],
+    count: 3,
+    reveal: "{player} can never get enough of {choice}"
+  },
+  {
+    question: "Which bold dare would {player} pick for {partner} right now?",
+    pools: ["activities", "props", "goofy"],
+    count: 3,
+    reveal: "{player}'s bold dare for {partner} is {choice}"
+  },
+  {
+    question: "Which combination would make tonight completely unforgettable for {player}?",
+    pools: ["setting", "activities", "props", "wardrobe"],
+    count: 3,
+    reveal: "{player}'s unforgettable night includes {choice}"
   }
 ]
 };
