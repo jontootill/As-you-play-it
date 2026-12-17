@@ -166,10 +166,10 @@ vanilla: {
     { src: "images/medium/bodyparts/ear-jawline-female.jpeg", gender: "female", label: "{partner}'s ear and jawline" },
     { src: "images/medium/bodyparts/ear-jawline-male.jpeg", gender: "male", label: "{partner}'s ear and jawline" },
     { src: "images/medium/bodyparts/inner-wrist.jpeg", gender: "neutral", label: "{partner}'s wrist and pulse point" },
-    { src: "images/medium/bodyparts/nude-female-back.jpeg", gender: "female", label: "my behind" },
-    { src: "images/medium/bodyparts/nude-male-back.jpeg", gender: "male", label: "my behind" },
-    { src: "images/medium/bodyparts/hairy-male.jpeg", gender: "male", label: "this hairy man" },
-    { src: "images/medium/bodyparts/hairy-female.jpeg", gender: "female", label: "this hairy woman" }
+    { src: "images/medium/bodyparts/nude-female-back.jpeg", gender: "female", label: "{partner}'s behind" },
+    { src: "images/medium/bodyparts/nude-male-back.jpeg", gender: "male", label: "{partner}'s behind" },
+    { src: "images/medium/bodyparts/hairy-male.jpeg", gender: "male", label: "{partner}" },
+    { src: "images/medium/bodyparts/hairy-female.jpeg", gender: "female", label: "{partner}" }
   ],
     
   // Worn sensual & playful outfits
@@ -181,7 +181,7 @@ vanilla: {
     { src: "images/medium/outfits/man-wearing-lingerie.jpeg", gender: "male", label: "{partner} in bold lingerie" },
     { src: "images/medium/outfits/hairy-woman-in-lingerie.jpeg", gender: "female", label: "{partner} in lingerie and full confidence" },
     { src: "images/medium/outfits/silk-robe-female.jpeg", gender: "female", label: "{partner} in a loose silk robe" },
-    { src: "images/medium/outfits/man-wearing-mankini.jpeg", gender: "male", label: "me wearing a mankini" }
+    { src: "images/medium/outfits/man-wearing-mankini.jpeg", gender: "male", label: "{partner} wearing a mankini" }
   ],
 
   // Unworn garments & accessories to put on
@@ -246,19 +246,19 @@ vanilla: {
 
   spicy: {
     expressions: [
-    { src: "images/spicy/expressions/spread-legs-female.jpeg", gender: "female", label: "my open legs" },
-    { src: "images/spicy/expressions/bum-up.jpeg", gender: "neutral", label: "my bum in the air" },
-    { src: "images/spicy/expressions/mouth-ready.jpeg", gender: "female", label: "my open mouth ready" },
-    { src: "images/spicy/expressions/seductive-lying-female.jpeg", gender: "female", label: "me lying seductively" },
-    { src: "images/spicy/expressions/seductive-lying-male.jpeg", gender: "male", label: "me lying seductively" },
-    { src: "images/spicy/expressions/arching-moaning.jpeg", gender: "female", label: "my arched back moaning" },
-    { src: "images/spicy/expressions/small-penis-male.jpeg", gender: "male", label: "this man with a small penis" },
-    { src: "images/spicy/expressions/large-penis-male.jpeg", gender: "male", label: "this man with a large penis" }
+    { src: "images/spicy/expressions/spread-legs-female.jpeg", gender: "female", label: "{partner}'s open legs" },
+    { src: "images/spicy/expressions/bum-up.jpeg", gender: "neutral", label: "{partner}'s bum in the air" },
+    { src: "images/spicy/expressions/mouth-ready.jpeg", gender: "neutral", label: "{partner}'s open mouth ready" },
+    { src: "images/spicy/expressions/seductive-lying-female.jpeg", gender: "male", label: "{partner} lying seductively" },
+    { src: "images/spicy/expressions/seductive-lying-male.jpeg", gender: "female", label: "{partner} lying seductively" },
+    { src: "images/spicy/expressions/arching-moaning.jpeg", gender: "female", label: "{partner}'s arched back moaning" },
+    { src: "images/spicy/expressions/small-penis-male.jpeg", gender: "male", label: "his small penis" },
+    { src: "images/spicy/expressions/large-penis-male.jpeg", gender: "male", label: "his large penis" }
   ],
     outfits: [
-    { src: "images/spicy/outfits/topless-large-breasted-female.jpeg", gender: "female", label: "this topless woman with large breasts" },
-    { src: "images/spicy/outfits/topless-muscular-male.jpeg", gender: "male", label: "this topless muscular man" },
-    { src: "images/spicy/outfits/topless-small-breasted-female.jpeg", gender: "female", label: "this topless woman with small breasts" },
+    { src: "images/spicy/outfits/topless-large-breasted-female.jpeg", gender: "female", label: "her large breasts" },
+    { src: "images/spicy/outfits/topless-muscular-male.jpeg", gender: "male", label: "his topless muscular body" },
+    { src: "images/spicy/outfits/topless-small-breasted-female.jpeg", gender: "female", label: "her topless body" },
     { src: "images/spicy/outfits/woman-wearing-nothing.jpeg", gender: "female", label: "me wearing nothing" },
     { src: "images/spicy/outfits/woman-in-garter-belt.jpeg", gender: "female", label: "{partner} wearing a garter belt" },
     { src: "images/spicy/outfits/woman-wearing-bikini-bottom.jpeg", gender: "female", label: "{partner} only wearing a bikini bottom" },
@@ -295,7 +295,6 @@ vanilla: {
     { src: "images/spicy/props/condom.jpeg", gender: "male", label: "this condom" }
   ],
     activities: [
-    { src: "images/spicy/activities/touching-labia.jpeg", gender: "female", label: "touching my labia" },
     { src: "images/spicy/activities/woman-oral.jpeg", gender: "female", label: "giving oral" },
     { src: "images/spicy/activities/man-oral.jpeg", gender: "male", label: "giving oral" },
     { src: "images/spicy/activities/from-behind.jpeg", gender: "neutral", label: "from behind" },
@@ -303,15 +302,15 @@ vanilla: {
     { src: "images/spicy/activities/riding-face.jpeg", gender: "neutral", label: "riding face" },
     { src: "images/spicy/activities/straddling.jpeg", gender: "neutral", label: "you on top" },
     { src: "images/spicy/activities/against-the-wall.jpeg", gender: "neutral", label: "against the wall" },
-    { src: "images/spicy/activities/tied-up-male.jpeg", gender: "male", label: "being tied up" },
-    { src: "images/spicy/activities/tied-up-female.jpeg", gender: "female", label: "being tied up" },
+    { src: "images/spicy/activities/tied-up-male.jpeg", gender: "female", label: "being tied up" },
+    { src: "images/spicy/activities/tied-up-female.jpeg", gender: "male", label: "being tied up" },
     { src: "images/spicy/activities/spanking.jpeg", gender: "neutral", label: "a good spanking" },
     { src: "images/spicy/activities/rough-doggy.jpeg", gender: "neutral", label: "rough doggy style" },
     { src: "images/spicy/activities/riding-hard.jpeg", gender: "neutral", label: "riding hard" },
     { src: "images/spicy/activities/mutual-touching.jpeg", gender: "neutral", label: "touching and watching" },
-    { src: "images/spicy/activities/holding-penis.jpeg", gender: "male", label: "holding your penis" },
-    { src: "images/spicy/activities/using-a-dildo.jpeg", gender: "female", label: "using your dildo" },
-    { src: "images/spicy/activities/touching-labia.jpeg", gender: "female", label: "touching your labia" }
+    { src: "images/spicy/activities/holding-penis.jpeg", gender: "neutral", label: "holding your penis" },
+    { src: "images/spicy/activities/using-a-dildo.jpeg", gender: "male", label: "using your dildo" },
+    { src: "images/spicy/activities/touching-labia.jpeg", gender: "neutral", label: "touching your labia" }
   ]
   }
 };
@@ -551,7 +550,7 @@ medium: [
     question: "Which would {player} most want to kiss first?",
     pools: ["bodyParts", "expressions"],
     count: 3,
-    reveal: "{player} would most want to kiss {choice} first"
+    reveal: "{player} would most want to kiss {partner}'s {choice} first"
   },
   {
     question: "Which would {player} most want {partner}'s hands on right now?",
@@ -674,10 +673,10 @@ medium: [
   spicy: [
   // ===== ORIGINAL 10 (UPDATED POOLS & PLACEHOLDERS) =====
   {
-    question: "Which would {player} most want {partner}'s mouth on first?",
+    question: "Which would {player} most want to put their mouth on first?",
     pools: ["bodyParts"],
     count: 3,
-    reveal: "{player} would most want {partner}'s mouth on {choice} first"
+    reveal: "{player} would most want to put their mouth on {choice} first"
   },
   {
     question: "Which would {player} most want to do to {partner} right now?",
@@ -722,10 +721,10 @@ medium: [
     reveal: "{player} would most want {choice} until neither can take it anymore"
   },
   {
-    question: "Where would {player} most want {partner} to leave their mark?",
+    question: "Where would {player} most want to leave their mark?",
     pools: ["bodyParts"],
     count: 3,
-    reveal: "{player} would most want {partner} to leave a mark on {choice}"
+    reveal: "{player} would most want to leave a mark on {choice}"
   },
   {
     question: "Which would {player} most want to do with the lights fully on?",
