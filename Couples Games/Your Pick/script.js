@@ -211,7 +211,7 @@ function startPlayerTurn(playerKey) {
   const container = document.getElementById("options-container");
   container.innerHTML = "";
 
-  const heatPools = getPoolsForHeat(currentQuestionHeat);
+  const heatPools = getPoolsForHeat(currentHeat === "mixed" ? "mixed" : currentQuestionHeat);
   const opposite = activePlayer.gender === "male" ? "female" : "male";
   const seenSrc = new Set();
   const otherChoice = playerKey === "p1" ? player2Choice : player1Choice;

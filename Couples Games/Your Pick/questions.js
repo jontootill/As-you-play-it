@@ -198,7 +198,6 @@ vanilla: {
   food: [
     { src: "images/medium/food/chocolate.jpeg", gender: "neutral", label: "this box of dark chocolates" },
     { src: "images/medium/food/ice-cubes.jpeg", gender: "neutral", label: "these melting ice cubes" },
-    { src: "images/medium/food/drizzled-honey.jpeg", gender: "neutral", label: "a jar of warm honey" },
     { src: "images/medium/food/chocolate-strawberries.jpeg", gender: "neutral", label: "chocolate-dipped strawberries" },
     { src: "images/medium/food/ice-cream.jpeg", gender: "neutral", label: "a bowl of fresh ice cream" }
   ],
@@ -247,19 +246,18 @@ vanilla: {
   spicy: {
     expressions: [
     { src: "images/spicy/expressions/spread-legs-female.jpeg", gender: "female", label: "{partner}'s open legs" },
-    { src: "images/spicy/expressions/bum-up.jpeg", gender: "neutral", label: "{partner}'s bum in the air" },
+    { src: "images/spicy/expressions/bum-up.jpeg", gender: "female", label: "{partner}'s bum in the air" },
     { src: "images/spicy/expressions/mouth-ready.jpeg", gender: "neutral", label: "{partner}'s open mouth ready" },
-    { src: "images/spicy/expressions/seductive-lying-female.jpeg", gender: "male", label: "{partner} lying seductively" },
-    { src: "images/spicy/expressions/seductive-lying-male.jpeg", gender: "female", label: "{partner} lying seductively" },
+    { src: "images/spicy/expressions/seductive-lying-female.jpeg", gender: "female", label: "{partner} lying seductively" },
+    { src: "images/spicy/expressions/seductive-lying-male.jpeg", gender: "male", label: "{partner} lying seductively" },
     { src: "images/spicy/expressions/arching-moaning.jpeg", gender: "female", label: "{partner}'s arched back moaning" },
-    { src: "images/spicy/expressions/small-penis-male.jpeg", gender: "male", label: "his small penis" },
-    { src: "images/spicy/expressions/large-penis-male.jpeg", gender: "male", label: "his large penis" }
+    { src: "images/spicy/expressions/small-penis-male.jpeg", gender: "male", label: "{partner}'s small penis" },
+    { src: "images/spicy/expressions/large-penis-male.jpeg", gender: "male", label: "{partner}'s large penis" }
   ],
 
   food: [
     { src: "images/spicy/food/chocolate.jpeg", gender: "neutral", label: "this box of dark chocolates" },
     { src: "images/spicy/food/ice-cubes.jpeg", gender: "neutral", label: "these melting ice cubes" },
-    { src: "images/spicy/food/drizzled-honey.jpeg", gender: "neutral", label: "a jar of warm honey" },
     { src: "images/spicy/food/chocolate-strawberries.jpeg", gender: "neutral", label: "chocolate-dipped strawberries" },
     { src: "images/spicy/food/ice-cream.jpeg", gender: "neutral", label: "a bowl of fresh ice cream" },
     { src: "images/spicy/food/banana.jpeg", gender: "neutral", label: "this banana" },
@@ -270,25 +268,25 @@ vanilla: {
   ],
 
     outfits: [
-    { src: "images/spicy/outfits/topless-large-breasted-female.jpeg", gender: "female", label: "her large breasts" },
-    { src: "images/spicy/outfits/topless-muscular-male.jpeg", gender: "male", label: "his topless muscular body" },
-    { src: "images/spicy/outfits/topless-small-breasted-female.jpeg", gender: "female", label: "her topless body" },
-    { src: "images/spicy/outfits/woman-wearing-nothing.jpeg", gender: "female", label: "me wearing nothing" },
+    { src: "images/spicy/outfits/topless-large-breasted-female.jpeg", gender: "female", label: "{partner}'s large breasts" },
+    { src: "images/spicy/outfits/topless-muscular-male.jpeg", gender: "male", label: "{partner}'s topless muscular body" },
+    { src: "images/spicy/outfits/topless-small-breasted-female.jpeg", gender: "female", label: "{partner}'s topless body" },
+    { src: "images/spicy/outfits/woman-wearing-nothing.jpeg", gender: "female", label: "{player} wearing nothing" },
     { src: "images/spicy/outfits/woman-in-garter-belt.jpeg", gender: "female", label: "{partner} wearing a garter belt" },
     { src: "images/spicy/outfits/woman-wearing-bikini-bottom.jpeg", gender: "female", label: "{partner} only wearing a bikini bottom" },
     { src: "images/spicy/outfits/man-wearing-jockstrap.jpeg", gender: "male", label: "{partner} wearing a jockstrap" },
     { src: "images/spicy/outfits/female-collar.jpeg", gender: "female", label: "{partner} wearing a a collar" },
     { src: "images/spicy/outfits/male-harness.jpeg", gender: "male", label: "{partner} wearing a harness" },
-    { src: "images/spicy/outfits/man-wearing-nothing.jpeg", gender: "male", label: "me wearing nothing" }
+    { src: "images/spicy/outfits/man-wearing-nothing.jpeg", gender: "male", label: "{player} wearing nothing" }
   ],
     bodyparts: [
-    { src: "images/spicy/bodyparts/rock-hard-penis.jpeg", gender: "male", label: "my rock hard penis" },
+    { src: "images/spicy/bodyparts/rock-hard-penis.jpeg", gender: "male", label: "{player}'s rock hard penis" },
     { src: "images/spicy/bodyparts/nipples.jpeg", gender: "female", label: "{player}'s nipples" },
     { src: "images/spicy/bodyparts/swollen-clitoris.jpeg", gender: "female", label: "{player}'s swollen clitoris" },
     { src: "images/spicy/bodyparts/female-bumhole.jpeg", gender: "female", label: "{player}'s tight bumhole" },
     { src: "images/spicy/bodyparts/male-bumhole.jpeg", gender: "male", label: "{player}'s tight bumhole" },
     { src: "images/spicy/bodyparts/full-balls.jpeg", gender: "male", label: "{player}'s full balls" },
-    { src: "images/spicy/bodyparts/wet-vagina.jpeg", gender: "female", label: "my wet vagina" },
+    { src: "images/spicy/bodyparts/wet-vagina.jpeg", gender: "female", label: "{player}'s wet vagina" },
   ],
     wardrobe: [
     { src: "images/spicy/wardrobe/silk-bow.jpeg", gender: "neutral", label: "this silk bow" },
@@ -312,7 +310,7 @@ vanilla: {
     { src: "images/spicy/activities/woman-oral.jpeg", gender: "female", label: "giving {partner} oral" },
     { src: "images/spicy/activities/man-oral.jpeg", gender: "male", label: "giving {partner} oral" },
     { src: "images/spicy/activities/from-behind.jpeg", gender: "neutral", label: "from behind" },
-    { src: "images/spicy/activities/anal.jpeg", gender: "neutral", label: "giving {partner} anal" },
+    { src: "images/spicy/activities/anal.jpeg", gender: "male", label: "giving {partner} anal" },
     { src: "images/spicy/activities/anal.jpeg", gender: "neutral", label: "receiving anal from {partner}" },
     { src: "images/spicy/activities/riding-face.jpeg", gender: "neutral", label: "riding {partner}'s face" },
     { src: "images/spicy/activities/straddling.jpeg", gender: "neutral", label: "straddling {partner}" },

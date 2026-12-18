@@ -404,3 +404,44 @@ h1 {
 .home-link:hover {
   color: var(--ink-primary);
 }
+.heat-selector {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.heat-btn {
+  padding: 0.7rem 1rem;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  border-radius: 10px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.heat-btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(0, 0, 0, 0.28);
+}
+
+.heat-btn.active {
+  background: #2b2623;
+  color: #fff;
+  border-color: #2b2623;
+  box-shadow: 0 4px 12px rgba(43, 38, 35, 0.18);
+}
+
+/* Distinct styling for Mixed so it reads as a blend of all levels */
+.heat-btn--mixed {
+  border-style: dashed;
+}
+
+.heat-btn--mixed.active {
+  border-style: solid;
+  background: linear-gradient(135deg, #c97b63 0%, #8c3b3b 100%);
+  border-color: transparent;
+  color: #fff;
+}
