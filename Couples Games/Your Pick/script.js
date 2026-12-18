@@ -82,7 +82,7 @@ function mergePoolSources(...sources) {
 
 // - vanilla: only vanilla
 // - medium: only medium
-// - spicy: medium + spicy combined
+// - spicy: only spicy
 // - mixed: all levels combined
 function getPoolsForHeat(heat) {
   const v = imagePools.vanilla || {};
@@ -93,7 +93,16 @@ function getPoolsForHeat(heat) {
   if (heat === "medium") return mergePoolSources(m);
   if (heat === "mixed") return mergePoolSources(v, m, s);
 
-  return mergePoolSources(m, s);
+  return mergePoolSources(s);
+}
+
+function shuffleArray(items) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
 }
 
 function formatText(template, { playerName, partnerName, choiceText = "" }) {
@@ -205,14 +214,12 @@ function startPlayerTurn(playerKey) {
   const heatPools = getPoolsForHeat(currentQuestionHeat);
   const opposite = activePlayer.gender === "male" ? "female" : "male";
   const seenSrc = new Set();
-  const otherChoiceSrc =
-    playerKey === "p1" ? player2Choice?.src : player1Choice?.src;
+  const otherChoice = playerKey === "p1" ? player2Choice : player1Choice;
 
-  function collectValidFromPool(poolName, skipSrc = null) {
+  function collectValidFromPool(poolName) {
     const rawList = Array.isArray(heatPools[poolName]) ? heatPools[poolName] : [];
     return rawList.filter(img => {
       if (!img || !img.src || seenSrc.has(img.src)) return false;
-      if (skipSrc && img.src === skipSrc) return false;
       const genderOk = img.gender === opposite || img.gender === "neutral";
       if (!genderOk) return false;
       seenSrc.add(img.src);
@@ -222,26 +229,17 @@ function startPlayerTurn(playerKey) {
 
   const targetCount = currentQuestion.count || 3;
 
-  // 1. Prefer unused images from the question's pools (excluding partner's already-picked image first)
+  // 1. Collect unique valid images from the question's pools (including partner's choice if compatible)
   let candidateImages = [];
   (currentQuestion.pools || []).forEach(poolName => {
-    candidateImages = candidateImages.concat(collectValidFromPool(poolName, otherChoiceSrc));
+    candidateImages = candidateImages.concat(collectValidFromPool(poolName));
   });
 
   // 2. Top up from other populated pools if needed
   if (candidateImages.length < targetCount) {
     ALL_POOL_KEYS.forEach(poolName => {
       if (candidateImages.length < targetCount) {
-        candidateImages = candidateImages.concat(collectValidFromPool(poolName, otherChoiceSrc));
-      }
-    });
-  }
-
-  // 3. If still short (e.g., very small pool), allow the other player's picked image as a fallback
-  if (candidateImages.length < targetCount && otherChoiceSrc) {
-    (currentQuestion.pools || []).forEach(poolName => {
-      if (candidateImages.length < targetCount) {
-        candidateImages = candidateImages.concat(collectValidFromPool(poolName, null));
+        candidateImages = candidateImages.concat(collectValidFromPool(poolName));
       }
     });
   }
@@ -251,8 +249,23 @@ function startPlayerTurn(playerKey) {
     return;
   }
 
-  const shuffled = [...candidateImages].sort(() => Math.random() - 0.5);
-  const selected = shuffled.slice(0, targetCount);
+  // 3. Deal cards, keeping partner's choice in the hand when it matches active player's gender filter
+  let selected = [];
+  const otherMatchesGender =
+    otherChoice &&
+    (otherChoice.gender === opposite || otherChoice.gender === "neutral");
+
+  if (otherMatchesGender && targetCount > 0) {
+    const matchingOther = candidateImages.find(img => img.src === otherChoice.src);
+    if (matchingOther) {
+      selected.push(matchingOther);
+    }
+  }
+
+  const remaining = shuffleArray(
+    candidateImages.filter(img => !selected.some(s => s.src === img.src))
+  );
+  selected = shuffleArray(selected.concat(remaining.slice(0, Math.max(0, targetCount - selected.length))));
 
   selected.forEach(img => {
     const formattedLabel = formatText(img.label, {

@@ -255,6 +255,20 @@ vanilla: {
     { src: "images/spicy/expressions/small-penis-male.jpeg", gender: "male", label: "his small penis" },
     { src: "images/spicy/expressions/large-penis-male.jpeg", gender: "male", label: "his large penis" }
   ],
+
+  food: [
+    { src: "images/spicy/food/chocolate.jpeg", gender: "neutral", label: "this box of dark chocolates" },
+    { src: "images/spicy/food/ice-cubes.jpeg", gender: "neutral", label: "these melting ice cubes" },
+    { src: "images/spicy/food/drizzled-honey.jpeg", gender: "neutral", label: "a jar of warm honey" },
+    { src: "images/spicy/food/chocolate-strawberries.jpeg", gender: "neutral", label: "chocolate-dipped strawberries" },
+    { src: "images/spicy/food/ice-cream.jpeg", gender: "neutral", label: "a bowl of fresh ice cream" },
+    { src: "images/spicy/food/banana.jpeg", gender: "neutral", label: "this banana" },
+    { src: "images/spicy/food/cucumber.jpeg", gender: "neutral", label: "this cucumber" },
+    { src: "images/spicy/food/strawberries-cream.jpeg", gender: "neutral", label: "fresh strawberries and cream" },
+    { src: "images/spicy/food/croissants-jam.jpeg", gender: "neutral", label: "warm croissants and jam" },
+    { src: "images/spicy/food/chocolate-brownies.jpeg", gender: "neutral", label: "warm chocolate brownies" }
+  ],
+
     outfits: [
     { src: "images/spicy/outfits/topless-large-breasted-female.jpeg", gender: "female", label: "her large breasts" },
     { src: "images/spicy/outfits/topless-muscular-male.jpeg", gender: "male", label: "his topless muscular body" },
