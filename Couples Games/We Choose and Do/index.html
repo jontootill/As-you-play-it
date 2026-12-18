@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>We Choose and Do</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+
+</head>
+<body>
+  <main class="chamber-frame">
+    <div class="top-bar">
+      <a class="back-link" href="../index.html">← Collection</a>
+      <div class="top-actions">
+        <button class="pill-btn" id="openBoundariesBtn" type="button">Boundaries</button>
+        <button class="pill-btn" id="resetSessionBtn" type="button">New Session</button>
+      </div>
+    </div>
+
+    <header class="chamber-header">
+      <p class="eyebrow">Directed Intimacy • Beat Builder</p>
+      <h1>We Choose and Do</h1>
+      <div class="ornament"><span></span><span class="symbol">❖</span><span></span></div>
+      <p class="subtitle">Lock the room and twist once, draft beats with a single veto, then follow the cues.</p>
+    </header>
+
+    <div id="statusBanner" class="status-banner hidden" role="status"></div>
+
+    <nav class="step-strip" aria-label="Game stages">
+      <div class="step-chip active" data-step="setup">1. Setup</div>
+      <div class="step-chip" data-step="draft">2. Draft</div>
+      <div class="step-chip" data-step="veto">3. Veto</div>
+      <div class="step-chip" data-step="play">4. Play</div>
+    </nav>
+
+    <!-- STEP 1: SETUP -->
+    <section id="view-setup" class="section-card">
+      <h2>Session Length</h2>
+      <p class="muted-dark">Fewer beats keep things brisk; more beats leave room for unhurried builds.</p>
+      <div id="presetGrid" class="preset-grid"></div>
+
+      <h2>Lock the Room</h2>
+      <p class="muted-dark">One setting for the whole session so you never relocate mid-flow.</p>
+      <div id="settingGrid" class="setting-grid"></div>
+
+      <h2>Session Twist (Modifier)</h2>
+      <p class="muted-dark">Filter by group or shuffle a short hand. "None" is always available.</p>
+      <div id="modifierControls"></div>
+      <div id="modifierGrid" class="stack-list"></div>
+
+      <button id="startDraftBtn" class="btn-primary" type="button" disabled>Begin Alternating Draft →</button>
+    </section>
+
+    <!-- BOUNDARIES VIEW -->
+    <section id="view-boundaries" class="section-card hidden">
+      <h2>Boundaries Checklist</h2>
+      <p class="muted-dark">Untick anything that is a hard no. Saved automatically on this device.</p>
+      <div id="boundaryList"></div>
+      <button id="saveBoundariesBtn" class="btn-primary" type="button">Save Boundaries</button>
+    </section>
+
+    <!-- STEP 2: TAP-TO-RANK DRAFT -->
+    <section id="view-draft" class="section-card hidden">
+      <span class="beat-meta" id="draftMeta">Beat 1 • Player A</span>
+      <h2 id="draftHeading">Rank your Top 3 Actions</h2>
+      <p class="muted-dark">Up to 5 options shown. Tap to rank 1, 2, 3; tap again to clear.</p>
+      <div id="draftOptions" class="stack-list"></div>
+      <button id="confirmDraftBtn" class="btn-primary" type="button" disabled>Lock Top 3 →</button>
+    </section>
+
+    <!-- STEP 3: VETO FALLBACK -->
+    <section id="view-veto" class="section-card hidden">
+      <span class="beat-meta" id="vetoMeta">Reveal &amp; Single Veto</span>
+      <h2>Review the Beat</h2>
+      <p class="muted-dark">1 veto per category per beat—vetoing #1 steps straight to #2.</p>
+      <div id="vetoList"></div>
+      <div class="play-actions">
+        <button id="finalizeBeatBtn" class="btn-primary" type="button">Confirm Beat →</button>
+      </div>
+    </section>
+
+    <!-- STEP 4: PLAY MODE -->
+    <section id="view-play" class="section-card hidden">
+      <span class="beat-meta" id="playMeta">Beat 1 of 3</span>
+
+      <div class="play-hero">
+        <div class="play-hero-label">Do This Now</div>
+        <p class="play-hero-text" id="playAction"></p>
+      </div>
+
+      <div class="play-subgrid">
+        <div class="play-subbox">
+          <div class="reveal-label">Room</div>
+          <div id="playSetting"></div>
+        </div>
+        <div class="play-subbox">
+          <div class="reveal-label">Session Twist</div>
+          <div id="playModifier"></div>
+        </div>
+        <div class="play-subbox">
+          <div class="reveal-label">Move On When</div>
+          <div id="playMilestone"></div>
+        </div>
+      </div>
+
+      <div class="play-actions">
+        <button id="nextBeatBtn" class="btn-primary" type="button">Next Beat →</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

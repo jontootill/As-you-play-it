@@ -1,0 +1,582 @@
+{
+  "meta": {
+    "version": "1.1",
+    "mode": "directed_intimacy",
+
+    "session_presets": {
+      "quick": { "label": "Quick (10–15 min)", "tiers": [1, 3] },
+      "standard": { "label": "Standard (25–30 min)", "tiers": [1, 2, 3] },
+      "long": { "label": "Long / Unhurried (45+ min)", "tiers": [1, 2, 2, 3] }
+    }
+  },
+  
+  "modifier_groups": [
+      "Physical & Touch",
+      "Sensory & Visual",
+      "Verbal & Power",
+      "Bondage & Restraint",
+      "Impact & Sensation",
+      "Toys & Props",
+      "Pacing & Focus",
+      "Intensity & Edge"
+    ],
+
+  "boundaries": [
+    { "tag": "kissing", "group": "Physical & Touch", "label": "Kissing (mouth, neck, body)" },
+    { "tag": "manual_stimulation", "group": "Physical & Touch", "label": "Hand stimulation (giving or receiving)" },
+    { "tag": "oral", "group": "Physical & Touch", "label": "Oral sex (giving or receiving)" },
+    { "tag": "vaginal", "group": "Physical & Touch", "label": "Vaginal penetration" },
+    { "tag": "anal", "group": "Physical & Touch", "label": "Anal penetration (giving or receiving)" },
+    { "tag": "prostate", "group": "Physical & Touch", "label": "Prostate play" },
+    { "tag": "nipple_play", "group": "Physical & Touch", "label": "Nipple and breast play" },
+    { "tag": "hair_pulling", "group": "Physical & Touch", "label": "Hair pulling" },
+    { "tag": "biting_scratching", "group": "Physical & Touch", "label": "Biting or scratching" },
+
+    { "tag": "blindfold", "group": "Sensory & Visual", "label": "Blindfolds, eyes closed, or pitch dark" },
+    { "tag": "sensory_props", "group": "Sensory & Visual", "label": "Light textures (feathers, silk, fingertips)" },
+    { "tag": "mirror", "group": "Sensory & Visual", "label": "Mirror view or watching yourselves" },
+    { "tag": "sensory_deprivation", "group": "Sensory & Visual", "label": "Sensory deprivation (blindfold + earplugs + gag)" },
+
+    { "tag": "verbal_guidance", "group": "Verbal & Power", "label": "Talking, whispering, or asking permission" },
+    { "tag": "silence", "group": "Verbal & Power", "label": "Silent / no-talking rounds" },
+    { "tag": "praise", "group": "Verbal & Power", "label": "Praise and positive verbal attention" },
+    { "tag": "power_dynamic", "group": "Verbal & Power", "label": "Leading, role reversal, or red/green light control" },
+    
+    { "tag": "light_restraint", "group": "Bondage & Restraint", "label": "Held wrists or light ties" },
+    { "tag": "cuffs", "group": "Bondage & Restraint", "label": "Cuffs, soft restraints, or zip ties" },
+    
+    { "tag": "spanking", "group": "Impact & Sensation", "label": "Hand spanking" },
+    { "tag": "nipple_clamps", "group": "Impact & Sensation", "label": "Nipple clamps or suction" },
+
+    { "tag": "toys", "group": "Toys & Props", "label": "Sex toys in general" },
+    { "tag": "vibrators", "group": "Toys & Props", "label": "Vibrators (external or internal)" },
+    { "tag": "dildos", "group": "Toys & Props", "label": "Dildos or strap-ons" },
+    { "tag": "anal_toys", "group": "Toys & Props", "label": "Anal plugs, beads, or prostate toys" },
+    { "tag": "penis_rings", "group": "Toys & Props", "label": "Penis rings" },
+    { "tag": "lube_oil", "group": "Toys & Props", "label": "Massage oil or lube" },
+
+    { "tag": "one_sided", "group": "Pacing & Focus", "label": "One-sided focus before switching" },
+    { "tag": "edging", "group": "Pacing & Focus", "label": "Build-up and pause (edging / stop-and-go)" },
+    { "tag": "orgasm_control", "group": "Pacing & Focus", "label": "Orgasm control or denial" },
+    { "tag": "forced_orgasm", "group": "Pacing & Focus", "label": "Forced or overstimulated orgasms" },
+    { "tag": "clothing_play", "group": "Pacing & Focus", "label": "Partial clothing or shifting layers" },
+    { "tag": "teasing", "group": "Pacing & Focus", "label": "Extended teasing and denial" },
+
+    { "tag": "recording", "group": "Intensity & Edge", "label": "Photos or video (private use only)" }
+    ],
+
+  "items": [
+    {
+      "id": "set_bed_dim",
+      "category": "setting",
+      "tier": 1,
+      "locations": ["bed"],
+      "label": "Bed — dim lighting, plenty of pillows",
+      "boundary_tag": null
+    },
+    {
+      "id": "set_bed_edge",
+      "category": "setting",
+      "tier": 2,
+      "locations": ["bed"],
+      "label": "Edge of the bed — one seated/kneeling, one standing or kneeling",
+      "boundary_tag": null
+    },
+    {
+      "id": "set_couch",
+      "category": "setting",
+      "tier": 2,
+      "locations": ["couch"],
+      "label": "Sofa / couch — close quarters, angled seating",
+      "boundary_tag": null
+    },
+    {
+      "id": "set_floor_blanket",
+      "category": "setting",
+      "tier": 2,
+      "locations": ["floor"],
+      "label": "Floor on a thick blanket/mat — open space, low angle",
+      "boundary_tag": null
+    },
+    {
+      "id": "set_shower",
+      "category": "setting",
+      "tier": 2,
+      "locations": ["shower"],
+      "label": "Shower — warm water, standing close",
+      "boundary_tag": null
+    },
+    
+    {
+      "id": "mod_blindfold",
+      "category": "modifier",
+      "tier": 1,
+      "group": "Sensory & Visual",
+      "locations": ["anywhere"],
+      "label": "Blindfold on one partner — no peeking until the beat ends",
+      "boundary_tag": "blindfold"
+    },
+    {
+      "id": "mod_pitch_dark",
+      "category": "modifier",
+      "tier": 1,
+      "group": "Sensory & Visual",
+      "locations": ["bed", "floor", "couch"],
+      "label": "Pitch black — rely on touch, sound, and breath",
+      "boundary_tag": "blindfold"
+    },
+    {
+      "id": "mod_slow_mo",
+      "category": "modifier",
+      "tier": 1,
+      "group": "Pacing & Focus",
+      "locations": ["anywhere"],
+      "label": "Half-speed motion — exaggerate every approach and release",
+      "boundary_tag": null
+    },
+    {
+      "id": "mod_sync_breath",
+      "category": "modifier",
+      "tier": 1,
+      "group": "Pacing & Focus",
+      "locations": ["anywhere"],
+      "label": "Synchronized breathing — match pace before escalating",
+      "boundary_tag": null
+    },
+    {
+      "id": "mod_clothing_shift",
+      "category": "modifier",
+      "tier": 1,
+      "group": "Physical & Touch",
+      "locations": ["bed", "couch", "floor", "counter"],
+      "label": "Keep select layers on — push or unzip rather than fully stripping",
+      "boundary_tag": "clothing_play"
+    },
+    {
+      "id": "mod_no_hands_giver",
+      "category": "modifier",
+      "tier": 2,
+      "group": "Physical & Touch",
+      "locations": ["anywhere"],
+      "label": "Hands behind back for the active partner — mouth and body only",
+      "boundary_tag": null
+    },
+    {
+      "id": "mod_one_sided",
+      "category": "modifier",
+      "tier": 2,
+      "group": "Pacing & Focus",
+      "locations": ["anywhere"],
+      "label": "Purely one-sided spotlight — zero swapping mid-beat",
+      "boundary_tag": "one_sided"
+    },
+    {
+      "id": "mod_whisper_lead",
+      "category": "modifier",
+      "tier": 2,
+      "group": "Verbal & Power",
+      "locations": ["anywhere"],
+      "label": "Whisper what you want next right before you do it",
+      "boundary_tag": "verbal_guidance"
+    },
+    {
+      "id": "mod_silent_beat",
+      "category": "modifier",
+      "tier": 2,
+      "group": "Verbal & Power",
+      "locations": ["anywhere"],
+      "label": "Strict silence — guide only with touch, posture, and breath",
+      "boundary_tag": "silence"
+    },
+    {
+      "id": "mod_temp_play",
+      "category": "modifier",
+      "tier": 2,
+      "group": "Impact & Sensation",
+      "locations": ["bed", "couch", "floor"],
+      "label": "Temperature contrast — warm hands/oil or cool touch",
+      "boundary_tag": "temperature"
+    },
+    {
+      "id": "mod_mirror_view",
+      "category": "modifier",
+      "tier": 2,
+      "group": "Sensory & Visual",
+      "locations": ["bed", "floor"],
+      "label": "Angle toward a mirror so you can watch each other",
+      "boundary_tag": "mirror"
+    },
+    {
+      "id": "mod_edging",
+      "category": "modifier",
+      "tier": 3,
+      "group": "Intensity & Edge",
+      "locations": ["anywhere"],
+      "label": "Stop-and-go build — ease right back whenever intensity peaks",
+      "boundary_tag": "edging"
+    },
+    {
+      "id": "mod_wrist_hold",
+      "category": "modifier",
+      "tier": 3,
+      "group": "Bondage & Restraint",
+      "locations": ["bed", "couch", "floor"],
+      "label": "Gentle wrist hold or soft tie — receiver stays put",
+      "boundary_tag": "restraint"
+    },
+    {
+      "id": "mod_toy_layer",
+      "category": "modifier",
+      "tier": 3,
+      "group": "Toys & Props",
+      "locations": ["bed", "couch", "floor", "shower"],
+      "label": "Bring a toy into the mix",
+      "boundary_tag": "toys"
+    },
+
+
+
+
+    {
+      "id": "act_t1_slow_mouth",
+      "category": "action",
+      "tier": 1,
+      "locations": ["anywhere"],
+      "label": "Slow-burn mouth work — deep kissing alternating soft lip-grazing with pauses to hold eye contact",
+      "boundary_tag": null
+    },
+    {
+      "id": "act_t1_jaw_ear",
+      "category": "action",
+      "tier": 1,
+      "locations": ["anywhere"],
+      "label": "Jaw-to-ear trail — kissing along the jawline, earlobes, and hairline above the shoulders",
+      "boundary_tag": null
+    },
+    {
+      "id": "act_t1_neck_breath",
+      "category": "action",
+      "tier": 1,
+      "locations": ["anywhere"],
+      "label": "Back-of-neck breath — warm breath and light mouth-hovering across the nape and upper traps",
+      "boundary_tag": null
+    },
+    {
+      "id": "act_t1_shoulder_knead",
+      "category": "action",
+      "tier": 1,
+      "locations": ["bed", "couch", "floor"],
+      "label": "Broad shoulder knead — firm, unhurried massage across shoulders and upper back with heels of hands",
+      "boundary_tag": null
+    },
+    {
+      "id": "act_t1_deep_kiss",
+      "category": "action",
+      "tier": 1,
+      "locations": ["anywhere"],
+      "label": "Deep intimate kissing — slow, lingering mouth-to-mouth connection with hands framing face or waist",
+      "boundary_tag": null
+    },
+    {
+      "id": "act_t1_clothed_rock",
+      "category": "action",
+      "tier": 1,
+      "locations": ["bed", "couch", "floor"],
+      "label": "Clothed hip & thigh rock — slow, rhythmic grinding with layers still on",
+      "boundary_tag": "clothing_play"
+    },
+    {
+      "id": "act_t1_outer_thigh",
+      "category": "action",
+      "tier": 1,
+      "locations": ["anywhere"],
+      "label": "Outer-thigh brush — slow palm sweeps along the outside of the thighs up to the hip",
+      "boundary_tag": null
+    },
+    {
+      "id": "act_t1_collar_kiss",
+      "category": "action",
+      "tier": 1,
+      "locations": ["anywhere"],
+      "label": "Collarbone kiss map — tracing kisses along both collarbones and the hollow of the throat",
+      "boundary_tag": null
+    },
+    {
+      "id": "act_t1_back_oil",
+      "category": "action",
+      "tier": 1,
+      "locations": ["bed", "couch", "floor"],
+      "label": "Upper-back oil glide — slow, sweeping massage across shoulder blades and mid-back",
+      "boundary_tag": "lube_oil"
+    },
+    {
+      "id": "act_t1_lip_hover",
+      "category": "action",
+      "tier": 1,
+      "locations": ["anywhere"],
+      "label": "Lip-hover tease — holding close enough to share warmth and breath, brushing mouths every few seconds",
+      "boundary_tag": null
+    },
+
+    {
+      "id": "act_t2_chest_press",
+      "category": "action",
+      "tier": 2,
+      "locations": ["anywhere"],
+      "label": "Chest-to-chest press — bare skin-on-skin contact across chest and shoulders with slow shifting weight",
+      "boundary_tag": null
+    },
+    {
+      "id": "act_t2_nipple_tease",
+      "category": "action",
+      "tier": 2,
+      "locations": ["anywhere"],
+      "label": "Nipple tease & pause — focused brushing, circling, or light pinching, backing off as sensitivity spikes",
+      "boundary_tag": "chest_nipple"
+    },
+    {
+      "id": "act_t2_oral_chest",
+      "category": "action",
+      "tier": 2,
+      "locations": ["anywhere"],
+      "label": "Oral chest & nipple sweep — unhurried mouth and tongue work across collarbones, chest, and nipples",
+      "boundary_tag": "oral_focus"
+    },
+    {
+      "id": "act_t2_inner_thigh",
+      "category": "action",
+      "tier": 2,
+      "locations": ["anywhere"],
+      "label": "Inner-thigh kiss & graze — kissing and light fingertips working up the inside of the thighs",
+      "boundary_tag": null
+    },
+    {
+      "id": "act_t2_oral_tease_release",
+      "category": "action",
+      "tier": 2,
+      "locations": ["bed", "couch", "floor", "shower"],
+      "label": "Oral tease-and-release — deliberate oral focus that builds momentum, then steps back to breath or hips",
+      "boundary_tag": "oral_focus"
+    },
+    {
+      "id": "act_t2_oral_rhythm_swap",
+      "category": "action",
+      "tier": 2,
+      "locations": ["bed", "couch", "floor", "shower"],
+      "label": "Rhythm-swap oral — alternating slow, broad oral strokes with tighter, steadier cadence",
+      "boundary_tag": "oral_focus"
+    },
+    {
+      "id": "act_t2_oral_tip_focus",
+      "category": "action",
+      "tier": 2,
+      "locations": ["bed", "couch", "floor", "shower"],
+      "label": "Oral tip & crown focus — concentrating specifically on the most sensitive spot with controlled pressure",
+      "boundary_tag": "oral_focus"
+    },
+    {
+      "id": "act_t2_guided_handoff",
+      "category": "action",
+      "tier": 2,
+      "locations": ["anywhere"],
+      "label": "Guided-pace handoff — receiver guides hand speed and pressure across chest, hips, or inner thighs",
+      "boundary_tag": "manual_focus"
+    },
+    {
+      "id": "act_t2_bare_grind",
+      "category": "action",
+      "tier": 2,
+      "locations": ["bed", "couch", "floor"],
+      "label": "Bare close-grind — skin-to-skin grinding aimed at raising heat without rushing to entry",
+      "boundary_tag": null
+    },
+    {
+      "id": "act_t2_thigh_breath",
+      "category": "action",
+      "tier": 2,
+      "locations": ["bed", "couch", "floor"],
+      "label": "Thigh-frame + breath — holding hips or thighs firmly while alternating warm exhales and mouth contact",
+      "boundary_tag": "oral_focus"
+    },
+
+    {
+      "id": "act_t3_deep_cadence",
+      "category": "action",
+      "tier": 3,
+      "locations": ["bed", "couch", "floor"],
+      "label": "Sustained deep cadence — steady penetrative angle focused on depth and control until just before the brink",
+      "boundary_tag": "penetrative"
+    },
+    {
+      "id": "act_t3_two_angles",
+      "category": "action",
+      "tier": 3,
+      "locations": ["bed", "couch", "floor", "counter", "shower"],
+      "label": "Two-angle climb — shifting deliberately between two strong angles to keep heat rising",
+      "boundary_tag": "penetrative"
+    },
+    {
+      "id": "act_t3_oral_brink",
+      "category": "action",
+      "tier": 3,
+      "locations": ["bed", "couch", "floor", "shower"],
+      "label": "Brink-hold oral — sustained, high-focus oral pacing pushed right up to the edge, then eased to a hold",
+      "boundary_tag": "oral_focus"
+    },
+    {
+      "id": "act_t3_oral_tempo_lock",
+      "category": "action",
+      "tier": 3,
+      "locations": ["bed", "couch", "floor", "shower"],
+      "label": "Oral tempo-lock — fast, steady oral rhythm held deliberately until a cue to pause or switch",
+      "boundary_tag": "oral_focus"
+    },
+    {
+      "id": "act_t3_oral_nipple_alt",
+      "category": "action",
+      "tier": 3,
+      "locations": ["bed", "couch", "floor"],
+      "label": "Oral + nipple alternation — trading focused oral attention between primary area and chest to hold tension",
+      "boundary_tag": "oral_focus"
+    },
+    {
+      "id": "act_t3_chest_pinned",
+      "category": "action",
+      "tier": 3,
+      "locations": ["bed", "couch", "floor"],
+      "label": "Chest-pinned tension — close, commanding posture with firm chest/hip contact and slow exhale cues",
+      "boundary_tag": "penetrative"
+    },
+    {
+      "id": "act_t3_stop_at_brink",
+      "category": "action",
+      "tier": 3,
+      "locations": ["anywhere"],
+      "label": "Stop-at-the-brink hold — pushing pace right up to the edge, then freezing or dropping to still contact",
+      "boundary_tag": "edging"
+    },
+    {
+      "id": "act_t3_edge_framing",
+      "category": "action",
+      "tier": 3,
+      "locations": ["bed", "couch", "floor", "counter"],
+      "label": "Edge-of-reach framing — holding a deep, high-friction angle right at the threshold without speeding up",
+      "boundary_tag": "penetrative"
+    },
+    {
+      "id": "act_t3_dual_channel",
+      "category": "action",
+      "tier": 3,
+      "locations": ["bed", "couch", "floor", "shower"],
+      "label": "Dual-channel build — pairing oral or chest focus with a steady hand or toy layer before calling a pause",
+      "boundary_tag": "toys"
+    },
+    {
+      "id": "act_t3_threshold_hover",
+      "category": "action",
+      "tier": 3,
+      "locations": ["anywhere"],
+      "label": "Threshold hover — staying right at the highest-tension beat until both partners agree how to land it",
+      "boundary_tag": "edging"
+    },
+
+
+
+    {
+    "id": "mile_breath_shift",
+    "category": "milestone",
+    "tiers": [2, 3],
+    "locations": ["anywhere"],
+    "label": "Until both of you shift from normal chatter into slower, deeper breaths",
+    "boundary_tag": null
+  },
+  {
+    "id": "mile_eye_breath",
+    "category": "milestone",
+    "tiers": [1, 2, 3],
+    "locations": ["anywhere"],
+    "label": "Until you share eye contact and three slow breaths together",
+    "boundary_tag": null
+  },
+  {
+    "id": "mile_receiver_cue_tap",
+    "category": "milestone",
+    "tiers": [1, 2, 3],
+    "locations": ["anywhere"],
+    "label": "Until the receiving partner gives two light taps or a firm squeeze to move on",
+    "boundary_tag": null
+  },
+  {
+    "id": "mile_mutual_nod",
+    "category": "milestone",
+    "tiers": [1, 2, 3],
+    "locations": ["anywhere"],
+    "label": "Until both partners share a clear non-verbal nod to advance",
+    "boundary_tag": null
+  },
+  {
+    "id": "mile_one_word_cue",
+    "category": "milestone",
+    "tiers": [1, 2, 3],
+    "locations": ["anywhere"],
+    "label": "Until the receiving partner says a quiet cue ('more', 'stay', or 'next')",
+    "boundary_tag": "verbal_guidance"
+  },
+  {
+    "id": "mile_whisper_next",
+    "category": "milestone",
+    "tiers": [1, 2, 3],
+    "locations": ["anywhere"],
+    "label": "Until one partner whispers what they're ready for next",
+    "boundary_tag": "verbal_guidance"
+  },
+  {
+    "id": "mile_five_cycles",
+    "category": "milestone",
+    "tiers": [2, 3],
+    "locations": ["anywhere"],
+    "label": "Until you complete five unhurried cycles without rushing the turnarounds",
+    "boundary_tag": null
+  },
+  {
+    "id": "mile_two_angles",
+    "category": "milestone",
+    "tiers": [2, 3],
+    "locations": ["anywhere"],
+    "label": "Until you've tested two distinct angles or rhythms",
+    "boundary_tag": null
+  },
+  {
+    "id": "mile_tension_reset",
+    "category": "milestone",
+    "tiers": [2, 3],
+    "locations": ["anywhere"],
+    "label": "Until intensity builds, eases back for two breaths, and both lean back in",
+    "boundary_tag": null
+  },
+  {
+    "id": "mile_sync_exhale",
+    "category": "milestone",
+    "tiers": [2, 3],
+    "locations": ["anywhere"],
+    "label": "Until you share one long, ragged exhale together at peak tension",
+    "boundary_tag": null
+  },
+  {
+    "id": "mile_check_in_word",
+    "category": "milestone",
+    "tiers": [2, 3],
+    "locations": ["anywhere"],
+    "label": "Until you pause for a quick one-word check-in ('good' / 'ready' / 'slower')",
+    "boundary_tag": "verbal_guidance"
+  },
+  {
+    "id": "mile_natural_plateau",
+    "category": "milestone",
+    "tiers": [2, 3],
+    "locations": ["anywhere"],
+    "label": "Until momentum peaks naturally and you're both ready to decide how to land it",
+    "boundary_tag": null
+  }
+  ]
+}

@@ -74,7 +74,7 @@ vanilla: {
   ],
 
   // New vanilla body parts (paired by gender)
-  bodyParts: [
+  bodyparts: [
     { src: "images/vanilla/bodyparts/forehead-female.jpeg", gender: "female", label: "{partner}'s forehead" },
     { src: "images/vanilla/bodyparts/forehead-male.jpeg", gender: "male", label: "{partner}'s forehead" },
     { src: "images/vanilla/bodyparts/cheek-female.jpeg", gender: "female", label: "{partner}'s cheek" },
@@ -154,7 +154,7 @@ vanilla: {
   ],
 
   // Existing + new sensual body parts
-  bodyParts: [
+  bodyparts: [
     { src: "images/medium/bodyparts/neck-kiss-female.jpeg", gender: "female", label: "{partner}'s soft neck" },
     { src: "images/medium/bodyparts/neck-kiss-male.jpeg", gender: "male", label: "{partner}'s soft neck" },
     { src: "images/medium/bodyparts/lower-back-female.jpeg", gender: "female", label: "{partner}'s lower back" },
@@ -295,22 +295,23 @@ vanilla: {
     { src: "images/spicy/props/condom.jpeg", gender: "male", label: "this condom" }
   ],
     activities: [
-    { src: "images/spicy/activities/woman-oral.jpeg", gender: "female", label: "giving oral" },
-    { src: "images/spicy/activities/man-oral.jpeg", gender: "male", label: "giving oral" },
+    { src: "images/spicy/activities/woman-oral.jpeg", gender: "female", label: "giving {partner} oral" },
+    { src: "images/spicy/activities/man-oral.jpeg", gender: "male", label: "giving {partner} oral" },
     { src: "images/spicy/activities/from-behind.jpeg", gender: "neutral", label: "from behind" },
-    { src: "images/spicy/activities/anal.jpeg", gender: "neutral", label: "anal" },
-    { src: "images/spicy/activities/riding-face.jpeg", gender: "neutral", label: "riding face" },
-    { src: "images/spicy/activities/straddling.jpeg", gender: "neutral", label: "you on top" },
+    { src: "images/spicy/activities/anal.jpeg", gender: "neutral", label: "giving {partner} anal" },
+    { src: "images/spicy/activities/anal.jpeg", gender: "neutral", label: "receiving anal from {partner}" },
+    { src: "images/spicy/activities/riding-face.jpeg", gender: "neutral", label: "riding {partner}'s face" },
+    { src: "images/spicy/activities/straddling.jpeg", gender: "neutral", label: "straddling {partner}" },
     { src: "images/spicy/activities/against-the-wall.jpeg", gender: "neutral", label: "against the wall" },
-    { src: "images/spicy/activities/tied-up-male.jpeg", gender: "female", label: "being tied up" },
-    { src: "images/spicy/activities/tied-up-female.jpeg", gender: "male", label: "being tied up" },
-    { src: "images/spicy/activities/spanking.jpeg", gender: "neutral", label: "a good spanking" },
+    { src: "images/spicy/activities/tied-up-male.jpeg", gender: "male", label: "{partner} beingtied up" },
+    { src: "images/spicy/activities/tied-up-female.jpeg", gender: "female", label: "{partner} being tied up" },
+    { src: "images/spicy/activities/spanking.jpeg", gender: "neutral", label: "giving {partner} good spanking" },
     { src: "images/spicy/activities/rough-doggy.jpeg", gender: "neutral", label: "rough doggy style" },
-    { src: "images/spicy/activities/riding-hard.jpeg", gender: "neutral", label: "riding hard" },
-    { src: "images/spicy/activities/mutual-touching.jpeg", gender: "neutral", label: "touching and watching" },
-    { src: "images/spicy/activities/holding-penis.jpeg", gender: "neutral", label: "holding your penis" },
-    { src: "images/spicy/activities/using-a-dildo.jpeg", gender: "male", label: "using your dildo" },
-    { src: "images/spicy/activities/touching-labia.jpeg", gender: "neutral", label: "touching your labia" }
+    { src: "images/spicy/activities/riding-hard.jpeg", gender: "neutral", label: "riding {partner}hard" },
+    { src: "images/spicy/activities/mutual-touching.jpeg", gender: "neutral", label: "{partner} and {player} touching and watching each other" },
+    { src: "images/spicy/activities/holding-penis.jpeg", gender: "female", label: "holding {partner}'s penis" },
+    { src: "images/spicy/activities/using-a-dildo.jpeg", gender: "male", label: "using {player}'s dildo" },
+    { src: "images/spicy/activities/touching-labia.jpeg", gender: "male", label: "touching {player}'s labia" }
   ]
   }
 };
@@ -321,13 +322,13 @@ const questions = {
   vanilla: [
   {
     question: "Which would {player} rather kiss right now?",
-    pools: ["bodyParts", "expressions"],
+    pools: ["bodyparts", "expressions"],
     count: 3,
     reveal: "{player} would most like to kiss {choice}"
   },
   {
     question: "Which would {player} most want to wake up next to?",
-    pools: ["expressions", "bodyParts", "setting"],
+    pools: ["expressions", "bodyparts", "setting"],
     count: 3,
     reveal: "{player} would most want to wake up next to {choice}"
   },
@@ -405,7 +406,7 @@ const questions = {
   },
   {
     question: "Which would {player} most want to hold right now?",
-    pools: ["bodyParts", "props", "expressions"],
+    pools: ["bodyparts", "props", "expressions"],
     count: 3,
     reveal: "{player} would most want to hold {choice}"
   },
@@ -441,7 +442,7 @@ const questions = {
   },
   {
     question: "Which would {player} most want to fall asleep next to?",
-    pools: ["expressions", "bodyParts", "setting", "props"],
+    pools: ["expressions", "bodyparts", "setting", "props"],
     count: 3,
     reveal: "{player} would most want to fall asleep next to {choice}"
   },
@@ -459,7 +460,7 @@ const questions = {
   },
   {
     question: "Which would {player} most want to feel against their skin right now?",
-    pools: ["bodyParts", "wardrobe", "props"],
+    pools: ["bodyparts", "wardrobe", "props"],
     count: 3,
     reveal: "{player} would most want to feel {choice} against their skin"
   },
@@ -496,7 +497,7 @@ const questions = {
 
   {
     question: "Where should {partner} place a soft kiss on {player} first?",
-    pools: ["bodyParts"],
+    pools: ["bodyparts"],
     count: 3,
     reveal: "{player} wants {partner} to kiss {choice} first"
   },
@@ -526,7 +527,7 @@ const questions = {
   },
   {
     question: "Which part of {partner} does {player} love touching the most?",
-    pools: ["bodyParts"],
+    pools: ["bodyparts"],
     count: 3,
     reveal: "{player} loves touching {choice} the most"
   },
@@ -548,13 +549,13 @@ medium: [
   // ===== ORIGINAL 10 (UPDATED POOLS & PLACEHOLDERS) =====
   {
     question: "Which would {player} most want to kiss first?",
-    pools: ["bodyParts", "expressions"],
+    pools: ["bodyparts", "expressions"],
     count: 3,
     reveal: "{player} would most want to kiss {partner}'s {choice} first"
   },
   {
     question: "Which would {player} most want {partner}'s hands on right now?",
-    pools: ["bodyParts", "props", "wardrobe"],
+    pools: ["bodyparts", "props", "wardrobe"],
     count: 3,
     reveal: "{player} would most want {partner}'s hands on {choice}"
   },
@@ -566,7 +567,7 @@ medium: [
   },
   {
     question: "Which would {player} most want to feel against them right now?",
-    pools: ["bodyParts", "props", "food", "wardrobe"],
+    pools: ["bodyparts", "props", "food", "wardrobe"],
     count: 3,
     reveal: "{player} would most want to feel {choice} against them"
   },
@@ -578,7 +579,7 @@ medium: [
   },
   {
     question: "Which would {player} most want to explore with their mouth?",
-    pools: ["bodyParts", "food"],
+    pools: ["bodyparts", "food"],
     count: 3,
     reveal: "{player} would most want to explore {choice} with their mouth"
   },
@@ -596,13 +597,13 @@ medium: [
   },
   {
     question: "Which would {player} most want to feel {partner}'s breath on?",
-    pools: ["bodyParts"],
+    pools: ["bodyparts"],
     count: 3,
     reveal: "{player} would most want to feel {partner}'s breath on {choice}"
   },
   {
     question: "Which would {player} most want to start with tonight?",
-    pools: ["activities", "bodyParts", "props", "food", "setting"],
+    pools: ["activities", "bodyparts", "props", "food", "setting"],
     count: 3,
     reveal: "{player} would most want to start tonight with {choice}"
   },
@@ -633,7 +634,7 @@ medium: [
   },
   {
     question: "Where should {partner} linger the longest when kissing {player}?",
-    pools: ["bodyParts"],
+    pools: ["bodyparts"],
     count: 3,
     reveal: "{player} wants {partner} to linger longest on {choice}"
   },
@@ -674,7 +675,7 @@ medium: [
   // ===== ORIGINAL 10 (UPDATED POOLS & PLACEHOLDERS) =====
   {
     question: "Which would {player} most want to put their mouth on first?",
-    pools: ["bodyParts"],
+    pools: ["bodyparts", "food"],
     count: 3,
     reveal: "{player} would most want to put their mouth on {choice} first"
   },
@@ -686,13 +687,13 @@ medium: [
   },
   {
     question: "Which would {player} most want to feel against or around them tonight?",
-    pools: ["props", "wardrobe", "bodyParts"],
+    pools: ["props", "wardrobe", "bodyparts"],
     count: 3,
     reveal: "{player} would most want to feel {choice}"
   },
   {
     question: "Which would {player} most want {partner} to do with their hands?",
-    pools: ["activities", "props", "bodyParts"],
+    pools: ["activities", "props", "bodyparts"],
     count: 3,
     reveal: "{player} would most want {partner}'s hands doing {choice}"
   },
@@ -704,7 +705,7 @@ medium: [
   },
   {
     question: "Which would {player} most want to taste right now?",
-    pools: ["food", "bodyParts"],
+    pools: ["food", "bodyparts"],
     count: 3,
     reveal: "{player} would most want to taste {choice} right now"
   },
@@ -722,13 +723,13 @@ medium: [
   },
   {
     question: "Where would {player} most want to leave their mark?",
-    pools: ["bodyParts"],
+    pools: ["bodyparts"],
     count: 3,
     reveal: "{player} would most want to leave a mark on {choice}"
   },
   {
     question: "Which would {player} most want to do with the lights fully on?",
-    pools: ["activities", "outfits", "bodyParts"],
+    pools: ["activities", "outfits", "bodyparts"],
     count: 3,
     reveal: "{player} would most want {choice} with the lights on"
   },
@@ -759,7 +760,7 @@ medium: [
   },
   {
     question: "Where does {player} want {partner}'s hands to stay pinned tonight?",
-    pools: ["bodyParts", "setting", "food"],
+    pools: ["bodyparts", "setting", "food"],
     count: 3,
     reveal: "{player} wants {partner}'s hands on {choice}"
   },
@@ -767,17 +768,17 @@ medium: [
     question: "Which outfit does {player} want to rip straight off {partner}?",
     pools: ["outfits", "wardrobe"],
     count: 3,
-    reveal: "{player} wants to rip {choice} straight off"
+    reveal: "{player} wants to rip {choice} straight off {partner}"
   },
   {
     question: "Which secret fantasy does {player} most want to act out with {partner}?",
-    pools: ["activities", "setting", "props"],
+    pools: ["activities", "setting"],
     count: 3,
     reveal: "{player}'s pick to act out next is {choice}"
   },
   {
     question: "Which part of {partner} can {player} never get enough of?",
-    pools: ["bodyParts", "expressions"],
+    pools: ["bodyparts", "expressions"],
     count: 3,
     reveal: "{player} can never get enough of {choice}"
   },
