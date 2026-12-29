@@ -1,0 +1,315 @@
+[
+  {
+    "id": 1,
+    "chapter": 1,
+    "chapterTitle": "Warm-Up",
+    "title": "First Glow",
+    "topology": "series_2",
+    "batteryVoltage": 12,
+    "target": { "minAmps": 1.5, "maxAmps": 2.5, "parAttempts": 2 },
+    "hint": "Aim for 6 Ω total resistance (12 V ÷ 6 Ω = 2.0 A).",
+    "slots": [
+      { "id": "S1", "label": "Socket 1", "branch": "series", "fixed": { "type": "bulb", "ohms": 2, "label": "Bulb (2 Ω)" } },
+      { "id": "S2", "label": "Socket 2", "branch": "series", "default": null }
+    ],
+    "inventory": [
+      { "id": "r2", "type": "resistor", "ohms": 2, "label": "2 Ω Resistor" },
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r8", "type": "resistor", "ohms": 8, "label": "8 Ω Resistor" }
+    ]
+  },
+  {
+    "id": 2,
+    "chapter": 1,
+    "chapterTitle": "Warm-Up",
+    "title": "Trim the Current",
+    "topology": "series_3",
+    "batteryVoltage": 12,
+    "target": { "minAmps": 1.0, "maxAmps": 1.5, "parAttempts": 2 },
+    "hint": "Total resistance needs to be between 8 Ω and 12 Ω.",
+    "slots": [
+      { "id": "S1", "label": "Socket 1", "branch": "series", "fixed": { "type": "bulb", "ohms": 4, "label": "Bulb (4 Ω)" } },
+      { "id": "S2", "label": "Socket 2", "branch": "series", "default": null },
+      { "id": "S3", "label": "Socket 3", "branch": "series", "default": null }
+    ],
+    "inventory": [
+      { "id": "r2", "type": "resistor", "ohms": 2, "label": "2 Ω Resistor" },
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r6", "type": "resistor", "ohms": 6, "label": "6 Ω Resistor" }
+    ]
+  },
+  {
+    "id": 3,
+    "chapter": 1,
+    "chapterTitle": "Warm-Up",
+    "title": "Twin Paths",
+    "topology": "parallel_2",
+    "batteryVoltage": 12,
+    "target": { "minAmps": 3.5, "maxAmps": 4.5, "parAttempts": 3 },
+    "hint": "Two identical 6 Ω branches in parallel give 3 Ω total (4.0 A).",
+    "slots": [
+      { "id": "P1", "label": "Branch A", "branch": "parallel", "rung": "r1", "fixed": { "type": "bulb", "ohms": 6, "label": "Bulb (6 Ω)" } },
+      { "id": "P2", "label": "Branch B", "branch": "parallel", "rung": "r2", "default": null }
+    ],
+    "inventory": [
+      { "id": "r3", "type": "resistor", "ohms": 3, "label": "3 Ω Resistor" },
+      { "id": "r6", "type": "resistor", "ohms": 6, "label": "6 Ω Resistor" },
+      { "id": "r12", "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" }
+    ]
+  },
+  {
+    "id": 4,
+    "chapter": 1,
+    "chapterTitle": "Warm-Up",
+    "title": "Series + Split",
+    "topology": "series_1_parallel_2",
+    "batteryVoltage": 12,
+    "target": { "minAmps": 1.8, "maxAmps": 2.6, "parAttempts": 3 },
+    "hint": "Pair the parallel branches to ~3 Ω, then add a 2–3 Ω series resistor.",
+    "slots": [
+      { "id": "S1", "label": "Main Line", "branch": "series", "default": null },
+      { "id": "P1", "label": "Branch A", "branch": "parallel", "rung": "r1", "fixed": { "type": "bulb", "ohms": 6, "label": "Bulb (6 Ω)" } },
+      { "id": "P2", "label": "Branch B", "branch": "parallel", "rung": "r2", "default": null }
+    ],
+    "inventory": [
+      { "id": "r2", "type": "resistor", "ohms": 2, "label": "2 Ω Resistor" },
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r6", "type": "resistor", "ohms": 6, "label": "6 Ω Resistor" },
+      { "id": "wire", "type": "wire", "ohms": 0, "label": "Wire (0 Ω)" }
+    ]
+  },
+  {
+    "id": 5,
+    "chapter": 1,
+    "chapterTitle": "Warm-Up",
+    "title": "Balance the Bus",
+    "topology": "series_1_parallel_2",
+    "batteryVoltage": 18,
+    "target": { "minAmps": 2.5, "maxAmps": 3.5, "parAttempts": 4 },
+    "hint": "18 V ÷ 3.0 A = 6 Ω total. Watch out for zero-ohm shorts on parallel branches.",
+    "slots": [
+      { "id": "S1", "label": "Main Line", "branch": "series", "fixed": { "type": "bulb", "ohms": 2, "label": "Bulb (2 Ω)" } },
+      { "id": "P1", "label": "Branch A", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P2", "label": "Branch B", "branch": "parallel", "rung": "r2", "default": null }
+    ],
+    "inventory": [
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r8", "type": "resistor", "ohms": 8, "label": "8 Ω Resistor" },
+      { "id": "r12", "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" },
+      { "id": "wire", "type": "wire", "ohms": 0, "label": "Wire (0 Ω)" }
+    ]
+  },
+  {
+    "id": 6,
+    "chapter": 2,
+    "chapterTitle": "Bench Challenges",
+    "title": "Fit the Lamp",
+    "requiresBulb": true,
+    "batteryVoltage": 12,
+    "target": { "minAmps": 1.8, "maxAmps": 2.2, "parAttempts": 2 },
+    "hint": "You must place the bulb in the loop—12 V ÷ 6 Ω = 2.0 A.",
+    "slots": [
+      { "id": "S1", "label": "Socket 1", "branch": "series", "default": null },
+      { "id": "S2", "label": "Socket 2", "branch": "series", "default": null }
+    ],
+    "inventory": [
+      { "id": "bulb4", "type": "bulb", "ohms": 4, "label": "Bulb (4 Ω)" },
+      { "id": "r2", "type": "resistor", "ohms": 2, "label": "2 Ω Resistor" },
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r8", "type": "resistor", "ohms": 8, "label": "8 Ω Resistor" }
+    ]
+  },
+  {
+    "id": 7,
+    "chapter": 2,
+    "chapterTitle": "Bench Challenges",
+    "title": "Rung or Trunk?",
+    "requiresBulb": true,
+    "batteryVoltage": 12,
+    "target": { "minAmps": 2.8, "maxAmps": 3.4, "parAttempts": 3 },
+    "hint": "Put the 6 Ω bulb on one parallel rung and a 6 Ω resistor on the other (3 Ω), then add 1 Ω? No—use 4 Ω + 2 Ω series equivalents.",
+    "slots": [
+      { "id": "S1", "label": "Main Line", "branch": "series", "default": null },
+      { "id": "P1", "label": "Rung 1", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P2", "label": "Rung 2", "branch": "parallel", "rung": "r2", "default": null }
+    ],
+    "inventory": [
+      { "id": "bulb6", "type": "bulb", "ohms": 6, "label": "Bulb (6 Ω)" },
+      { "id": "r2", "type": "resistor", "ohms": 2, "label": "2 Ω Resistor" },
+      { "id": "r6", "type": "resistor", "ohms": 6, "label": "6 Ω Resistor" },
+      { "id": "r12", "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" }
+    ]
+  },
+  {
+    "id": 8,
+  "chapter": 2,
+  "chapterTitle": "Bench Challenges",
+  "title": "Stacked Rung",
+  "requiresBulb": true,
+  "batteryVoltage": 12,
+  "target": { "minAmps": 2.2, "maxAmps": 2.8, "parAttempts": 3 },
+  "hint": "Rung 1 has two sockets in series. Combine 4 Ω + 4 Ω (or 2 Ω + 6 Ω) against the 12 Ω branch.",
+  "slots": [
+    { "id": "P1A", "label": "Top A", "branch": "parallel", "rung": "r1", "default": null },
+    { "id": "P1B", "label": "Bottom A", "branch": "parallel", "rung": "r1", "default": null },
+    { "id": "P2", "label": "Branch B", "branch": "parallel", "rung": "r2", "fixed": { "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" } }
+  ],
+  "inventory": [
+    { "id": "bulb4", "type": "bulb", "ohms": 4, "label": "Bulb (4 Ω)" },
+    { "id": "r2", "type": "resistor", "ohms": 2, "label": "2 Ω Resistor" },
+    { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+    { "id": "r6", "type": "resistor", "ohms": 6, "label": "6 Ω Resistor" }
+  ]
+  },
+  {
+    "id": 9,
+    "chapter": 2,
+    "chapterTitle": "Bench Challenges",
+    "title": "Two-Lamp Split",
+    "requiresBulb": true,
+    "batteryVoltage": 18,
+    "target": { "minAmps": 2.8, "maxAmps": 3.2, "parAttempts": 4 },
+    "hint": "Aim for 6 Ω equivalent resistance across the loop (18 V ÷ 6 Ω = 3.0 A).",
+    "slots": [
+      { "id": "S1", "label": "Main A", "branch": "series", "default": null },
+      { "id": "S2", "label": "Main B", "branch": "series", "default": null },
+      { "id": "P1", "label": "Rung 1", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P2", "label": "Rung 2", "branch": "parallel", "rung": "r2", "default": null }
+    ],
+    "inventory": [
+      { "id": "bulb4", "type": "bulb", "ohms": 4, "label": "Bulb (4 Ω)" },
+      { "id": "r2", "type": "resistor", "ohms": 2, "label": "2 Ω Resistor" },
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r8", "type": "resistor", "ohms": 8, "label": "8 Ω Resistor" }
+    ]
+  },
+  {
+    "id": 10,
+    "chapter": 2,
+    "chapterTitle": "Bench Challenges",
+    "title": "Tight Tolerance",
+    "requiresBulb": true,
+    "batteryVoltage": 24,
+    "target": { "minAmps": 2.9, "maxAmps": 3.1, "parAttempts": 4 },
+    "hint": "24 V ÷ 8 Ω = 3.0 A. Keep both parallel rungs balanced.",
+    "slots": [
+      { "id": "S1", "label": "Supply Rail", "branch": "series", "default": null },
+      { "id": "P1", "label": "Rung 1", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P2", "label": "Rung 2", "branch": "parallel", "rung": "r2", "default": null }
+    ],
+    "inventory": [
+      { "id": "bulb4", "type": "bulb", "ohms": 4, "label": "Bulb (4 Ω)" },
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r8", "type": "resistor", "ohms": 8, "label": "8 Ω Resistor" },
+      { "id": "r12", "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" }
+    ]
+  },
+  {
+  "id": 11,
+    "chapter": 3,
+    "chapterTitle": "Dials & Ratios",
+    "title": "Three-Way Split",
+    "requiresBulb": true,
+    "batteryVoltage": 12,
+    "target": { "minAmps": 2.8, "maxAmps": 3.2, "parAttempts": 3 },
+    "hint": "Three 12 Ω branches in parallel give 4.0 Ω (3.0 A). Put the bulb on one rung.",
+    "slots": [
+      { "id": "P1", "label": "Rung A", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P2", "label": "Rung B", "branch": "parallel", "rung": "r2", "default": null },
+      { "id": "P3", "label": "Rung C", "branch": "parallel", "rung": "r3", "fixed": { "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" } }
+    ],
+    "inventory": [
+      { "id": "bulb12", "type": "bulb", "ohms": 12, "label": "Bulb (12 Ω)" },
+      { "id": "r6", "type": "resistor", "ohms": 6, "label": "6 Ω Resistor" },
+      { "id": "r12", "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" },
+      { "id": "wire", "type": "wire", "ohms": 0, "label": "Wire (0 Ω)" }
+    ]
+  },
+  {
+    "id": 12,
+    "chapter": 3,
+    "chapterTitle": "Dials & Ratios",
+    "title": "Trunk & Twin",
+    "requiresBulb": true,
+    "batteryVoltage": 18,
+    "target": { "minAmps": 2.1, "maxAmps": 2.4, "parAttempts": 4 },
+    "hint": "18 V ÷ 8.0 Ω = 2.25 A. Make the parallel pair equal 4 Ω, then add a 4 Ω series resistor.",
+    "slots": [
+      { "id": "S1", "label": "Main Line", "branch": "series", "default": null },
+      { "id": "P1", "label": "Rung A", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P2", "label": "Rung B", "branch": "parallel", "rung": "r2", "fixed": { "type": "resistor", "ohms": 8, "label": "8 Ω Resistor" } }
+    ],
+    "inventory": [
+      { "id": "bulb8", "type": "bulb", "ohms": 8, "label": "Bulb (8 Ω)" },
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r8", "type": "resistor", "ohms": 8, "label": "8 Ω Resistor" },
+      { "id": "r12", "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" }
+    ]
+  },
+  {
+    "id": 13,
+    "chapter": 3,
+    "chapterTitle": "Dials & Ratios",
+    "title": "Double Stack",
+    "requiresBulb": true,
+    "batteryVoltage": 24,
+    "target": { "minAmps": 2.8, "maxAmps": 3.2, "parAttempts": 4 },
+    "hint": "24 V ÷ 8.0 Ω = 3.0 A. Balance two 16 Ω-equivalent rungs (e.g., 4 Ω + 12 Ω on Rung A).",
+    "slots": [
+      { "id": "P1A", "label": "Top A", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P1B", "label": "Bottom A", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P2", "label": "Rung B", "branch": "parallel", "rung": "r2", "fixed": { "type": "resistor", "ohms": 16, "label": "16 Ω Resistor" } }
+    ],
+    "inventory": [
+      { "id": "bulb4", "type": "bulb", "ohms": 4, "label": "Bulb (4 Ω)" },
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r12", "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" },
+      { "id": "r16", "type": "resistor", "ohms": 16, "label": "16 Ω Resistor" }
+    ]
+  },
+  {
+    "id": 14,
+    "chapter": 3,
+    "chapterTitle": "Dials & Ratios",
+    "title": "Heavy Busbar",
+    "requiresBulb": true,
+    "batteryVoltage": 18,
+    "target": { "minAmps": 1.4, "maxAmps": 1.6, "parAttempts": 4 },
+    "hint": "18 V ÷ 12.0 Ω = 1.5 A. Keep the series drop around 6 Ω and the parallel pair around 6 Ω.",
+    "slots": [
+      { "id": "S1", "label": "Series A", "branch": "series", "fixed": { "type": "bulb", "ohms": 2, "label": "Bulb (2 Ω)" } },
+      { "id": "S2", "label": "Series B", "branch": "series", "default": null },
+      { "id": "P1", "label": "Rung A", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P2", "label": "Rung B", "branch": "parallel", "rung": "r2", "default": null }
+    ],
+    "inventory": [
+      { "id": "bulb12", "type": "bulb", "ohms": 12, "label": "Bulb (12 Ω)" },
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r12", "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" },
+      { "id": "r24", "type": "resistor", "ohms": 24, "label": "24 Ω Resistor" }
+    ]
+  },
+  {
+    "id": 15,
+    "chapter": 3,
+    "chapterTitle": "Dials & Ratios",
+    "title": "Chapter Capstone",
+    "requiresBulb": true,
+    "batteryVoltage": 24,
+    "target": { "minAmps": 1.9, "maxAmps": 2.1, "parAttempts": 5 },
+    "hint": "24 V ÷ 12.0 Ω = 2.0 A. Watch for 0 Ω traps and make sure a bulb sits in the loop.",
+    "slots": [
+      { "id": "S1", "label": "Main Line", "branch": "series", "default": null },
+      { "id": "P1A", "label": "Top A", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P1B", "label": "Bottom A", "branch": "parallel", "rung": "r1", "default": null },
+      { "id": "P2", "label": "Rung B", "branch": "parallel", "rung": "r2", "default": null }
+    ],
+    "inventory": [
+      { "id": "bulb6", "type": "bulb", "ohms": 6, "label": "Bulb (6 Ω)" },
+      { "id": "r4", "type": "resistor", "ohms": 4, "label": "4 Ω Resistor" },
+      { "id": "r6", "type": "resistor", "ohms": 6, "label": "6 Ω Resistor" },
+      { "id": "r12", "type": "resistor", "ohms": 12, "label": "12 Ω Resistor" },
+      { "id": "wire", "type": "wire", "ohms": 0, "label": "Wire (0 Ω)" }
+    ]
+    }
+]

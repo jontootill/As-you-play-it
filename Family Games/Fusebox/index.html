@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FuseBox</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./fusebox.css" />
+</head>
+<body>
+<dialog class="fb-modal" id="fb-guide-modal">
+  <h3>Component Guide</h3>
+  <ul class="fb-guide-list">
+    <li><strong>Ammeter (A):</strong> Wired in series on the main loop to measure current (amps).</li>
+    <li><strong>Bulb (Ω):</strong> Acts as both a load/resistance and a light source; required on bulb-challenge levels.</li>
+    <li><strong>Resistor (Ω):</strong> Limits current; in series values add, in parallel equivalent resistance drops.</li>
+    <li><strong>Wire (0 Ω):</strong> Zero-resistance jumper—safe in series, a short-circuit trip across a parallel rung.</li>
+    <li><strong>Voltmeter (V, later):</strong> Measures potential difference across a chosen component or branch.</li>
+  </ul>
+  <button type="button" class="fb-btn fb-btn-primary" id="fb-close-guide-btn">Close</button>
+</dialog>
+
+  <main class="fb-app" data-fb-game>
+    <header class="fb-header">
+      <div>
+        <p class="fb-eyebrow">Circuit Puzzle Chamber</p>
+        <h1 class="fb-title">FuseBox</h1>
+        <p class="fb-subtitle" id="fb-level-meta">Select a player to begin</p>
+      </div>
+      <div class="fb-header-right">
+        <button type="button" class="fb-btn" id="fb-lobby-btn">League &amp; Players</button>
+        <div class="fb-hud">
+          <div class="fb-stat"><span>Player</span><strong id="fb-active-player">—</strong></div>
+          <div class="fb-stat"><span>Attempts</span><strong id="fb-attempts">0</strong></div>
+          <div class="fb-stat"><span>Switches</span><strong id="fb-switches">0</strong></div>
+          <div class="fb-stat"><span>Best</span><strong id="fb-best">—</strong></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Opening Gate: Choose or Add Player -->
+    <section class="fb-gate" id="fb-gate">
+      <h2>Choose Your Name</h2>
+      <p class="fb-gate-copy">
+        Pick an existing player to resume their stars, or add a new name to the FuseBox league.
+      </p>
+      <div class="fb-player-pills" id="fb-player-pills"></div>
+      <form class="fb-gate-form" id="fb-add-player-form">
+        <label class="sr-only" for="fb-new-player-input">New player name</label>
+        <input
+          id="fb-new-player-input"
+          type="text"
+          maxlength="24"
+          placeholder="Enter new player name..."
+          autocomplete="off"
+        />
+        <button type="submit" class="fb-btn fb-btn-primary">Enter Chamber</button>
+      </form>
+      <p class="fb-gate-error" id="fb-gate-error" role="alert"></p>
+    </section>
+
+    <!-- Active Game View -->
+    <div id="fb-game-view" hidden>
+      <section class="fb-toolbar">
+        <div class="fb-level-picker" id="fb-level-picker" aria-label="Level selector"></div>
+        <button type="button" class="fb-btn" id="fb-view-toggle" aria-pressed="false"> View: Diagrammatic</button>
+        <button type="button" class="fb-btn" id="fb-guide-btn">Component Guide</button>
+      </section>
+
+      <section class="fb-goal">
+        <h2 id="fb-level-title">Loading...</h2>
+        <p id="fb-target-text"></p>
+        <div class="fb-goal-row">
+        <button type="button" class="fb-btn" id="fb-hint-btn">Show Hint</button>
+        <p class="fb-hint" id="fb-hint-text" hidden></p>
+        </div>
+      </section>
+
+      <section class="fb-board-wrap">
+        <div id="fb-board" class="fb-board" data-view="diagram"></div>
+        <aside class="fb-readout">
+          <h3>Ammeter</h3>
+          <div class="fb-meter" id="fb-meter-reading">— A</div>
+          <p class="fb-status" id="fb-status">Tap a socket, pick a part, or tap a filled socket again to remove it.</p>
+        </aside>
+      </section>
+
+      <section class="fb-tray-wrap">
+        <h3>Component Tray</h3>
+        <div class="fb-tray" id="fb-tray"></div>
+      </section>
+
+      <footer class="fb-actions">
+        <button type="button" class="fb-btn fb-btn-primary" id="fb-test-btn">Test Circuit</button>
+        <button type="button" class="fb-btn" id="fb-reset-board-btn">Reset Board</button>
+        <button type="button" class="fb-btn fb-btn-danger" id="fb-reset-level-btn">Reset Level</button>
+        <button type="button" class="fb-btn fb-btn-next" id="fb-next-btn" hidden>Next Level</button>
+      </footer>
+    </div>
+
+    <!-- League Table (shown on Lobby/Home view and below game) -->
+    <section class="fb-league" id="fb-league">
+      <div class="fb-league-header">
+        <h3>FuseBox League Table</h3>
+        <button type="button" class="fb-link-reset" id="fb-clear-league-btn">Reset League Data</button>
+      </div>
+      <table class="fb-league-table">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Player</th>
+            <th>Total ★</th>
+            <th>Cleared</th>
+            <th>Total Attempts</th>
+          </tr>
+        </thead>
+        <tbody id="fb-league-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script type="module" src="./fusebox.js"></script>
+</body>
+</html>
