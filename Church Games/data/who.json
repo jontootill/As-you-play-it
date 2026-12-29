@@ -131,9 +131,9 @@
     "id": "who-9",
     "week": 52,
     "block": "Christmas",
-    "scripture": "New Testament",
+    "scripture": "Old Testament",
     "answer": "Mary",
-    "aliases": ["mary", "mary the mother of jesus", "the virgin mary"],
+    "aliases": ["mary", "mother of jesus", "the virgin mary"],
     "clues": [
       "I lived in Nazareth and was engaged to a carpenter.",
       "An angel named Gabriel visited me and said I was highly favoured.",
@@ -147,7 +147,7 @@
     "id": "who-10",
     "week": 52,
     "block": "Christmas",
-    "scripture": "New Testament",
+    "scripture": "Old Testament",
     "answer": "Joseph",
     "aliases": ["joseph", "joseph of nazareth", "joseph the carpenter", "mary's husband"],
     "clues": [
@@ -521,6 +521,134 @@
       "Jesus touched my son's coffin and said, 'Young man, I say unto thee, Arise.'"
     ],
     "funFact": "Luke is the only Gospel that records this miracle."
+  },
+  {
+    "id": "who-29",
+    "week": 9,
+    "block": "Matthew 8; Mark 2–4; Luke 7",
+    "scripture": "New Testament",
+    "answer": "The Centurion at Capernaum",
+    "aliases": ["centurion", "a centurion", "the centurion", "roman centurion"],
+    "clues": [
+      "I understood authority because I had soldiers under me and men above me.",
+      "I said I was not worthy for Jesus to come under my roof.",
+      "Jesus marveled at my faith and said He had not found so great a faith in Israel.",
+      "I asked Jesus to heal my servant without coming to my house.",
+      "I only asked that He speak a word, and my servant would be healed."
+    ],
+    "funFact": "Both Matthew 8 and Luke 7 record this account, highlighting how faith can cut across cultural and religious boundaries."
+  },
+  {
+    "id": "who-30",
+    "week": 9,
+    "block": "Matthew 8; Mark 2–4; Luke 7",
+    "scripture": "New Testament",
+    "answer": "The Woman Who Anointed Jesus's Feet",
+    "aliases": ["sinful woman", "woman with alabaster box", "the woman at simon's house", "woman who washed jesus's feet"],
+    "clues": [
+      "I stood behind Jesus weeping and washed His feet with my tears.",
+      "I wiped His feet with my hair and kissed them.",
+      "I poured ointment on His feet from an alabaster box.",
+      "Simon the Pharisee judged me for my past sins.",
+      "Jesus told me that my sins, which were many, were forgiven because I loved much."
+    ],
+    "funFact": "Luke 7:47 pairs forgiveness with devotion: 'her sins, which are many, are forgiven; for she loved much.'"
+  },
+  {
+    "id": "who-31",
+    "week": 10,
+    "block": "Matthew 9–10; Mark 5; Luke 9",
+    "scripture": "New Testament",
+    "answer": "Jairus",
+    "aliases": ["jairus", "ruler of the synagogue"],
+    "clues": [
+      "I held a leadership role in the local synagogue.",
+      "I fell at Jesus's feet and pleaded earnestly for my household.",
+      "Messengers arrived saying my daughter was already dead, so I didn't need to trouble the Master anymore.",
+      "Jesus told me not to fear, only to believe.",
+      "Jesus took my twelve-year-old daughter by the hand and raised her to life."
+    ],
+    "funFact": "In Mark 5, Jairus's story is woven directly around the healing of the woman with the issue of blood—two accounts of persistent faith."
+  },
+  {
+    "id": "who-32",
+    "week": 10,
+    "block": "Matthew 9–10; Mark 5; Luke 9",
+    "scripture": "New Testament",
+    "answer": "The Woman with the Issue of Blood",
+    "aliases": ["woman with issue of blood", "woman who touched jesus's garment", "the woman healed in mark 5"],
+    "clues": [
+      "I had suffered for twelve years and spent all I had on physicians without getting better.",
+      "Crowd noise pressed in around Jesus, yet I kept my focus on reaching Him.",
+      "I thought to myself that if I could just touch His clothes, I would be made whole.",
+      "Jesus asked who had touched Him because He perceived virtue had gone out of Him.",
+      "He called me 'daughter' and told me my faith had made me whole."
+    ],
+    "funFact": "Under Mosaic law, her condition would have kept her socially and ritually isolated, making her bold approach even more striking."
+  },
+  {
+    "id": "who-33",
+    "week": 11,
+    "block": "Matthew 11–12; Luke 11",
+    "scripture": "New Testament",
+    "answer": "John the Baptist",
+    "aliases": ["john", "john baptist", "john the baptizer"],
+    "clues": [
+      "I sent disciples from prison to ask Jesus if He was really the One who should come.",
+      "Jesus pointed to miracles—the blind seeing, the lame walking, and the poor hearing the gospel—as His answer.",
+      "Jesus said that among those born of women, no greater prophet had arisen.",
+      "I had previously preached repentance and baptized in the wilderness.",
+      "Jesus compared my generation to children sitting in the marketplaces."
+    ],
+    "funFact": "Even faithful prophets can ask honest questions in hard seasons; Matthew 11 shows Jesus answering with patience rather than rebuke."
+  },
+  {
+    "id": "who-34",
+    "week": 11,
+    "block": "Matthew 11–12; Luke 11",
+    "scripture": "New Testament",
+    "answer": "The Queen of the South",
+    "aliases": ["queen of sheba", "the queen of sheba"],
+    "clues": [
+      "Jesus mentioned me as a witness who will rise in judgment against an unbelieving generation.",
+      "I traveled from the uttermost parts of the earth to hear wisdom.",
+      "I came to listen to King Solomon.",
+      "Jesus said that someone greater than Solomon was standing before the people.",
+      "In the Old Testament, I am known as the Queen of Sheba."
+    ],
+    "funFact": "In Matthew 12:42, Jesus uses her long journey to contrast earnest seekers with those who had the Messiah right in front of them."
+  },
+  {
+    "id": "who-35",
+    "week": 12,
+    "block": "Matthew 13; Luke 8; 13",
+    "scripture": "New Testament",
+    "answer": "The Sower",
+    "aliases": ["sower", "the farmer", "seed sower"],
+    "clues": [
+      "I went out into a field without holding back my handfuls.",
+      "Some of what I scattered fell by the wayside and was eaten by birds.",
+      "Some landed on stony ground and withered quickly when the sun rose.",
+      "Some fell among thorns that choked out its growth.",
+      "The rest fell on good ground and brought forth thirty-, sixty-, or hundredfold fruit."
+    ],
+    "funFact": "In Matthew 13, Jesus explains that the seed is the word of the kingdom and the soils describe how hearts receive it."
+  },
+  {
+    "id": "who-36",
+    "week": 12,
+    "block": "Matthew 13; Luke 8; 13",
+    "scripture": "New Testament",
+    "answer": "The Woman with a Spirit of Infirmity",
+    "aliases": ["bent woman", "woman bowed down", "woman healed on the sabbath"],
+    "clues": [
+      "I was in the synagogue on the Sabbath when Jesus noticed me.",
+      "I had been bowed together for eighteen years and could not lift myself up at all.",
+      "Jesus called me over and said I was loosed from my infirmity.",
+      "He laid His hands on me, and immediately I stood straight and glorified God.",
+      "The ruler of the synagogue objected to the healing, and Jesus called her a daughter of Abraham."
+    ],
+    "funFact": "Luke 13:16 is the only place in the Gospels where Jesus explicitly uses the title 'daughter of Abraham.'"
   },
   {
     "id": "who-prophet-01",

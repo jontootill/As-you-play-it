@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Church Word Search</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="wordsearch-style.css" />
+</head>
+<body>
+  <div class="chamber-frame">
+    <div class="top-bar">
+      <a class="back-link" href="./index.html">Church Games</a>
+      <span class="eyebrow">Church Word Search</span>
+    </div>
+
+    <header class="chamber-header">
+      <p class="eyebrow">Scripture &amp; Tradition</p>
+      <h1>Word Search</h1>
+      <div class="ornament" aria-hidden="true">
+        <span></span>
+        <span class="symbol">&#10087;</span>
+        <span></span>
+      </div>
+      <p class="subtitle">Tap the first and last letter of each hidden word.</p>
+    </header>
+
+    <section class="game-toolbar" aria-label="Game controls">
+            <div class="filter-group">
+        <label for="scriptureSelect">Scripture</label>
+        <select id="scriptureSelect">
+          <option value="all">All Scriptures</option>
+        </select>
+
+        <label for="genreSelect">Genre</label>
+        <select id="genreSelect"></select>
+
+        <label for="difficultySelect">Difficulty</label>
+        <select id="difficultySelect">
+          <option value="easy">Easy (9×9)</option>
+          <option value="medium">Medium (11×11)</option>
+          <option value="hard">Hard (13×13)</option>
+        </select>
+
+        <button id="newBoardBtn" class="action-btn" type="button">New Grid</button>
+      </div>
+
+
+      <div class="scoreboard">
+        <span>Found: <strong id="foundCount">0 / 0</strong></span>
+        <span>Status: <strong id="selectionStatus">Tap start</strong></span>
+      </div>
+    </section>
+
+    <main class="puzzle-stage">
+      <div class="puzzle-meta">
+        <span id="genreBadge" class="category-badge">Genre</span>
+        <span id="directionHint" class="eyebrow">Horizontal &amp; Vertical</span>
+      </div>
+
+      <div class="wordsearch-layout">
+        <div
+          id="gridBoard"
+          class="wordsearch-grid"
+          role="grid"
+          aria-label="Word search letter grid"
+        ></div>
+
+        <aside class="word-bank" aria-label="Words to find">
+          <h2>Word Bank</h2>
+          <ul id="wordList" class="word-list"></ul>
+        </aside>
+      </div>
+
+      <div id="feedbackPanel" class="feedback-panel" hidden>
+        <p id="feedbackStatus" class="feedback-status win">Completed</p>
+        <p id="explanationText" class="explanation-text"></p>
+        <button id="playAgainBtn" class="action-btn" type="button">Play Another</button>
+      </div>
+    </main>
+
+    <footer class="chamber-footer">
+      Spaces and punctuation are ignored inside the grid.
+    </footer>
+  </div>
+
+  <script src="wordsearch.js" defer></script>
+</body>
+</html>

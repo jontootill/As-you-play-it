@@ -166,7 +166,7 @@
     "id": "when-9",
     "week": 52,
     "block": "Christmas",
-    "scripture": "New Testament",
+    "scripture": "Old Testament",
     "answer": "Angels appeared to the shepherds",
     "aliases": [
       "angels appeared to the shepherds",
@@ -187,14 +187,15 @@
     "id": "when-10",
     "week": 52,
     "block": "Christmas",
-    "scripture": "New Testament",
+    "scripture": "Old Testament",
     "answer": "Wise men visited Jesus",
     "aliases": [
       "wise men visited",
       "the visit of the wise men",
       "when the magi visited",
       "when the wise men came",
-      "epiphany"
+      "epiphany",
+      "wise men"
     ],
     "clues": [
       "Travellers from the east arrived in Jerusalem asking, 'Where is he that is born King of the Jews?'",
@@ -213,7 +214,7 @@
     "answer": "Gabriel visited Mary",
     "aliases": [
       "gabriel visited mary",
-      "the annunciation",
+      "annunciation",
       "when the angel visited mary",
       "when gabriel appeared to mary"
     ],
@@ -593,6 +594,134 @@
       "Jesus said to her, 'Thy faith hath saved thee; go in peace.'"
     ],
     "funFact": "Luke 7:50 gives this week of Come, Follow Me its title."
+  },
+  {
+    "id": "when-29",
+    "week": 9,
+    "block": "Matthew 8; Mark 2–4; Luke 7",
+    "scripture": "New Testament",
+    "answer": "The Fourth Watch of the Night",
+    "aliases": ["fourth watch", "early morning", "before dawn", "night watch"],
+    "clues": [
+      "Romans and Jews divided the night into watches, and this was the final stretch before sunrise.",
+      "It was the darkest, coldest hour just before morning light broke.",
+      "In the Gospels, dramatic rescues and appearances often happen at this hour.",
+      "It sits right between the third watch and daybreak.",
+      "In Matthew 14's parallel Galilean storm narrative, Jesus comes to the disciples in this watch."
+    ],
+    "funFact": "Counting the night watches helps readers picture how long disciples could spend rowing or waiting out rough weather."
+  },
+  {
+    "id": "when-30",
+    "week": 9,
+    "block": "Matthew 8; Mark 2–4; Luke 7",
+    "scripture": "New Testament",
+    "answer": "When the Bridegroom Is Taken Away",
+    "aliases": ["when the bridegroom is taken", "after jesus's death", "days of fasting"],
+    "clues": [
+      "Disciples of John asked why Jesus's disciples were not fasting like they and the Pharisees did.",
+      "Jesus used a wedding feast to explain that guests do not mourn while the bridegroom is present.",
+      "He pointed to a future time when that joyful presence would be removed.",
+      "Then, He said, His disciples would fast.",
+      "It foreshadowed His crucifixion and the sorrow of His followers."
+    ],
+    "funFact": "Mark 2:19–20 connects wedding imagery directly to the coming Atonement."
+  },
+  {
+    "id": "when-31",
+    "week": 10,
+    "block": "Matthew 9–10; Mark 5; Luke 9",
+    "scripture": "New Testament",
+    "answer": "After Twelve Years of Suffering",
+    "aliases": ["twelve years", "after 12 years"],
+    "clues": [
+      "This span of time measures both a long illness and a child's entire life up to that point.",
+      "In Mark 5, one woman had endured her affliction for exactly this long before touching Jesus's garment.",
+      "In the very same chapter, Jairus's daughter was exactly this age when she was raised.",
+      "It highlights how long hope can be tested before deliverance arrives.",
+      "Both healings show Jesus acting right on time."
+    ],
+    "funFact": "Writers often notice the symmetry of 'twelve years' in Mark 5 as a literary bridge between the two miracles."
+  },
+  {
+    "id": "when-32",
+    "week": 10,
+    "block": "Matthew 9–10; Mark 5; Luke 9",
+    "scripture": "New Testament",
+    "answer": "When the Disciples Returned from Their Mission",
+    "aliases": ["return of the twelve", "after the mission", "when they returned"],
+    "clues": [
+      "Jesus had sent the Twelve out to preach repentance, cast out devils, and heal the sick.",
+      "When they came back, they gathered around Jesus to report everything they had done and taught.",
+      "Jesus invited them to come apart into a desert place and rest awhile.",
+      "Crowds followed them there anyway, leading to the feeding of the five thousand.",
+      "It marks a turning point from initial training to wider ministry."
+    ],
+    "funFact": "Luke 9:10 pairs their mission debrief directly with Jesus's compassion for the waiting crowd."
+  },
+  {
+    "id": "when-33",
+    "week": 11,
+    "block": "Matthew 11–12; Luke 11",
+    "scripture": "New Testament",
+    "answer": "On the Sabbath Day",
+    "aliases": ["sabbath", "the sabbath", "sabbath day"],
+    "clues": [
+      "Disciples walked through grainfields plucking and rubbing ears of corn to eat.",
+      "Critics accused them of doing what was not lawful on this weekly day.",
+      "Jesus cited David eating the showbread and priests working in the temple.",
+      "He also healed a withered hand on this same day.",
+      "He declared that it is lawful to do well on this day."
+    ],
+    "funFact": "Matthew 12:1–14 groups two Sabbath controversies together to clarify the spirit behind the commandment."
+  },
+  {
+    "id": "when-34",
+    "week": 11,
+    "block": "Matthew 11–12; Luke 11",
+    "scripture": "New Testament",
+    "answer": "Three Days and Three Nights",
+    "aliases": ["three days", "three days and three nights"],
+    "clues": [
+      "Jesus used this exact duration when speaking of the sign of Jonah.",
+      "It framed the time between His death and His Resurrection.",
+      "In Jewish idiom, parts of days could be spoken of as a full span.",
+      "It echoed the prophet's ordeal inside the great fish.",
+      "It anchored the certainty that His mission would triumph over the grave."
+    ],
+    "funFact": "In the Gospels, 'after three days' and 'on the third day' both point to the Resurrection morning."
+  },
+  {
+    "id": "when-35",
+    "week": 12,
+    "block": "Matthew 13; Luke 8; 13",
+    "scripture": "New Testament",
+    "answer": "The Time of Harvest",
+    "aliases": ["harvest", "end of the world", "harvest time"],
+    "clues": [
+      "In the parable of the wheat and tares, the householder told servants to let both grow together until this moment.",
+      "Pulling weeds up early risked uprooting the good grain too.",
+      "At this appointed season, reapers gather the tares to bind them and bring the wheat into the barn.",
+      "Jesus explained that this represents the end of the world.",
+      "Angels act as the reapers in His interpretation."
+    ],
+    "funFact": "Matthew 13:30 uses patience during growth to teach why final judgment belongs to God, not premature sorting."
+  },
+  {
+    "id": "when-36",
+    "week": 12,
+    "block": "Matthew 13; Luke 8; 13",
+    "scripture": "New Testament",
+    "answer": "When the Seed Springs Up and Bears Fruit",
+    "aliases": ["bearing fruit", "when it bears fruit", "growth of the seed"],
+    "clues": [
+      "In the parable of the sower, three soils start with obstacles—wayside, stones, or thorns.",
+      "Only one soil completes the full cycle from hearing to maturity.",
+      "Jesus described those who hear the word and understand it as reaching this stage.",
+      "Outputs vary—thirty-, sixty-, or a hundredfold.",
+      "It marks discipleship that endures past initial enthusiasm."
+    ],
+    "funFact": "In Luke 8:15, Jesus links bearing fruit with 'an honest and good heart' and patience."
   },
   {
     "id": "when-history-01",

@@ -131,7 +131,7 @@
     "id": "what-9",
     "week": 52,
     "block": "Christmas",
-    "scripture": "New Testament",
+    "scripture": "Old Testament",
     "answer": "A Manger",
     "aliases": ["manger", "a manger", "the manger", "feeding trough"],
     "clues": [
@@ -147,7 +147,7 @@
     "id": "what-10",
     "week": 52,
     "block": "Christmas",
-    "scripture": "New Testament",
+    "scripture": "Old Testament",
     "answer": "The Star",
     "aliases": ["star", "the star", "a star", "the star of bethlehem", "star of bethlehem", "the new star"],
     "clues": [
@@ -182,7 +182,7 @@
     "block": "Matthew 1; Luke 1",
     "scripture": "New Testament",
     "answer": "A genealogy",
-    "aliases": ["genealogy", "a genealogy", "family tree", "the genealogy of jesus", "a family tree"],
+    "aliases": ["genealogy", "family history", "family tree", "the genealogy of jesus", "a family tree"],
     "clues": [
       "Matthew begins his Gospel with me.",
       "I include four women besides Mary: Tamar, Rahab, Ruth and the wife of Uriah.",
@@ -262,7 +262,7 @@
     "block": "Matthew 3; Mark 1; Luke 3",
     "scripture": "New Testament",
     "answer": "Locusts and wild honey",
-    "aliases": ["locusts and wild honey", "locusts", "wild honey", "locusts and honey"],
+    "aliases": ["locusts and wild honey", "locusts", "wild honey", "honey","locusts and honey"],
     "clues": [
       "The law of Moses lists one half of me as an insect that Israelites could eat.",
       "The other half of me is made by bees.",
@@ -310,7 +310,7 @@
     "block": "Matthew 4; Luke 4–5",
     "scripture": "New Testament",
     "answer": "Bread",
-    "aliases": ["bread", "loaves", "a loaf of bread", "bread of life"],
+    "aliases": ["bread", "loaves", "loaf of bread", "bread of life"],
     "clues": [
       "Satan told Jesus to command stones to become me.",
       "Jesus said that man shall not live by me alone.",
@@ -342,7 +342,7 @@
     "block": "John 2–4",
     "scripture": "New Testament",
     "answer": "The brazen serpent",
-    "aliases": ["brazen serpent", "the brazen serpent", "bronze serpent", "serpent of brass", "brass serpent", "serpent on a pole", "the serpent on the pole"],
+    "aliases": ["brazen serpent", "serpent", "the brazen serpent", "bronze serpent", "serpent of brass", "brass serpent", "serpent on a pole", "the serpent on the pole"],
     "clues": [
       "I was made because the Israelites were being bitten by fiery serpents.",
       "Moses made me out of brass.",
@@ -390,7 +390,7 @@
     "block": "Matthew 6–7",
     "scripture": "New Testament",
     "answer": "The Lord's Prayer",
-    "aliases": ["lord's prayer", "the lord's prayer", "our father prayer", "the our father"],
+    "aliases": ["lord's prayer", "the lord's prayer", "our father prayer", "our father"],
     "clues": [
       "I include a request for daily bread.",
       "I include 'forgive us our debts, as we forgive our debtors.'",
@@ -447,6 +447,134 @@
       "I am what you rest your head on in bed."
     ],
     "funFact": "Mark is the only Gospel that mentions the pillow."
+  },
+  {
+    "id": "what-29",
+    "week": 9,
+    "block": "Matthew 8; Mark 2–4; Luke 7",
+    "scripture": "New Testament",
+    "answer": "A Storm Calmed on the Sea",
+    "aliases": ["calming the storm", "peace be still", "storm on galilee", "jesus calms the storm"],
+    "clues": [
+      "A tempest rose so violently that waves broke over the boat.",
+      "Jesus was asleep on a pillow in the back of the vessel.",
+      "His disciples woke Him in terror, fearing they were about to perish.",
+      "He rebuked the wind and commanded the sea to be still.",
+      "A great calm followed, and the disciples asked what manner of man this was."
+    ],
+    "funFact": "Mark 4:39 records the exact command: 'Peace, be still'—and the wind ceased immediately."
+  },
+  {
+    "id": "what-30",
+    "week": 9,
+    "block": "Matthew 8; Mark 2–4; Luke 7",
+    "scripture": "New Testament",
+    "answer": "New Wine in Old Wineskins",
+    "aliases": ["wineskins", "old wineskins", "new wine", "bottles and new wine"],
+    "clues": [
+      "I am a household image Jesus used in response to a question about fasting.",
+      "I warn that putting fresh fermenting liquid into stiff, aged containers causes them to burst.",
+      "If my containers split, both the liquid and the vessel are ruined.",
+      "Jesus said new liquid belongs in fresh, flexible containers.",
+      "I illustrate that the gospel brings renewal rather than just patching old traditions."
+    ],
+    "funFact": "Ancient wineskins were made from animal hides that lost elasticity over time, making them prone to splitting."
+  },
+  {
+    "id": "what-31",
+    "week": 10,
+    "block": "Matthew 9–10; Mark 5; Luke 9",
+    "scripture": "New Testament",
+    "answer": "The Calling of the Twelve Apostles",
+    "aliases": ["twelve apostles", "calling the twelve", "the twelve", "apostles"],
+    "clues": [
+      "Jesus looked at crowds that were scattered and fainting like sheep without a shepherd.",
+      "He told His disciples to pray that the Lord of the harvest would send out laborers.",
+      "He chose twelve men from among His disciples to be with Him and to be sent out.",
+      "He gave them power over unclean spirits and authority to heal sicknesses.",
+      "He sent them out two by two with instructions to preach repentance."
+    ],
+    "funFact": "Matthew 10:2–4 lists all twelve names, including Simon Peter, James, John, and Matthew the tax collector."
+  },
+  {
+    "id": "what-32",
+    "week": 10,
+    "block": "Matthew 9–10; Mark 5; Luke 9",
+    "scripture": "New Testament",
+    "answer": "Taking Up Your Cross",
+    "aliases": ["take up thy cross", "deny yourself", "cross", "following jesus"],
+    "clues": [
+      "Jesus paired this phrase with denying oneself daily.",
+      "He warned that whoever tries to save their life in a worldly way may lose it.",
+      "He taught that losing one's life for His sake leads to finding it.",
+      "In the Roman world, this object was a symbol of execution and utter submission.",
+      "Jesus used it to describe wholehearted, ongoing discipleship."
+    ],
+    "funFact": "Luke 9:23 adds the word 'daily,' framing discipleship as a steady habit rather than a one-time moment."
+  },
+  {
+    "id": "what-33",
+    "week": 11,
+    "block": "Matthew 11–12; Luke 11",
+    "scripture": "New Testament",
+    "answer": "Jesus's Yoke",
+    "aliases": ["yoke", "my yoke", "easy yoke", "take my yoke"],
+    "clues": [
+      "In the ancient world, I was a wooden beam joining two oxen to share a load.",
+      "Jesus invited those who were laboring and heavy laden to come to Him and take me.",
+      "He promised rest for your souls when you learn of Him.",
+      "He described me as easy and my burden as light.",
+      "I represent partnership with Christ rather than carrying burdens alone."
+    ],
+    "funFact": "Matthew 11:28–30 is one of the best-known invitations in the New Testament to bring exhaustion and worry to Jesus."
+  },
+  {
+    "id": "what-34",
+    "week": 11,
+    "block": "Matthew 11–12; Luke 11",
+    "scripture": "New Testament",
+    "answer": "The Sign of Jonah",
+    "aliases": ["sign of jonah", "jonah", "three days and three nights"],
+    "clues": [
+      "Scribes and Pharisees demanded a miraculous sign from heaven to test Jesus.",
+      "Jesus said an evil and adulterous generation seeks a sign, yet only one would be given.",
+      "He pointed back to a prophet who spent three days and three nights in a great fish.",
+      "He connected that timeline to the Son of Man being in the heart of the earth.",
+      "It pointed ahead to His burial and Resurrection."
+    ],
+    "funFact": "In Matthew 12:40–41, Jesus also noted that the people of Nineveh repented at Jonah's preaching."
+  },
+  {
+    "id": "what-35",
+    "week": 12,
+    "block": "Matthew 13; Luke 8; 13",
+    "scripture": "New Testament",
+    "answer": "The Mustard Seed",
+    "aliases": ["mustard seed", "seed of mustard", "parable of the mustard seed"],
+    "clues": [
+      "I am one of the smallest seeds a person can plant in a field.",
+      "When I first go into the ground, my size looks insignificant.",
+      "Given time and growth, I become greater than the herbs around me.",
+      "I grow into a tree large enough that birds come and lodge in my branches.",
+      "Jesus used me to describe how the kingdom of God starts small and spreads."
+    ],
+    "funFact": "In Luke 13, Jesus pairs the mustard seed with leaven—two everyday images of quiet, unmistakable growth."
+  },
+  {
+    "id": "what-36",
+    "week": 12,
+    "block": "Matthew 13; Luke 8; 13",
+    "scripture": "New Testament",
+    "answer": "Leaven in Three Measures of Meal",
+    "aliases": ["leaven", "yeast", "parable of the leaven", "three measures of meal"],
+    "clues": [
+      "A woman hid me inside a large amount of flour.",
+      "From the outside, I was tucked away and mostly out of sight.",
+      "I worked gradually through the dough rather than all at once.",
+      "Eventually the entire batch was leavened.",
+      "Jesus used me to show the inward, transformative reach of the gospel."
+    ],
+    "funFact": "Three measures of meal was a massive amount of flour—enough to bake bread for a large household or feast."
   }
 ]
 ]

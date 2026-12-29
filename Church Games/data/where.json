@@ -131,7 +131,7 @@
     "id": "where-9",
     "week": 52,
     "block": "Christmas",
-    "scripture": "New Testament",
+    "scripture": "Old Testament",
     "answer": "Nazareth",
     "aliases": ["nazareth", "the town of nazareth"],
     "clues": [
@@ -147,7 +147,7 @@
     "id": "where-10",
     "week": 52,
     "block": "Christmas",
-    "scripture": "New Testament",
+    "scripture": "Old Testament",
     "answer": "Egypt",
     "aliases": ["egypt", "the land of egypt"],
     "clues": [
@@ -543,6 +543,134 @@
       "Jesus raised him from the dead."
     ],
     "funFact": "Nain is mentioned only once in the Bible, in Luke 7:11."
+  },
+  {
+    "id": "where-29",
+    "week": 9,
+    "block": "Matthew 8; Mark 2–4; Luke 7",
+    "scripture": "New Testament",
+    "answer": "Capernaum",
+    "aliases": ["capernaum", "capharnaum"],
+    "clues": [
+      "I sat on the northern shore of the Sea of Galilee and served as a busy trade town.",
+      "Jesus made me His home base during much of His Galilean ministry.",
+      "A Roman centurion living here asked Jesus to heal his servant from afar.",
+      "Peter's mother-in-law was healed of a fever in a house here.",
+      "Jesus also warned me that having seen so many mighty works brought high accountability."
+    ],
+    "funFact": "Archaeological excavations in Capernaum have uncovered ancient synagogue foundations and first-century domestic dwellings."
+  },
+  {
+    "id": "where-30",
+    "week": 9,
+    "block": "Matthew 8; Mark 2–4; Luke 7",
+    "scripture": "New Testament",
+    "answer": "Nain",
+    "aliases": ["nain", "city of nain"],
+    "clues": [
+      "I was a small town in Galilee located a few miles southeast of Nazareth.",
+      "Jesus approached my city gate as a funeral procession was coming out.",
+      "A widow was walking beside the bier of her only son.",
+      "Moved with compassion, Jesus told the widow not to weep and touched the coffin.",
+      "The young man sat up and began to speak, and Jesus restored him to his mother."
+    ],
+    "funFact": "Luke 7:11–17 is the only Gospel account of Jesus raising a widow's only son at a city gate."
+  },
+  {
+    "id": "where-31",
+    "week": 10,
+    "block": "Matthew 9–10; Mark 5; Luke 9",
+    "scripture": "New Testament",
+    "answer": "The Country of the Gadarenes",
+    "aliases": ["gadarenes", "country of the gadarenes", "gerasenes", "gadara"],
+    "clues": [
+      "I lay across the Sea of Galilee from the core Jewish fishing towns.",
+      "A man possessed by many unclean spirits lived among tombs in my region.",
+      "Jesus cast the legion of spirits out of him and permitted them to enter a herd of swine.",
+      "The herd rushed down a steep bank into the sea and perished.",
+      "The healed man was told to stay and declare what the Lord had done for him."
+    ],
+    "funFact": "Depending on the Gospel manuscript, this region is called the Gadarenes or Gerasenes—pointing to the Decapolis side of the lake."
+  },
+  {
+    "id": "where-32",
+    "week": 10,
+    "block": "Matthew 9–10; Mark 5; Luke 9",
+    "scripture": "New Testament",
+    "answer": "Bethsaida",
+    "aliases": ["bethsaida"],
+    "clues": [
+      "My name means 'house of fishing' in Hebrew/Aramaic.",
+      "I was the hometown of Philip, Andrew, and Peter.",
+      "Near me, Jesus fed five thousand people with five loaves and two fishes.",
+      "Luke 9 links the feeding miracle and the Apostles' return directly to this area.",
+      "Jesus later pronounced a woe on me for not repenting despite great miracles."
+    ],
+    "funFact": "Scholars still debate the exact mound alignment between et-Tell and el-Araj near the Jordan inflow, though both sit on the north shore."
+  },
+  {
+    "id": "where-33",
+    "week": 11,
+    "block": "Matthew 11–12; Luke 11",
+    "scripture": "New Testament",
+    "answer": "Chorazin",
+    "aliases": ["chorazin", "korazin"],
+    "clues": [
+      "I was a Galilean village just a couple of miles north of Capernaum.",
+      "Jesus paired me with Bethsaida when pronouncing woes over unrepentant cities.",
+      "He said that if the mighty works done in me had been done in Tyre and Sidon, they would have repented.",
+      "Though little of my story is recorded in detail, Jesus clearly taught and performed miracles here.",
+      "My ruins still sit in basalt stone overlooking the Sea of Galilee."
+    ],
+    "funFact": "Matthew 11:21–22 uses Chorazin and Bethsaida to remind disciples that privilege and familiarity never replace repentance."
+  },
+  {
+    "id": "where-34",
+    "week": 11,
+    "block": "Matthew 11–12; Luke 11",
+    "scripture": "New Testament",
+    "answer": "A Synagogue on the Sabbath",
+    "aliases": ["synagogue", "the synagogue", "a synagogue"],
+    "clues": [
+      "I was the weekly gathering place where scriptures were read and discussed.",
+      "Religious leaders watched Jesus closely here to see if He would heal on the Sabbath.",
+      "A man with a withered hand was present, and Jesus asked if it was lawful to do good on the Sabbath.",
+      "Jesus told the man to stretch out his hand, and it was restored whole.",
+      "The Pharisees left plotting against Him, while Jesus taught that He is Lord of the Sabbath."
+    ],
+    "funFact": "In Matthew 12:12, Jesus sums up His Sabbath teaching simply: 'Wherefore it is lawful to do well on the sabbath days.'"
+  },
+  {
+    "id": "where-35",
+    "week": 12,
+    "block": "Matthew 13; Luke 8; 13",
+    "scripture": "New Testament",
+    "answer": "A Boat by the Sea of Galilee",
+    "aliases": ["boat on the sea of galilee", "ship by the sea", "sea of galilee boat"],
+    "clues": [
+      "So many people gathered along the shoreline that staying on land got crowded.",
+      "Jesus stepped into me a short distance from the bank to teach clearly.",
+      "The multitude stood on the shore listening as the water carried His voice.",
+      "From here, He told the parable of the sower and the different soils.",
+      "Later He explained the parables privately to His disciples."
+    ],
+    "funFact": "Natural amphitheaters along the Sea of Galilee's shoreline actually do project spoken voices well across calm water."
+  },
+  {
+    "id": "where-36",
+    "week": 12,
+    "block": "Matthew 13; Luke 8; 13",
+    "scripture": "New Testament",
+    "answer": "Nazareth",
+    "aliases": ["nazareth"],
+    "clues": [
+      "I was the Galilean town where Jesus grew up.",
+      "When Jesus returned to teach here, people asked in amazement where He got His wisdom and mighty works.",
+      "Many asked, 'Is not this the carpenter's son?'",
+      "Familiarity bred unbelief among many of His neighbors.",
+      "Matthew 13 notes that Jesus did not do many mighty works here because of their unbelief."
+    ],
+    "funFact": "Matthew 13:57–58 echoes Jesus's earlier teaching that a prophet is not without honor save in his own country."
   },
   {
     "id": "where-history-01",

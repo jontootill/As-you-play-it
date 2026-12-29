@@ -1,0 +1,376 @@
+{
+  "genres": [
+    {
+      "id": "fruits-of-spirit",
+      "scripture": "New Testament",
+      "name": "Fruits of the Spirit",
+      "note": "Galatians 5:22-23 celebrates character shaped by the Spirit.",
+      "words": [
+        "Love",
+        "Joy",
+        "Peace",
+        "Patience",
+        "Kindness",
+        "Goodness",
+        "Faithfulness",
+        "Gentleness",
+        "Self-control"
+      ]
+    },
+    {
+      "id": "parables",
+      "scripture": "New Testament",
+      "name": "Parables of Jesus",
+      "note": "Short stories with everyday imagery pointing to the kingdom.",
+      "words": [
+        "Sower",
+        "Mustard Seed",
+        "Prodigal Son",
+        "Good Samaritan",
+        "Lost Sheep",
+        "Pearl",
+        "Leaven",
+        "Talents"
+      ]
+    },
+    {
+      "id": "places",
+      "scripture": "New Testament",
+      "name": "Biblical Places",
+      "note": "Locations central to Old and New Testament journeys.",
+      "words": [
+        "Bethlehem",
+        "Nazareth",
+        "Galilee",
+        "Mount Sinai",
+        "Jordan",
+        "Jericho",
+        "Damascus",
+        "Ephesus"
+      ]
+    },
+        {
+      "id": "apostles-disciples",
+      "scripture": "New Testament",
+      "name": "Apostles & Disciples",
+      "note": "Followers called by Jesus to witness and carry the gospel.",
+      "words": [
+        "Peter",
+        "Andrew",
+        "James",
+        "John",
+        "Philip",
+        "Thomas",
+        "Matthew",
+        "Simon",
+        "Judas"
+      ]
+    },
+    {
+      "id": "miracles-of-jesus",
+      "scripture": "New Testament",
+      "name": "Miracles of Jesus",
+      "note": "Signs of compassion, healing, and authority in the Gospels.",
+      "words": [
+        "Loaves",
+        "Fishes",
+        "Cana",
+        "Lazarus",
+        "Sight",
+        "Storm",
+        "Walking",
+        "Leprosy"
+      ]
+    },
+    {
+      "id": "psalms-praise",
+      "scripture": "Old Testament",
+      "name": "Psalms & Praise",
+      "note": "Words from Israel's songbook of lament, trust, and worship.",
+      "words": [
+        "Shepherd",
+        "Refuge",
+        "Selah",
+        "Hallelujah",
+        "Mercy",
+        "Song",
+        "Lantern",
+        "Shield",
+        "Zion"
+      ]
+    },
+    {
+      "id": "prophets",
+      "scripture": "Old Testament",
+      "name": "Prophets",
+      "note": "Voices calling God's people back to justice and faithfulness.",
+      "words": [
+        "Isaiah",
+        "Jeremiah",
+        "Ezekiel",
+        "Daniel",
+        "Amos",
+        "Hosea",
+        "Jonah",
+        "Micah",
+        "Elijah"
+      ]
+    },
+    {
+      "id": "ot-heroes",
+      "scripture": "Old Testament",
+      "name": "Old Testament Figures",
+      "note": "Patriarchs, judges, and leaders across the Hebrew Scriptures.",
+      "words": [
+        "Abraham",
+        "Sarah",
+        "Moses",
+        "Miriam",
+        "Joshua",
+        "Deborah",
+        "Ruth",
+        "David",
+        "Esther"
+      ]
+    },
+    {
+      "id": "armor-of-god",
+      "scripture": "New Testament",
+      "name": "Armor of God",
+      "note": "Ephesians 6 imagery for standing firm in faith.",
+      "words": [
+        "Truth",
+        "Breastplate",
+        "Gospel",
+        "Shield",
+        "Helmet",
+        "Sword",
+        "Prayer",
+        "Peace"
+      ]
+    },
+    {
+      "id": "letters-epistles",
+      "scripture": "New Testament",
+      "name": "New Testament Letters",
+      "note": "Books written to encourage early congregations.",
+      "words": [
+        "Romans",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "Titus",
+        "Philemon",
+        "James",
+        "Jude"
+      ]
+    },
+    {
+      "id": "creation-nature",
+      "scripture": "Old Testament",
+      "name": "Creation & Imagery",
+      "note": "Everyday elements used throughout Scripture to teach.",
+      "words": [
+        "Vine",
+        "Branch",
+        "Rock",
+        "Water",
+        "Light",
+        "Shepherd",
+        "Flock",
+        "Harvest",
+        "Seed"
+      ]
+    },
+    {
+      "id": "beatitudes-virtues",
+      "scripture": "New Testament",
+      "name": "Kingdom Virtues",
+      "note": "Qualities highlighted in the Sermon on the Mount.",
+      "words": [
+        "Meek",
+        "Mercy",
+        "Purity",
+        "Peacemakers",
+        "Humility",
+        "Hope",
+        "Grace",
+        "Courage"
+      ]
+    },
+        {
+      "id": "bom-books",
+      "scripture": "Book of Mormon",
+      "name": "Book of Mormon Books",
+      "note": "Records compiled and abridged to testify of Jesus Christ.",
+      "words": [
+        "Nephi",
+        "Jacob",
+        "Enos",
+        "Jarom",
+        "Omni",
+        "Mosiah",
+        "Alma",
+        "Helaman",
+        "Ether",
+        "Moroni"
+      ]
+    },
+    {
+      "id": "bom-figures",
+      "scripture": "Book of Mormon",
+      "name": "Book of Mormon Figures",
+      "note": "Prophets, leaders, and faithful families from the ancient record.",
+      "words": [
+        "Lehi",
+        "Sariah",
+        "Abinadi",
+        "Ammon",
+        "Lamoni",
+        "Teancum",
+        "Pahoran",
+        "Mormon",
+        "Amulek"
+      ]
+    },
+    {
+      "id": "church-history",
+      "scripture": "Church History",
+      "name": "Restoration & History",
+      "note": "Key places from the early days of the Restoration.",
+      "words": [
+        "Palmyra",
+        "Cumorah",
+        "Fayette",
+        "Harmony",
+        "Kirtland",
+        "Nauvoo",
+        "Liberty",
+        "Carthage",
+        "Zion"
+      ]
+    },
+    {
+      "id": "latter-day-prophets",
+      "scripture": "Church History",
+      "name": "Latter-day Prophets",
+      "note": "First names of Presidents of the Church in the latter days.",
+      "words": [
+        "Joseph",
+        "Brigham",
+        "Wilford",
+        "Lorenzo",
+        "Heber",
+        "George",
+        "David",
+        "Ezra",
+        "Gordon",
+        "Russell"
+      ]
+    },
+    {
+      "id": "temples-ordinances",
+      "scripture": "Church History",
+      "name": "Temples & Ordinances",
+      "note": "Sacred houses of the Lord and the covenants made within.",
+      "words": [
+        "Endowment",
+        "Sealing",
+        "Baptism",
+        "Covenant",
+        "Celestial",
+        "Altar",
+        "Spire",
+        "Font",
+        "Recommend"
+      ]
+    },
+    {
+      "id": "plan-of-salvation",
+      "scripture": "Gospel Principles",
+      "name": "Plan of Salvation",
+      "note": "God's plan of happiness from premortal life to eternal glory.",
+      "words": [
+        "Agency",
+        "Spirit",
+        "Paradise",
+        "Kingdom",
+        "Glory",
+        "Judgement",
+        "Mercy",
+        "Grace",
+        "Eternal"
+      ]
+    },
+    {
+      "id": "gospel-symbols",
+      "scripture": "Book of Mormon",
+      "name": "Scripture Symbols",
+      "note": "Memorable objects and imagery from the Book of Mormon.",
+      "words": [
+        "Liahona",
+        "Iron Rod",
+        "Plates",
+        "Urim",
+        "Thummim",
+        "Ensign",
+        "Olive",
+        "Tree",
+        "Fruit"
+      ]
+    },
+    {
+      "id": "pioneer-trail",
+      "scripture": "Church History",
+      "name": "Pioneer Trail",
+      "note": "Journeying west with faith in every footstep.",
+      "words": [
+        "Handcart",
+        "Wagon",
+        "Oxen",
+        "Prairie",
+        "Crossing",
+        "Salt Lake",
+        "Trek",
+        "Winter",
+        "Trail"
+      ]
+    },
+    {
+      "id": "ward-callings",
+      "scripture": "Church History",
+      "name": "Ward & Callings",
+      "note": "Organizations and service roles inside a local congregation.",
+      "words": [
+        "Bishop",
+        "Elder",
+        "Deacon",
+        "Teacher",
+        "Priest",
+        "Primary",
+        "Relief",
+        "Ward",
+        "Stake"
+      ]
+    },
+    {
+      "id": "gospel-principles",
+      "scripture": "Gospel Principles",
+      "name": "Gospel Principles",
+      "note": "Daily habits and virtues taught by Christ and His prophets.",
+      "words": [
+        "Charity",
+        "Virtue",
+        "Tithing",
+        "Sabbath",
+        "Fasting",
+        "Prayer",
+        "Service",
+        "Honesty",
+        "Faith"
+      ]
+    }
+
+  ]
+}

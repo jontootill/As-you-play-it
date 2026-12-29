@@ -321,8 +321,8 @@ vanilla: {
     { src: "images/spicy/activities/rough-doggy.jpeg", gender: "neutral", label: "rough doggy style" },
     { src: "images/spicy/activities/riding-hard.jpeg", gender: "neutral", label: "riding {partner}hard" },
     { src: "images/spicy/activities/mutual-touching.jpeg", gender: "neutral", label: "{partner} and {player} touching and watching each other" },
-    { src: "images/spicy/activities/holding-penis.jpeg", gender: "female", label: "holding {partner}'s penis" },
-    { src: "images/spicy/activities/using-a-dildo.jpeg", gender: "male", label: "using {player}'s dildo" },
+    { src: "images/spicy/activities/holding-penis.jpeg", gender: "male", label: "holding {partner}'s penis" },
+    { src: "images/spicy/activities/using-a-dildo.jpeg", gender: "neutral", label: "using {player}'s dildo" },
     { src: "images/spicy/activities/touching-labia.jpeg", gender: "male", label: "touching {player}'s labia" }
   ]
   }

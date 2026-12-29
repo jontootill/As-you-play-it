@@ -518,3 +518,14 @@ body {
   white-space: nowrap;
   border: 0;
 }
+
+.jump-current-btn {
+  background: var(--sage);
+  color: #fffdf8;
+  border-color: var(--sage);
+}
+
+.jump-current-btn:hover {
+  background: var(--sage-bright);
+  border-color: var(--sage-bright);
+}
